@@ -5,20 +5,21 @@
   "wave": 1,
   "track": "ud-gguf",
   "status": "Verified",
-  "verdict": "Q1_0_BREAKTHROUGH_AND_NE0_128_BLOCKER",
-  "date_cst": "2026-12-05T23:10:00+08:00",
+  "verdict": "Q1_0_DOMINATES_Q2_0_AND_ASYMMETRIC_CJK_PROVEN",
+  "date_cst": "2026-12-06T05:10:00+08:00",
   "base_model": {
     "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
-    "architecture": "qwen4_moe (IQ4_XS active backbone)"
+    "architecture": "qwen4_moe (IQ4_XS and UD-IQ3_XXS active backbones)"
   },
-  "hypothesis": "Qwen4's 20.5B hashed n-gram PLE table can be compressed well below Q4_0 (11.52 GB) with minor PPL trade-off and major page-cache speedups.",
+  "hypothesis": "Qwen4's 20.5B hashed n-gram PLE table can be compressed well below Q4_0 (11.52 GB) with minor EN PPL trade-off and major page-cache speedups, while requiring explicit CJK/ZH evaluation.",
   "compute": {
     "gpu": "NVIDIA L4 24GB + NVIDIA A100-SXM4-80GB",
-    "compute_units": 9.0
+    "compute_units": 12.0
   },
   "ruler": {
     "engine": "llama.cpp b13002 (--lazy-mode auto -fa on)",
     "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "zh_cjk_sha256": "24119073f87b98681b06bbdd87807315b2eb1442c65ece1339de1a6498882756",
     "tokens_evaluated": 65536
   },
   "metrics": {
@@ -32,12 +33,18 @@
     "ple_q1_0_gb": 2.88,
     "ple_q1_0_ppl": 8.2239,
     "ple_q1_0_ppl_sec": 39.6,
-    "ple_q1_0_smoke_sec": 2.21
+    "ple_q1_0_smoke_sec": 2.21,
+    "ud_iq3_iq4nl_en_ppl": 8.2627,
+    "ud_iq3_iq4nl_zh_ppl": 15.429,
+    "ud_iq3_q1_0_en_ppl": 8.4759,
+    "ud_iq3_q1_0_zh_ppl": 19.1597,
+    "ud_iq3_l4_prefill_speedup_pct": 80.5,
+    "ud_iq3_l4_decode_speedup_pct": 16.2
   },
   "negative_findings": [
     "All K/IQ/TQ quant types silently fall back to Q4_0/IQ4_NL on per_layer_token_embd because ne[0]=128 is not divisible by QK_K=256.",
-    "Q2_0 (5.76 GB, PPL 8.2920) is strictly dominated by Q1_0 (2.88 GB, PPL 8.2239, 5.6x faster PPL).",
-    "Q1_0 adds +0.2152 WT2 PPL vs Q4_0; CJK factual retention under Q1_0 is under live evaluation in EXP-W1-05."
+    "Q2_0 (5.76 GB) is strictly Pareto-dominated by Q1_0 (2.88 GB) on size, EN PPL, ZH CJK PPL, and speed.",
+    "Q1_0 causes an asymmetric +23.3% to +26.5% ZH Wikipedia CJK PPL degradation vs +2.6% to +3.8% on EN WikiText-2; bilingual/CJK users should default to IQ4_NL/Q4_0 (11.52 GB) PLE."
   ],
   "scripts": [
     "../../scripts/gguf_swap_ple.py",
@@ -46,13 +53,19 @@
   ],
   "raw_jsons": [
     "../../benchmarks/PLE_Q8_0_on_IQ4XS.json",
-    "../../benchmarks/baseline_IQ4_XS.json"
+    "../../benchmarks/baseline_IQ4_XS.json",
+    "../../benchmarks/PLE_Q2_0_on_IQ4XS.json",
+    "../../benchmarks/PLE_Q1_0_on_IQ4XS.json",
+    "../../benchmarks/UD-IQ3_XXS_full.json",
+    "../../benchmarks/UD-IQ3_XXS-PLE_Q1_0_full.json",
+    "../../benchmarks/speed_UD-IQ3_XXS.json",
+    "../../benchmarks/speed_UD-IQ3_XXS-PLE_Q1_0.json"
   ],
   "public_artifacts": [
     {
-      "kind": "hf_file",
-      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/benchmarks/PLE_Q8_0_on_IQ4XS.json",
-      "commit": "c17eeda1",
+      "kind": "hf_repo",
+      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic-UD-GGUF",
+      "commit": "d5708324",
       "private": false,
       "http_verified": true
     }

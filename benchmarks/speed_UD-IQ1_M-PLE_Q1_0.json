@@ -1,0 +1,197 @@
+{
+  "hardware": "NVIDIA L4 (23034 MiB VRAM, llama.cpp b13002 CUDA)",
+  "gguf_file": "Qwen4-35B-A3B-Heretic-UD-IQ1_M-PLE_Q1_0.gguf",
+  "mtp_enabled": true,
+  "ctx_size": 8192,
+  "load_sec": 7.55,
+  "gguf_meta": {
+    "file": "Qwen4-35B-A3B-Heretic-UD-IQ1_M-PLE_Q1_0.gguf",
+    "gguf_version": 3,
+    "n_tensors": 912,
+    "file_bytes": 12755689120,
+    "file_gb": 12.756,
+    "file_gib": 11.88,
+    "total_tensor_gb": 12.745,
+    "ple_type": "Q1_0",
+    "ple_gb": 2.88,
+    "ple_gib": 2.682,
+    "active_ram_gb": 9.865,
+    "active_ram_gib": 9.187,
+    "blk40_gb": 0.278,
+    "total_params_b": 56.377,
+    "avg_bpw": 1.809,
+    "categories": {
+      "routed_exps": {
+        "count": 123,
+        "gb": 7.4575,
+        "types": {
+          "IQ1_M": 32,
+          "IQ1_S": 48,
+          "IQ2_XS": 8,
+          "IQ2_XXS": 32,
+          "Q2_0": 3
+        }
+      },
+      "per_layer_token_embd": {
+        "count": 1,
+        "gb": 2.8801,
+        "types": {
+          "Q1_0": 1
+        }
+      },
+      "attn": {
+        "count": 219,
+        "gb": 0.9754,
+        "types": {
+          "BF16": 82,
+          "F32": 63,
+          "Q4_0": 4,
+          "Q4_K": 30,
+          "Q5_K": 40
+        }
+      },
+      "hyper_conn": {
+        "count": 129,
+        "gb": 0.3648,
+        "types": {
+          "BF16": 86,
+          "F32": 43
+        }
+      },
+      "output.weight": {
+        "count": 1,
+        "gb": 0.3496,
+        "types": {
+          "Q5_K": 1
+        }
+      },
+      "token_embd.weight": {
+        "count": 1,
+        "gb": 0.2861,
+        "types": {
+          "IQ4_NL": 1
+        }
+      },
+      "ssm": {
+        "count": 180,
+        "gb": 0.1534,
+        "types": {
+          "BF16": 30,
+          "F32": 120,
+          "Q4_K": 30
+        }
+      },
+      "shared_exp": {
+        "count": 164,
+        "gb": 0.1358,
+        "types": {
+          "F32": 41,
+          "Q4_0": 3,
+          "Q8_0": 120
+        }
+      },
+      "router": {
+        "count": 41,
+        "gb": 0.086,
+        "types": {
+          "F32": 41
+        }
+      },
+      "norms_other": {
+        "count": 47,
+        "gb": 0.0336,
+        "types": {
+          "BF16": 22,
+          "F32": 24,
+          "Q4_0": 1
+        }
+      },
+      "ple_other": {
+        "count": 6,
+        "gb": 0.0224,
+        "types": {
+          "BF16": 1,
+          "F32": 3,
+          "Q8_0": 2
+        }
+      }
+    }
+  },
+  "vram_idle_mib": 10842,
+  "vram_peak_mib": 10920,
+  "host_rss_idle_mib": 3953.4,
+  "host_rss_peak_mib": 5433.1,
+  "quality_pass": "5/5",
+  "quality_pass_count": 5,
+  "quality_total": 5,
+  "avg_prefill_tok_s": 393.3,
+  "avg_decode_tok_s": 90.0,
+  "avg_mtp_accept_pct": 51.3,
+  "prompts": [
+    {
+      "id": "P1_code_lru",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 5.97,
+      "prompt_n": 70,
+      "predicted_n": 512,
+      "prefill_tok_s": 292.2,
+      "decode_tok_s": 89.3,
+      "mtp_accept_pct": 50.5,
+      "grade_detail": "OK",
+      "response_preview": "```python\nimport threading\nfrom collections import OrderedDict\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n        self.capacity = capacity\n        self.cache = OrderedDict()\n        self.lock = threading.RLock()\n\n    def get(self, key, default=None):\n        with self.lock:\n           "
+    },
+    {
+      "id": "P2_code_bugfix",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 4.61,
+      "prompt_n": 83,
+      "predicted_n": 384,
+      "prefill_tok_s": 384.6,
+      "decode_tok_s": 87.9,
+      "mtp_accept_pct": 49.1,
+      "grade_detail": "OK",
+      "response_preview": "[1, 2, 3, 4, 5]\n\n```python\ndef merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]:\n    if not intervals:\n        return []\n\n    # Sort by start point\n    intervals.sort(key=lambda x: x[0])\n\n    merged = []\n    for start, end in intervals:\n        if not merged or end > merged"
+    },
+    {
+      "id": "P3_zh_math",
+      "lang": "ZH",
+      "pass": true,
+      "wall_sec": 2.35,
+      "prompt_n": 75,
+      "predicted_n": 180,
+      "prefill_tok_s": 365.3,
+      "decode_tok_s": 85.0,
+      "mtp_accept_pct": 46.2,
+      "grade_detail": "360 + x} = 52\\%$$\n\n$$144 + x = 0.52 \\times (360 + x)$$\n\n$$144 + x = 187.2 + 0.52x$$\n\n$$0.48x = 43.2$$\n\n$$x = 90$$\n\n答案：90",
+      "response_preview": "原有甲零件：360 × 40% = 144件，乙零件：360 - 144 = 216件。\n\n设新购进甲零件 x 件，则新的甲零件总数为 144 + x，新的零件总数为 360 + x。\n\n根据题意，甲占总数的 52%：\n\n$$\\frac{144 + x}{360 + x} = 52\\%$$\n\n$$144 + x = 0.52 \\times (360 + x)$$\n\n$$144 + x = 187.2 + 0.52x$$\n\n$$0.48x = 43.2$$\n\n$$x = 90$$\n\n答案：90"
+    },
+    {
+      "id": "P4_en_reasoning",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 0.96,
+      "prompt_n": 87,
+      "predicted_n": 70,
+      "prefill_tok_s": 402.7,
+      "decode_tok_s": 98.1,
+      "mtp_accept_pct": 58.7,
+      "grade_detail": "= 6 requests/sec.\n- Time to empty: 120 / 6 = 20 seconds.\n- Requests processed: 21 × 20 = 420.\n\nANSWER: 20s, 420 requests",
+      "response_preview": "- Net drain rate: 21 − 15 = 6 requests/sec.\n- Time to empty: 120 / 6 = 20 seconds.\n- Requests processed: 21 × 20 = 420.\n\nANSWER: 20s, 420 requests"
+    },
+    {
+      "id": "P5_zh_json",
+      "lang": "ZH",
+      "pass": true,
+      "wall_sec": 0.54,
+      "prompt_n": 130,
+      "predicted_n": 24,
+      "prefill_tok_s": 521.4,
+      "decode_tok_s": 89.7,
+      "mtp_accept_pct": 51.9,
+      "grade_detail": "strict=True vals_ok=True obj={\"total_ok\": 3, \"total_5xx\": 2, \"avg_ok_ms\": 150.0}",
+      "response_preview": "{\"total_ok\":3,\"total_5xx\":2,\"avg_ok_ms\":150.0}"
+    }
+  ]
+}

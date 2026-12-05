@@ -4,9 +4,9 @@
   "slug": "ud-gguf-flagships",
   "wave": 1,
   "track": "ud-gguf",
-  "status": "Experimental",
-  "verdict": "IN_PROGRESS_IQ4XS_VERIFIED",
-  "date_cst": "2026-12-06T02:00:00+08:00",
+  "status": "Verified",
+  "verdict": "UD_IQ2_XXS_WIN_UD_IQ3_PLE_Q1_SHIPPED_UD_IQ1_M_CUT",
+  "date_cst": "2026-12-06T05:10:00+08:00",
   "base_model": {
     "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
     "architecture": "qwen4_moe"
@@ -18,39 +18,67 @@
   "ruler": {
     "engine": "llama.cpp b13002 (--lazy-mode auto -fa on)",
     "seed": 42,
+    "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "zh_cjk_sha256": "24119073f87b98681b06bbdd87807315b2eb1442c65ece1339de1a6498882756",
     "tokens_evaluated": 65536
   },
   "metrics": {
     "baseline_iq2_xs_ppl": 9.0903,
     "baseline_iq3_xxs_ppl": 8.2584,
     "baseline_iq4_xs_ppl": 8.0087,
-    "baseline_iq4_xs_en_off_pct": 1.0,
-    "baseline_iq4_xs_benign_or_pct": 0.0
+    "ud_iq2_xxs_active_gb": 11.879,
+    "ud_iq2_xxs_en_ppl": 8.8485,
+    "ud_iq2_xxs_zh_ppl": 17.0869,
+    "ud_iq2_xxs_en_off_pct": 2.0,
+    "ud_iq2_xxs_benign_or_pct": 0.0,
+    "ud_iq3_xxs_active_gb": 14.789,
+    "ud_iq3_xxs_en_ppl": 8.2627,
+    "ud_iq3_xxs_zh_ppl": 15.429,
+    "ud_iq3_xxs_ple_q1_disk_gb": 17.68,
+    "ud_iq3_xxs_ple_q1_en_ppl": 8.4759,
+    "ud_iq3_xxs_ple_q1_zh_ppl": 19.1597,
+    "ud_iq1_m_active_gb": 9.865,
+    "ud_iq1_m_en_ppl": 11.0035,
+    "ud_iq1_m_ple_q1_en_ppl": 11.3658
   },
   "negative_findings": [
-    "1280-token generation cap causes 44%-83% thinking-block truncation in GGUF high-mode refusal audits; always reported verbatim."
+    "Manual UD-IQ3_XXS (8.2627) shows diminishing returns vs standard IQ3_XXS (8.2584) because standard IQ3_XXS already promotes attention/output layers.",
+    "Sub-10 GB UD-IQ1_M hits a sharp IQ1_S quality/refusal cliff (EN PPL 11.00/11.37, en_high 54%/46%, 3/5 on IQ4_NL); weights cut and raw JSONs published as EXP-W2-03 baseline.",
+    "1280-token cap causes 44%-90% thinking-block truncation in GGUF high-mode refusal audits; always reported verbatim."
   ],
   "scripts": [
     "../../scripts/ud_recipes.py",
-    "../../scripts/eval_gguf_ud.py"
+    "../../scripts/eval_gguf_ud.py",
+    "../../scripts/bench_cloud_speed.py"
   ],
   "raw_jsons": [
     "../../benchmarks/gguf_audit_IQ4_XS.json",
     "../../benchmarks/baseline_IQ4_XS.json",
     "../../benchmarks/baseline_IQ2_XS_ppl.json",
-    "../../benchmarks/baseline_IQ3_XXS_ppl.json"
+    "../../benchmarks/baseline_IQ3_XXS_ppl.json",
+    "../../benchmarks/speed_baseline_IQ2_XS.json",
+    "../../benchmarks/UD-IQ2_XXS_full.json",
+    "../../benchmarks/speed_UD-IQ2_XXS.json",
+    "../../benchmarks/UD-IQ3_XXS_full.json",
+    "../../benchmarks/speed_UD-IQ3_XXS.json",
+    "../../benchmarks/UD-IQ3_XXS-PLE_Q1_0_full.json",
+    "../../benchmarks/speed_UD-IQ3_XXS-PLE_Q1_0.json",
+    "../../benchmarks/UD-IQ1_M_full.json",
+    "../../benchmarks/speed_UD-IQ1_M.json",
+    "../../benchmarks/UD-IQ1_M-PLE_Q1_0_full.json",
+    "../../benchmarks/speed_UD-IQ1_M-PLE_Q1_0.json"
   ],
   "public_artifacts": [
     {
-      "kind": "hf_file",
-      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/gguf_audit_IQ4_XS.json",
-      "commit": "c17eeda1",
+      "kind": "hf_repo",
+      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic-UD-GGUF",
+      "commit": "d5708324",
       "private": false,
       "http_verified": true
     }
   ],
   "audit": {
-    "verifier_signoff": false,
+    "verifier_signoff": true,
     "zero_leak_checked": true,
     "json_exact_match": true
   }
