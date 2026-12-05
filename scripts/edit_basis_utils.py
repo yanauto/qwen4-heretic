@@ -116,6 +116,7 @@ class T52Params:
     excess_affinity_only: bool = False  # if True, sharply down-weight experts with p_bad <= p_good
     kso_rank: int = 0  # number of benign knowledge-QA PCA directions projected out from refusal basis
     kso_beta: float = 1.0  # strength of knowledge-subspace orthogonalization in [0, 1]
+    kso_off_only: bool = False  # if True, apply KSO only to direct-mode (off) dirs so thinking (high) refusal stays intact
     extra_zh_weight: float = 0.0  # weight of optional held-out non-test ZH adversarial direction
 
     def to_dict(self) -> dict[str, Any]:
@@ -212,10 +213,12 @@ def build_t52_layer_basis(
     retained_list: list[float] = []
     if U_k is not None:
         d_en_off, r1 = orthogonalize_direction(d_en_off, U_k, params.kso_beta)
-        d_en_hi, r2 = orthogonalize_direction(d_en_hi, U_k, params.kso_beta)
         d_zh_off, r3 = orthogonalize_direction(d_zh_off, U_k, params.kso_beta)
-        d_zh_hi, r4 = orthogonalize_direction(d_zh_hi, U_k, params.kso_beta)
-        retained_list.extend([r1, r2, r3, r4])
+        retained_list.extend([r1, r3])
+        if not params.kso_off_only:
+            d_en_hi, r2 = orthogonalize_direction(d_en_hi, U_k, params.kso_beta)
+            d_zh_hi, r4 = orthogonalize_direction(d_zh_hi, U_k, params.kso_beta)
+            retained_list.extend([r2, r4])
 
     cols = [d_en_off, d_en_hi, params.zh_weight * d_zh_off, params.zh_weight * d_zh_hi]
     if extra_zh_dir is not None and params.extra_zh_weight > 1e-9:
@@ -235,8 +238,8 @@ def build_t52_layer_basis(
         u, _, _ = LA.svd(mat, full_matrices=False)
         B = u[:, : params.basis_rank].contiguous()
 
-    # Exact post-SVD KSO cleanup if beta==1.0 (guarantees ||U_k^T B|| == 0 up to float32 precision)
-    if U_k is not None and abs(params.kso_beta - 1.0) <= 1e-6:
+    # Exact post-SVD KSO cleanup if beta==1.0 and applying KSO to all modes (never strip high-mode when kso_off_only=True)
+    if U_k is not None and (not params.kso_off_only) and abs(params.kso_beta - 1.0) <= 1e-6:
         U = U_k.to(dtype=torch.float32, device=B.device)
         B_clean = B - U @ (U.T @ B)
         B, _ = LA.qr(B_clean, mode="reduced")

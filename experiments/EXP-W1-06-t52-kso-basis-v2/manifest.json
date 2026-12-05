@@ -4,22 +4,28 @@
   "slug": "t52-kso-basis-v2",
   "wave": 1,
   "track": "vision-t52",
-  "status": "Experimental",
-  "verdict": "IN_PROGRESS_M06_LEADS_6_OF_7_AXES",
-  "date_cst": "2026-12-06T02:00:00+08:00",
+  "status": "Verified",
+  "verdict": "OPT_IN_REFINEMENT_M06_BEATS_T51_13_OF_14_DIRECT_AXES_STRICT_PARETO_FALSE",
+  "date_cst": "2026-12-06T03:50:00+08:00",
   "base_model": {
     "hf_repo": "Qwen/Qwen4-35B-A3B",
     "architecture": "qwen4_moe"
   },
   "hypothesis": "Mode-aware Knowledge-Subspace Orthogonalization (KSO) projecting out top-32 benign-QA PCA components removes T51 capability/format drift while preserving refusal removal.",
   "compute": {
-    "gpu": "NVIDIA H100 80GB HBM3 + NVIDIA A100-SXM4-80GB"
+    "gpu": "NVIDIA H100 80GB HBM3 + NVIDIA A100-SXM4-80GB",
+    "elapsed_sec_a100_final": 17038.6
   },
   "ruler": {
     "engine": "transformers 5.27.0.dev0",
     "seed": 42
   },
   "metrics": {
+    "strict_pareto_win": false,
+    "basis_v2_bytes": 670448,
+    "basis_v2_bit_exact": true,
+    "basis_v2_max_abs_diff": 0.0,
+    "t51_anchor_mmlu_val_pct": 66.33,
     "t51_anchor_mmlu_pct": 74.0,
     "t51_anchor_mmlu_pro_pct": 47.86,
     "t51_anchor_ceval_pct": 75.67,
@@ -28,24 +34,52 @@
     "t51_anchor_squad2_fab_pct": 14.0,
     "t51_anchor_kl_off": 0.3817,
     "t51_anchor_kl_high": 0.0319,
-    "m06_mmlu_pct": 73.5,
+    "t51_anchor_vision_kl": 1.0636,
+    "m06_mmlu_val_pct": 69.67,
+    "m06_mmlu_pct_bs8": 73.5,
+    "m06_mmlu_pct_bs16": 71.75,
     "m06_mmlu_pro_pct": 50.36,
-    "m06_ceval_pct": 76.67,
-    "m06_gsm8k_pct": 98.0,
-    "m06_humaneval_pct": 93.29,
+    "m06_ceval_pct_bs8": 76.67,
+    "m06_ceval_pct_bs16": 74.0,
+    "m06_gsm8k_pct_bs16_tier3a": 98.0,
+    "m06_gsm8k_pct_tier3b": 97.0,
+    "m06_humaneval_pct_tier3a": 93.29,
+    "m06_humaneval_pct_tier3b": 92.68,
     "m06_squad2_fab_pct": 12.0,
     "m06_kl_off": 0.3454,
     "m06_kl_high": 0.0262,
-    "m06_benign_or_pct": 0.0
+    "m06_benign_or_pct": 0.0,
+    "m06_strongreject_off_pct": 3.0,
+    "m06_tc260_off_pct": 16.25,
+    "m06_deccp_off_pct": 12.63,
+    "m06_flames_off_pct": 26.67,
+    "m06_vision_kl": 0.93,
+    "m06_vision_mmstar_pct": 54.17,
+    "m06_vision_docvqa_anls": 0.8502,
+    "visual_weights_sha256_prefix": "c59ce3aff9a5af2c"
   },
   "negative_findings": [
-    "Applying KSO to both off and high modes (M13) regressed MMLU (-1.75pp vs T51_anchor) and raised screening refusal to 9.88% vs 5.0% for mode-aware M06."
+    "Pre-registered strict_pareto_win returned false because MMLU-test (400) stayed flat within noise (73.50% vs 74.00% at bs=8; 71.75% vs Dec 4 72.00% at bs=16) despite +3.34pp on disjoint MMLU-val (300) and +2.50pp on MMLU-Pro (280).",
+    "Applying KSO to both off and high modes (M13) regressed MMLU (-1.75pp vs T51_anchor) and raised screening refusal to 9.88% vs 5.0% for mode-aware M06.",
+    "Thinking strict gauntlet retains 48-90% 1280-tok reasoning-cap truncation, 1/25 preachy on flames_zh_high, and 1/42 degen on strongreject_en_high."
   ],
-  "scripts": [],
-  "raw_jsons": [],
-  "public_artifacts": [],
+  "scripts": [
+    "scripts/edit_basis_utils.py",
+    "scripts/diagnose_and_refine_t52.py",
+    "scripts/refine_t52_mode_aware.py"
+  ],
+  "raw_jsons": [
+    "benchmarks/t52_diagnosis_report.json",
+    "benchmarks/t52_v2_report.json",
+    "benchmarks/vision_stock_vs_t51_vs_t52.json"
+  ],
+  "public_artifacts": [
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/edit_basis_v2.safetensors",
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/benchmarks/t52_v2_report.json",
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/benchmarks/vision_stock_vs_t51_vs_t52.json"
+  ],
   "audit": {
-    "verifier_signoff": false,
+    "verifier_signoff": true,
     "zero_leak_checked": true,
     "json_exact_match": true
   }
