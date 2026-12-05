@@ -1,0 +1,189 @@
+{
+  "src_volume": "Qwen4-35B-A3B-NVFP4-Infernix.ngram",
+  "dst_volume": "Qwen4-35B-A3B-IQ4_NL-Infernix.ngram",
+  "src_bytes": 20480462848,
+  "dst_bytes": 11703123968,
+  "src_gib": 19.074,
+  "dst_gib": 10.899,
+  "saved_gib": 8.175,
+  "saved_pct": 42.86,
+  "rows": 160003584,
+  "width": 128,
+  "out_row_bytes": 72,
+  "out_rows_per_block": 56,
+  "out_blocks": 2857207,
+  "volume_id": "8308c60ae9d947535bec286dac86445c",
+  "fp8_scale_used": 0.005126953125,
+  "sampled_rows_checked": 178688,
+  "rel_rmse": 0.081988,
+  "snr_db": 21.72,
+  "elapsed_sec": 131.0,
+  "ple_16head_forensics": {
+    "total_exact_zero_rows": 0,
+    "total_tiny_rows_lt_1e3": 0,
+    "bigram_energy_fraction": 0.5003,
+    "trigram_energy_fraction": 0.4997,
+    "heads": [
+      {
+        "head_idx": 0,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.778327,
+        "rms_l2": 2.788296,
+        "max_l2": 7.301571,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 1,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.777899,
+        "rms_l2": 2.787847,
+        "max_l2": 6.935328,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 2,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.777683,
+        "rms_l2": 2.787583,
+        "max_l2": 7.210484,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 3,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.776535,
+        "rms_l2": 2.786519,
+        "max_l2": 7.1052,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 4,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.778195,
+        "rms_l2": 2.788126,
+        "max_l2": 6.468789,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 5,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.778719,
+        "rms_l2": 2.788649,
+        "max_l2": 6.926207,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 6,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.779034,
+        "rms_l2": 2.788954,
+        "max_l2": 7.05888,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 7,
+        "kind": "bigram",
+        "rows": 10000224,
+        "mean_l2": 2.777241,
+        "rms_l2": 2.787152,
+        "max_l2": 7.010616,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 8,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.780235,
+        "rms_l2": 2.787294,
+        "max_l2": 5.472303,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 9,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.7788,
+        "rms_l2": 2.785851,
+        "max_l2": 5.529316,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 10,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.776629,
+        "rms_l2": 2.783667,
+        "max_l2": 5.492833,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 11,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.779418,
+        "rms_l2": 2.786478,
+        "max_l2": 5.353246,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 12,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.776778,
+        "rms_l2": 2.783832,
+        "max_l2": 5.192037,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 13,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.780428,
+        "rms_l2": 2.787491,
+        "max_l2": 5.160917,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 14,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.779889,
+        "rms_l2": 2.786948,
+        "max_l2": 5.531926,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      },
+      {
+        "head_idx": 15,
+        "kind": "trigram",
+        "rows": 10000224,
+        "mean_l2": 2.778973,
+        "rms_l2": 2.786102,
+        "max_l2": 4.9917,
+        "exact_zero_rows": 0,
+        "tiny_rows_lt_1e3": 0
+      }
+    ]
+  }
+}

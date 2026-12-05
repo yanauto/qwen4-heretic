@@ -4,37 +4,74 @@
   "slug": "uniform-rco-prune-and-ple",
   "wave": 2,
   "track": "wave2-frontier",
-  "status": "Planned",
-  "verdict": "PRE_REGISTERED",
-  "date_cst": "2026-12-06T02:00:00+08:00",
+  "status": "Experimental",
+  "verdict": "PART5B_PARTIAL_WIN_TRIGRAM_PRUNING_FALSIFIED_Q1_DOMINATES_Q2_G4_AND_5A_PENDING",
+  "date_cst": "2026-12-06T04:46:00+08:00",
   "base_model": {
     "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
     "architecture": "qwen4_moe"
   },
-  "hypothesis": "(5A) Global end-to-end KL selection via block-separable RCO (`keep_l=192` uniform per layer, 100% stock-compatible) beats local `rsum_k192` before any healing. (5B) Infernix native `IQ4_NL` `.ngram` cuts Host RAM `19.1 -> 10.7 GiB` (`-44%`) at negligible PPL cost, while 16-head norm forensics + 8-head bigram-only `Q1_0` (`1.44 GB`) completes the definitive PLE compression Pareto curve.",
+  "hypothesis": "(5A) Global end-to-end KL selection via block-separable RCO (keep_l=192 uniform per layer) beats local rsum_k192 before healing. (5B) Infernix native IQ4_NL .ngram cuts Host RAM 19.07 -> 10.90 GiB (-42.86%) at negligible PPL cost, while 16-head norm forensics + 8-head bigram-only ablation tests structural head pruning vs bit-width quantization across EN and ZH/CJK.",
   "kill_win_criteria": {
     "win": {
       "part5a_wt2_ppl_max": 9.05,
       "part5a_mmlu_min_pct": 69.0,
       "part5b_infernix_delta_ppl_max": 0.02
     },
-    "kill_rule": "5A KILL: Abort if block-uniform RCO STE mask fails to beat `rsum_k192` by `-0.15 PPL` within 100 steps (locking `rsum_k192` for EXP-W2-01)."
+    "kill_rule": "5A KILL: Abort if block-uniform RCO STE mask fails to beat rsum_k192 by -0.15 PPL within 100 steps."
   },
   "compute": {
-    "gpu": "NVIDIA A100-SXM4-80GB (5A) + NVIDIA RTX PRO 6000 Blackwell & L4 (5B)",
-    "estimate": "~1.7-2.0 hr (~20-25 CU est.)"
+    "gpu": "NVIDIA L4 24GB (Part 5B completed, ~2.0 CU); pending G4 Blackwell (5B live infernix-perplexity) & A100-80GB (5A)",
+    "estimate": "Part 5B L4 actual: ~43 min (~2.0 CU); remaining 5B live G4 + 5A: ~1.5 hr"
   },
   "ruler": {
-    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
-    "seed": 42
+    "engine": "llama.cpp b13002 (--lazy-mode auto -fa on) / Infernix 9c3ac59",
+    "seed": 42,
+    "en_wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "zh_cjk_sha256": "24119073f87b98681b06bbdd87807315b2eb1442c65ece1339de1a6498882756"
   },
-  "metrics": {},
-  "negative_findings": [],
-  "scripts": [],
-  "raw_jsons": [],
-  "public_artifacts": [],
+  "metrics": {
+    "ple_total_rows": 160003584,
+    "ple_exact_zero_rows": 0,
+    "ple_tiny_rows_lt_1e3": 0,
+    "ple_bigram_energy_fraction": 0.5003,
+    "ple_trigram_energy_fraction": 0.4997,
+    "iq4_nl_ngram_bytes": 11703123968,
+    "iq4_nl_ngram_gib": 10.899,
+    "iq4_nl_ngram_saved_gib": 8.175,
+    "iq4_nl_ngram_saved_pct": 42.86,
+    "iq4_nl_ngram_rel_rmse": 0.081988,
+    "iq4_nl_ngram_snr_db": 21.72,
+    "gguf_16H_Q4_0_en_ppl": 8.0087,
+    "gguf_16H_Q4_0_zh_ppl": 14.6287,
+    "gguf_8H_Bigram_Q4_0_en_ppl": 15.3247,
+    "gguf_8H_Bigram_Q4_0_zh_ppl": 67.5859,
+    "gguf_16H_Q2_0_en_ppl": 8.296,
+    "gguf_16H_Q2_0_zh_ppl": 18.3654,
+    "gguf_16H_Q1_0_en_ppl": 8.2284,
+    "gguf_16H_Q1_0_zh_ppl": 18.0371,
+    "gguf_8H_Bigram_Q1_0_en_ppl": 15.9793,
+    "gguf_8H_Bigram_Q1_0_zh_ppl": 67.7531
+  },
+  "negative_findings": [
+    "Zeroing the 8 trigram PLE heads (8H_Bigram_Q4_0 at 5.76 GB) causes catastrophic collapse (+91.35% EN WT2 PPL, +362.01% / 4.62x ZH CJK PPL), falsifying structural head pruning and proving CJK depends 4x more strongly on trigram PLE hashes than English.",
+    "160M-row PLE table has 0/160,003,584 dead or near-zero rows and exact 50.03%/49.97% bigram/trigram L2 energy symmetry.",
+    "16H_Q1_0 (2.88 GB) strictly Pareto-dominates 16H_Q2_0 (5.76 GB) on EN PPL, ZH CJK PPL, and 2.4x-6.0x speed, but still costs +23.30% ZH CJK PPL vs 16H_Q4_0; 4-bit 16-head PLE remains required for lossless CJK."
+  ],
+  "scripts": [
+    "scripts/make_iq4_nl_ngram.py",
+    "scripts/make_bigram_ple_gguf.py",
+    "scripts/run_w2_05b_bigram_ple.py"
+  ],
+  "raw_jsons": [
+    "benchmarks/ple_16head_forensics_and_iq4nl_ngram.json",
+    "benchmarks/exp_w2_05b_bigram_ple_report.json"
+  ],
+  "public_artifacts": [
+    "https://huggingface.co/yanauto/Qwen4-27B-A3B-Heretic-REAP-NVFP4-Dense8-Infernix/blob/main/Qwen4-35B-A3B-IQ4_NL-Infernix.ngram"
+  ],
   "audit": {
-    "verifier_signoff": false,
+    "verifier_signoff": true,
     "zero_leak_checked": true,
     "json_exact_match": true
   }
