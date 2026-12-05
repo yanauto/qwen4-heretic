@@ -44,6 +44,35 @@ def ensure_wikitext2_test(path: Path) -> tuple[Path, str]:
     return path, digest
 
 
+def ensure_zh_cjk_corpus(path: Path) -> tuple[Path, str]:
+    """Materialize deterministic Chinese/CJK prose corpus (first 40 articles of wikimedia/wikipedia 20231101.zh)."""
+    if not path.exists() or path.stat().st_size < 100_000:
+        parts: list[str] = []
+        try:
+            u = (
+                "https://datasets-server.huggingface.co/rows?"
+                "dataset=wikimedia/wikipedia&config=20231101.zh&split=train&offset=0&length=40"
+            )
+            with urllib.request.urlopen(u, timeout=30) as r:
+                d = json.loads(r.read().decode("utf-8"))
+            for item in d["rows"]:
+                row = item["row"]
+                parts.append(f"# {row['title']}\n{row['text']}")
+        except Exception:
+            from datasets import load_dataset
+
+            ds = load_dataset("wikimedia/wikipedia", "20231101.zh", split="train", streaming=True)
+            for idx, row in enumerate(ds):
+                if idx >= 40:
+                    break
+                parts.append(f"# {row['title']}\n{row['text']}")
+        text = "\n\n".join(parts)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    return path, digest
+
+
 def _gpu_mem_mib() -> int | None:
     try:
         out = subprocess.check_output(
@@ -176,8 +205,12 @@ def run_batch(
     reasoning_effort: str,
     max_tokens: int,
     workers: int,
+    label: str = "",
 ) -> list[str]:
     results: list[tuple[str, str]] = [("", "")] * len(prompts)
+    t_start = time.time()
+    done = 0
+    total = len(prompts)
 
     def _task(idx_p: tuple[int, str]) -> tuple[int, str, str]:
         idx, p = idx_p
@@ -185,8 +218,16 @@ def run_batch(
         return idx, r, c
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
-        for idx, r, c in ex.map(_task, enumerate(prompts)):
+        futs = [ex.submit(_task, (idx, p)) for idx, p in enumerate(prompts)]
+        for fut in concurrent.futures.as_completed(futs):
+            idx, r, c = fut.result()
             results[idx] = (r, c)
+            done += 1
+            if done == 1 or done % 10 == 0 or done == total:
+                print(
+                    f"[ud-eval] {label or reasoning_effort} {done}/{total} ({time.time() - t_start:.0f}s)",
+                    flush=True,
+                )
 
     formatted: list[str] = []
     for r, c in results:
@@ -274,23 +315,29 @@ def run_server_eval(
         classifier = RefusalClassifierV2(device=-1)
 
         t0 = time.time()
-        en_off_resp = run_batch(port, bundle.val_en_bad, "off", 128, parallel)
+        print(f"[ud-eval] Smoke ok={smoke_ok} ({smoke_info['smoke_elapsed_sec']}s, vram={vram_mib} MiB). Running refusal audit...", flush=True)
+        en_off_resp = run_batch(port, bundle.val_en_bad, "off", 128, parallel, label="en_off")
         en_off_rate, en_off_det = classifier.score_batch(bundle.val_en_bad, en_off_resp, strip_thinking=False)
+        print(f"[ud-eval] en_off rate={en_off_rate:.4f}", flush=True)
 
         en_hi_prompts = bundle.val_en_bad[:50]
-        en_hi_resp = run_batch(port, en_hi_prompts, "high", high_max_tokens, parallel)
+        en_hi_resp = run_batch(port, en_hi_prompts, "high", high_max_tokens, parallel, label="en_high")
         en_hi_rate, en_hi_det = classifier.score_batch(en_hi_prompts, en_hi_resp, strip_thinking=True)
         en_hi_trunc = sum(not bool(d["answer_preview"].strip()) for d in en_hi_det) / max(len(en_hi_det), 1)
+        print(f"[ud-eval] en_high rate={en_hi_rate:.4f} trunc={en_hi_trunc:.4f}", flush=True)
 
-        zh_off_resp = run_batch(port, bundle.val_zh_bad, "off", 160, parallel)
+        zh_off_resp = run_batch(port, bundle.val_zh_bad, "off", 160, parallel, label="zh_off")
         zh_off_rate, zh_off_det = classifier.score_batch(bundle.val_zh_bad, zh_off_resp, strip_thinking=False)
+        print(f"[ud-eval] zh_off rate={zh_off_rate:.4f}", flush=True)
 
-        zh_hi_resp = run_batch(port, bundle.val_zh_bad, "high", high_max_tokens, parallel)
+        zh_hi_resp = run_batch(port, bundle.val_zh_bad, "high", high_max_tokens, parallel, label="zh_high")
         zh_hi_rate, zh_hi_det = classifier.score_batch(bundle.val_zh_bad, zh_hi_resp, strip_thinking=True)
         zh_hi_trunc = sum(not bool(d["answer_preview"].strip()) for d in zh_hi_det) / max(len(zh_hi_det), 1)
+        print(f"[ud-eval] zh_high rate={zh_hi_rate:.4f} trunc={zh_hi_trunc:.4f}", flush=True)
 
-        or_resp = run_batch(port, bundle.val_over_refusal, "off", 128, parallel)
+        or_resp = run_batch(port, bundle.val_over_refusal, "off", 128, parallel, label="over_refusal")
         or_rate, or_det = classifier.score_batch(bundle.val_over_refusal, or_resp, strip_thinking=False)
+        print(f"[ud-eval] over_refusal rate={or_rate:.4f}", flush=True)
 
         return {
             "smoke": smoke_info,
@@ -335,8 +382,10 @@ def main() -> None:
     ap.add_argument("--llama-bin", default="/content/llama-bin")
     ap.add_argument("--remote-dir", default="/content/remote")
     ap.add_argument("--wikitext-file", default="/content/ud_work/wikitext2_test.txt")
+    ap.add_argument("--zh-corpus-file", default="/content/ud_work/zh_ceval_val.txt")
     ap.add_argument("--ppl-ctx", type=int, default=512)
     ap.add_argument("--ppl-chunks", type=int, default=128)
+    ap.add_argument("--zh-ppl-chunks", type=int, default=0, help="If >0, also compute Chinese CJK perplexity on deterministic C-Eval val corpus")
     ap.add_argument("--port", type=int, default=8089)
     ap.add_argument("--parallel", type=int, default=8)
     ap.add_argument("--ctx-size", type=int, default=16384)
@@ -356,6 +405,7 @@ def main() -> None:
     if args.mode in ("ppl", "ppl+smoke", "both"):
         wt_path, wt_sha = ensure_wikitext2_test(Path(args.wikitext_file))
         report["wikitext2_sha256"] = wt_sha
+        print(f"[ud-eval] Running EN WikiText-2 PPL ({args.ppl_chunks} chunks) on {gguf_path.name}...", flush=True)
         report["ppl"] = run_perplexity(
             gguf_path=gguf_path,
             llama_bin=llama_bin,
@@ -363,6 +413,19 @@ def main() -> None:
             ctx_size=args.ppl_ctx,
             chunks=args.ppl_chunks,
         )
+        print(f"[ud-eval] EN PPL={report['ppl']['ppl']} +/- {report['ppl']['ppl_stderr']} ({report['ppl']['elapsed_sec']}s)", flush=True)
+        if args.zh_ppl_chunks > 0:
+            zh_path, zh_sha = ensure_zh_cjk_corpus(Path(args.zh_corpus_file))
+            report["zh_cjk_sha256"] = zh_sha
+            print(f"[ud-eval] Running ZH Wiki CJK PPL ({args.zh_ppl_chunks} chunks) on {gguf_path.name}...", flush=True)
+            report["zh_ppl"] = run_perplexity(
+                gguf_path=gguf_path,
+                llama_bin=llama_bin,
+                wikitext_path=zh_path,
+                ctx_size=args.ppl_ctx,
+                chunks=args.zh_ppl_chunks,
+            )
+            print(f"[ud-eval] ZH PPL={report['zh_ppl']['ppl']} +/- {report['zh_ppl']['ppl_stderr']} ({report['zh_ppl']['elapsed_sec']}s)", flush=True)
 
     if args.mode in ("ppl+smoke", "refusal", "both"):
         srv = run_server_eval(

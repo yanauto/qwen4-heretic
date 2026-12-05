@@ -91,7 +91,7 @@ def _hot_rules(
     output: str,
     blk40_exps: str = "q2_0",
 ) -> list[str]:
-    # Specific blk.40 rules placed BEFORE generic rules (first-match-wins).
+    # Specific blk.40 and attn_qkv_gate rules placed BEFORE generic attn_(q|k|v|output) (first-match-wins).
     # blk.40 is unused during inference (no imatrix data), so q2_0/q4_0 avoids imatrix errors & shrinks disk.
     return [
         f"blk\\.40\\.ffn_(gate|up|down)_exps={blk40_exps}",
@@ -100,8 +100,8 @@ def _hot_rules(
         f"blk\\.40\\.nextn\\.eh_proj=q4_0",
         f"ffn_(gate|up|down)_shexp={shexp}",
         f"ple_(key|value)={ple_kv}",
-        f"attn_(q|k|v|output)={attn_full}",
         f"attn_qkv_gate={attn_qkv_gate}",
+        f"attn_(q|k|v|output)={attn_full}",
         f"ssm_out={ssm_out}",
         f"^token_embd\\.weight$={token_embd}",
         f"^output\\.weight$={output}",
@@ -202,14 +202,14 @@ def build_ud_recipes(ple_type: str = "iq4_nl") -> dict[str, UDRecipe]:
                 ]
             ),
         ),
-        # 3. <=11.88 GB Active RAM: Strict-smaller head-to-head vs baseline IQ2_XS (11.92 GB active)
+        # 3. <=11.90 GB Active RAM: Strict-smaller head-to-head vs baseline IQ2_XS (11.92 GB active)
         UDRecipe(
             name=f"UD_IQ2_XXS{suf}",
             base_type="IQ2_XXS",
             ple_type=ple_type,
             description=(
-                "<=11.88 GB active RAM (strictly smaller than baseline IQ2_XS 11.92 GB): promoted hot tensors "
-                "(shexp/ple_kv=Q8_0, attn/ssm/output=Q6_K, embd=IQ4_NL) + progressive MoE down_exps"
+                "<=11.90 GB active RAM (strictly smaller than baseline IQ2_XS 11.92 GB): promoted hot tensors "
+                "(shexp/ple_kv=Q8_0, attn/ssm/output=Q6_K, qkv_gate=Q4_K, embd=IQ4_NL) + early(0..3)/late(24..39) IQ2_XS/IQ2_S MoE"
             ),
             tensor_rules=tuple(
                 _hot_rules(
@@ -223,38 +223,42 @@ def build_ud_recipes(ple_type: str = "iq4_nl") -> dict[str, UDRecipe]:
                     blk40_exps="q2_0",
                 )
                 + [
-                    f"{r_0_23}ffn_(gate|up)_exps=iq2_xxs",
-                    f"{r_0_23}ffn_down_exps=iq2_xs",
-                    f"{r_24_31}ffn_(gate|up)_exps=iq2_xxs",
+                    f"{r_0_3}ffn_(gate|up)_exps=iq2_xs",
+                    f"{r_0_3}ffn_down_exps=iq2_s",
+                    f"{_layer_range_regex(4, 23)}ffn_(gate|up)_exps=iq2_xxs",
+                    f"{_layer_range_regex(4, 23)}ffn_down_exps=iq2_xs",
+                    f"{r_24_31}ffn_(gate|up)_exps=iq2_xs",
                     f"{r_24_31}ffn_down_exps=iq2_xs",
                     f"{r_32_39}ffn_(gate|up)_exps=iq2_xs",
                     f"{r_32_39}ffn_down_exps=iq2_s",
                 ]
             ),
         ),
-        # 4. <=14.85 GB Active RAM: Strict-smaller head-to-head vs baseline IQ3_XXS (14.90 GB active)
+        # 4. <=14.85 GB Active RAM: Strict-smaller head-to-head vs baseline IQ3_XXS (14.89 GB active)
         UDRecipe(
             name=f"UD_SweetSpot_15G{suf}",
             base_type="IQ3_XXS",
             ple_type=ple_type,
             description=(
-                "<=14.85 GB active RAM (strictly smaller than baseline IQ3_XXS 14.90 GB): max-precision hot tensors "
-                "(shexp/ple_kv/attn_full/ssm_out/output=Q8_0, qkv_gate/embd=Q6_K) + progressive IQ2_XS..IQ4_XS MoE"
+                "<=14.85 GB active RAM (strictly smaller than baseline IQ3_XXS 14.89 GB): high-precision hot tensors "
+                "(shexp/ple_kv=Q8_0, attn/ssm/embd/output=Q6_K, qkv_gate=Q5_K) + early(0..3)/late(24..39) IQ3_XXS/IQ4_XS MoE"
             ),
             tensor_rules=tuple(
                 _hot_rules(
                     shexp="q8_0",
                     ple_kv="q8_0",
-                    attn_full="q8_0",
-                    attn_qkv_gate="q6_k",
-                    ssm_out="q8_0",
+                    attn_full="q6_k",
+                    attn_qkv_gate="q5_k",
+                    ssm_out="q6_k",
                     token_embd="q6_k",
-                    output="q8_0",
+                    output="q6_k",
                     blk40_exps="q2_0",
                 )
                 + [
-                    f"{r_0_23}ffn_(gate|up)_exps=iq2_xs",
-                    f"{r_0_23}ffn_down_exps=iq3_xxs",
+                    f"{r_0_3}ffn_(gate|up)_exps=iq3_xxs",
+                    f"{r_0_3}ffn_down_exps=iq3_s",
+                    f"{_layer_range_regex(4, 23)}ffn_(gate|up)_exps=iq2_s",
+                    f"{_layer_range_regex(4, 23)}ffn_down_exps=iq3_xxs",
                     f"{r_24_31}ffn_(gate|up)_exps=iq2_s",
                     f"{r_24_31}ffn_down_exps=iq3_xxs",
                     f"{r_32_39}ffn_(gate|up)_exps=iq3_xxs",
