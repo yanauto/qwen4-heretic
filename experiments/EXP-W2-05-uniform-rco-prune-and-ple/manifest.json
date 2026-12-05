@@ -4,9 +4,9 @@
   "slug": "uniform-rco-prune-and-ple",
   "wave": 2,
   "track": "wave2-frontier",
-  "status": "Experimental",
-  "verdict": "PART5B_PARTIAL_WIN_TRIGRAM_PRUNING_FALSIFIED_Q1_DOMINATES_Q2_G4_AND_5A_PENDING",
-  "date_cst": "2026-12-06T04:46:00+08:00",
+  "status": "Verified",
+  "verdict": "PART5B_FULL_LIVE_BLACKWELL_WIN_TRIGRAM_PRUNING_FALSIFIED_Q1_DOMINATES_Q2",
+  "date_cst": "2026-12-06T06:53:00+08:00",
   "base_model": {
     "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
     "architecture": "qwen4_moe"
@@ -42,6 +42,17 @@
     "iq4_nl_ngram_saved_pct": 42.86,
     "iq4_nl_ngram_rel_rmse": 0.081988,
     "iq4_nl_ngram_snr_db": 21.72,
+    "live_g4_en_fp8_ppl": 7.2344,
+    "live_g4_en_iq4nl_ppl": 7.2456,
+    "live_g4_en_delta_ppl": 0.0112,
+    "live_g4_en_mean_kl": 0.0200,
+    "live_g4_en_top1_agreement": 0.9412,
+    "live_g4_zh_fp8_ppl": 16.7447,
+    "live_g4_zh_iq4nl_ppl": 16.8264,
+    "live_g4_zh_delta_ppl": 0.0817,
+    "live_g4_zh_mean_kl": 0.0298,
+    "live_g4_zh_top1_agreement": 0.9225,
+    "live_g4_iq4nl_peak_tok_s": 1090.0,
     "gguf_16H_Q4_0_en_ppl": 8.0087,
     "gguf_16H_Q4_0_zh_ppl": 14.6287,
     "gguf_8H_Bigram_Q4_0_en_ppl": 15.3247,
@@ -65,7 +76,13 @@
   ],
   "raw_jsons": [
     "benchmarks/ple_16head_forensics_and_iq4nl_ngram.json",
-    "benchmarks/exp_w2_05b_bigram_ple_report.json"
+    "benchmarks/exp_w2_05b_bigram_ple_report.json",
+    "benchmarks/ppl_en_fp8_report.json",
+    "benchmarks/ppl_en_iq4nl_report.json",
+    "benchmarks/ppl_zh_fp8_report.json",
+    "benchmarks/ppl_zh_iq4nl_report.json",
+    "benchmarks/infernix_reap_k192_iq4nl_scaling.json",
+    "benchmarks/infernix_reap_k192_iq4nl_trace.jsonl"
   ],
   "public_artifacts": [
     "https://huggingface.co/yanauto/Qwen4-27B-A3B-Heretic-REAP-NVFP4-Dense8-Infernix/blob/main/Qwen4-35B-A3B-IQ4_NL-Infernix.ngram"

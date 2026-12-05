@@ -1,0 +1,498 @@
+{"type": "meta", "model": "Qwen4-27B-A3B-Heretic-REAP-NVFP4-Dense8-Infernix", "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "vram_used_mib": 19227.0, "vram_total_mib": 97887.0, "driver": "580.82.07", "server_cmd": "", "kv_dtype": "int8", "ple_mode": "ram", "concurrency": 1, "timestamp_cst": "2026-12-06T06:23:16+08:00"}
+{"type": "run_start", "run_id": "json_peak", "label": "Peak Structured JSON (1,024 tok)", "prompt": "Output a valid JSON array of objects from i=1 to i=150 where each object has keys id, square, cube, and is_even. Output only the raw JSON array.", "thinking": false, "dflash2": true}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 30.1, "reasoning": "", "content": "```"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 35.91, "reasoning": "", "content": "json\n[\n  {\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 42.45, "reasoning": "", "content": "id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 48.48, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 54.97, "reasoning": "", "content": "square\":1,\"cube\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 61.04, "reasoning": "", "content": ",\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 67.74, "reasoning": "", "content": "\n  {\"id\":2,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 74.25, "reasoning": "", "content": "square\":4,\"cube\":8"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 80.92, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 87.65, "reasoning": "", "content": " {\"id\":3,\"square\":9"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 94.35, "reasoning": "", "content": ",\"cube\":27,\"is_even"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 101.27, "reasoning": "", "content": "\":false},\n  {\"id\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 107.97, "reasoning": "", "content": "4,\"square\":16,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 114.78, "reasoning": "", "content": "\":64,\"is_even\":true"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 121.62, "reasoning": "", "content": "},\n  {\"id\":5,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 128.26, "reasoning": "", "content": "square\":25,\"cube\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 135.05, "reasoning": "", "content": "25,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 141.9, "reasoning": "", "content": "\n  {\"id\":6,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 148.46, "reasoning": "", "content": "\":36,\"cube\":21"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 155.3, "reasoning": "", "content": "6,\"is_even\":true},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 162.1, "reasoning": "", "content": "  {\"id\":7,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 168.64, "reasoning": "", "content": "49,\"cube\":343"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 175.45, "reasoning": "", "content": ",\"is_even\":false},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 182.31, "reasoning": "", "content": " {\"id\":8,\"square\":6"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 188.81, "reasoning": "", "content": "4,\"cube\":512,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 195.61, "reasoning": "", "content": "is_even\":true},\n  {\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 202.42, "reasoning": "", "content": "id\":9,\"square\":81"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 208.98, "reasoning": "", "content": ",\"cube\":729,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 215.84, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 222.51, "reasoning": "", "content": "\":10,\"square\":10"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 229.02, "reasoning": "", "content": "0,\"cube\":1000"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 235.67, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 242.43, "reasoning": "", "content": " {\"id\":11,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 249.01, "reasoning": "", "content": "121,\"cube\":13"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 255.76, "reasoning": "", "content": "31,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 262.58, "reasoning": "", "content": "\n  {\"id\":12,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 269.14, "reasoning": "", "content": "square\":144,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 275.88, "reasoning": "", "content": "1728,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 282.68, "reasoning": "", "content": "true},\n  {\"id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 289.36, "reasoning": "", "content": "3,\"square\":169,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 295.92, "reasoning": "", "content": "cube\":2197,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 302.74, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 309.48, "reasoning": "", "content": "\":14,\"square\":19"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 316.01, "reasoning": "", "content": "6,\"cube\":2744"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 322.75, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 329.54, "reasoning": "", "content": " {\"id\":15,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 336.06, "reasoning": "", "content": "225,\"cube\":33"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 342.77, "reasoning": "", "content": "75,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 349.45, "reasoning": "", "content": "\n  {\"id\":16,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 356.03, "reasoning": "", "content": "square\":256,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 362.72, "reasoning": "", "content": "4096,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 369.45, "reasoning": "", "content": "true},\n  {\"id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 376.12, "reasoning": "", "content": "7,\"square\":289,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 382.64, "reasoning": "", "content": "cube\":4913,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 389.46, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 396.27, "reasoning": "", "content": "\":18,\"square\":32"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 402.78, "reasoning": "", "content": "4,\"cube\":5832"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 409.44, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 416.2, "reasoning": "", "content": " {\"id\":19,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 422.71, "reasoning": "", "content": "361,\"cube\":68"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 429.45, "reasoning": "", "content": "59,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 436.13, "reasoning": "", "content": "\n  {\"id\":20,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 442.71, "reasoning": "", "content": "square\":400,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 449.39, "reasoning": "", "content": "8000,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 456.13, "reasoning": "", "content": "true},\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 462.77, "reasoning": "", "content": "1,\"square\":441,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 469.33, "reasoning": "", "content": "cube\":9261,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 476.19, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 482.87, "reasoning": "", "content": "\":22,\"square\":48"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 489.42, "reasoning": "", "content": "4,\"cube\":1064"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 496.12, "reasoning": "", "content": "8,\"is_even\":true},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 502.84, "reasoning": "", "content": "  {\"id\":23,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 509.38, "reasoning": "", "content": "\":529,\"cube\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 516.06, "reasoning": "", "content": "25"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 522.71, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 529.45, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 535.65, "reasoning": "", "content": ",\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 542.55, "reasoning": "", "content": "\n  {\"id\":24,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 548.93, "reasoning": "", "content": "square\":576,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 555.53, "reasoning": "", "content": "\":13824,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 562.25, "reasoning": "", "content": "_even\":true},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 568.95, "reasoning": "", "content": "\":25,\"square\":62"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 575.52, "reasoning": "", "content": "5,\"cube\":1562"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 582.28, "reasoning": "", "content": "5,\"is_even\":false},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 588.9, "reasoning": "", "content": "  {\"id\":26,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 595.49, "reasoning": "", "content": "\":676,\"cube\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 602.15, "reasoning": "", "content": "7576,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 608.89, "reasoning": "", "content": "true},\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 615.53, "reasoning": "", "content": "7,\"square\":729,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 621.87, "reasoning": "", "content": "cube\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 628.49, "reasoning": "", "content": "9683,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 635.24, "reasoning": "", "content": "false},\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 641.89, "reasoning": "", "content": "8,\"square\":7"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 648.45, "reasoning": "", "content": "84,\"cube\":219"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 655.15, "reasoning": "", "content": "52,\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 661.86, "reasoning": "", "content": "\n  {\"id\":29,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 668.46, "reasoning": "", "content": "square\":841,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 675.06, "reasoning": "", "content": "24389,\"is_even"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 681.87, "reasoning": "", "content": "\":false},\n  {\"id\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 688.59, "reasoning": "", "content": "30,\"square\":900"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 695.17, "reasoning": "", "content": ",\"cube\":27000"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 701.81, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 708.55, "reasoning": "", "content": " {\"id\":31,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 715.11, "reasoning": "", "content": "961,\"cube\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 721.83, "reasoning": "", "content": "95"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 728.57, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 735.33, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 742.11, "reasoning": "", "content": ",\"is_even\":false},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 748.94, "reasoning": "", "content": " {\"id\":32,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 755.52, "reasoning": "", "content": "1024,\"cube\":3"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 762.23, "reasoning": "", "content": "2768,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 768.95, "reasoning": "", "content": "true},\n  {\"id\":3"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 775.59, "reasoning": "", "content": "3,\"square\":1089"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 781.72, "reasoning": "", "content": ",\"cube\":359"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 788.5, "reasoning": "", "content": "37,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 795.29, "reasoning": "", "content": "\n  {\"id\":34,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 801.89, "reasoning": "", "content": "square\":1156,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 807.49, "reasoning": "", "content": "\":393"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 814.19, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 820.97, "reasoning": "", "content": "4,\"is_even\":true},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 827.71, "reasoning": "", "content": "  {\"id\":35,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 834.32, "reasoning": "", "content": "\":1225,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 841.13, "reasoning": "", "content": "42875,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 847.95, "reasoning": "", "content": "is_even\":false},\n  {\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 854.72, "reasoning": "", "content": "id\":36,\"square\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 861.32, "reasoning": "", "content": "296,\"cube\":46"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 868.06, "reasoning": "", "content": "656,\"is_even\":true"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 874.77, "reasoning": "", "content": "},\n  {\"id\":37"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 881.39, "reasoning": "", "content": ",\"square\":1369,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 887.24, "reasoning": "", "content": "cube\":506"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 893.96, "reasoning": "", "content": "53,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 900.68, "reasoning": "", "content": "\n  {\"id\":38,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 907.29, "reasoning": "", "content": "square\":1444,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 912.88, "reasoning": "", "content": "\":54"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 919.55, "reasoning": "", "content": "88"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 926.29, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 932.96, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 939.76, "reasoning": "", "content": " {\"id\":39,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 946.38, "reasoning": "", "content": "1521,\"cube\":5"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 953.08, "reasoning": "", "content": "931"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 959.86, "reasoning": "", "content": "9,\"is_even\":false},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 966.73, "reasoning": "", "content": "  {\"id\":40,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 973.18, "reasoning": "", "content": "\":1600,\"cube"}
+{"type": "run_end", "run_id": "json_peak", "dflash2": true, "ttft_ms": 29.7, "client_ttft_ms": 30.1, "wall_ms": 975.36, "prompt_tokens": 62, "completion_tokens": 1024, "decode_tps": 1090.0, "e2e_tps": 1049.9, "accept_rate": 90.8, "server_log_line": "2026-12-05 22:23:17.076  INFO  req#9 done | openai-chat | output limit | prompt 62 | output 1,024 | cache 0 (0.0%) | TTFT 29.7 ms | total 975 ms | prefill 2.13k tok/s | decode 1.09k tok/s | dflash2 accepted 881/970 (90.8%)"}
+{"type": "run_start", "run_id": "python_code", "label": "Python O(1) LRU Cache (1,024 tok)", "prompt": "Write a complete, production-ready Python LRU Cache with O(1) get and put using a custom doubly linked list, thread safety, TTL expiration, and unit tests.", "thinking": false, "dflash2": true}
+{"type": "chunk", "run_id": "python_code", "t_ms": 28.91, "reasoning": "", "content": "```"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 34.73, "reasoning": "", "content": "python\n\"\"\"\nProduction"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 40.33, "reasoning": "", "content": "-ready"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 45.87, "reasoning": "", "content": " LRU Cache with"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 51.72, "reasoning": "", "content": " O"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 57.57, "reasoning": "", "content": "(1) operations"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 62.89, "reasoning": "", "content": "."}
+{"type": "chunk", "run_id": "python_code", "t_ms": 68.43, "reasoning": "", "content": "\n\nFeatures:"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 73.92, "reasoning": "", "content": "\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 79.52, "reasoning": "", "content": " - O"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 85.39, "reasoning": "", "content": "(1) get and"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 90.69, "reasoning": "", "content": " put via"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 95.48, "reasoning": "", "content": " a custom"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 100.3, "reasoning": "", "content": " doubly"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 105.82, "reasoning": "", "content": " linked list + hash"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 111.89, "reasoning": "", "content": " map\n    - Thread-safe"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 117.47, "reasoning": "", "content": " (all"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 122.3, "reasoning": "", "content": " public"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 127.12, "reasoning": "", "content": " methods"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 131.94, "reasoning": "", "content": " are"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 136.77, "reasoning": "", "content": " guarded"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 142.33, "reasoning": "", "content": " by an"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 149.07, "reasoning": "", "content": " RLock)\n    - Per"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 154.65, "reasoning": "", "content": "-entry"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 160.45, "reasoning": "", "content": " TTL expiration (lazy"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 165.72, "reasoning": "", "content": " eviction"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 170.54, "reasoning": "", "content": " on access"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 176.36, "reasoning": "", "content": ")\n    - Optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 181.63, "reasoning": "", "content": " max"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 186.45, "reasoning": "", "content": "-size eviction"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 192.33, "reasoning": "", "content": "\n    - Context"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 197.13, "reasoning": "", "content": "-manager"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 203.21, "reasoning": "", "content": " support\n    - Full"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 208.44, "reasoning": "", "content": " type"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 213.24, "reasoning": "", "content": " hints\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 219.06, "reasoning": "", "content": "\"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 225.56, "reasoning": "", "content": "\n\nfrom __future__ import annotations\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 231.29, "reasoning": "", "content": "import threading\nimport time"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 237.05, "reasoning": "", "content": "\nfrom data"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 243.47, "reasoning": "", "content": "classes import dataclass, field\nfrom"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 249.48, "reasoning": "", "content": " typing import Any, Hash"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 254.99, "reasoning": "", "content": "able, Optional\n\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 261.34, "reasoning": "", "content": "# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 267.0, "reasoning": "", "content": "-----------\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 272.67, "reasoning": "", "content": "# Node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 278.5, "reasoning": "", "content": " &"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 284.83, "reasoning": "", "content": " Doubly-"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 291.37, "reasoning": "", "content": "Linked List ("}
+{"type": "chunk", "run_id": "python_code", "t_ms": 296.68, "reasoning": "", "content": "MR"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 301.99, "reasoning": "", "content": "U →"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 308.15, "reasoning": "", "content": " …"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 313.72, "reasoning": "", "content": " → L"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 319.68, "reasoning": "", "content": "RU)\n# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 325.42, "reasoning": "", "content": "-----------\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 331.59, "reasoning": "", "content": "class _Node:\n    \"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 336.85, "reasoning": "", "content": "D"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 343.06, "reasoning": "", "content": "oubly-linked"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 348.6, "reasoning": "", "content": "-list"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 354.14, "reasoning": "", "content": " node holding one"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 360.53, "reasoning": "", "content": " cache entry"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 367.09, "reasoning": "", "content": ".\"\"\"\n\n    __slots__ = (\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 373.27, "reasoning": "", "content": "key\", \"value\", \"expires"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 379.48, "reasoning": "", "content": "_at\", \"prev\", \"next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 386.18, "reasoning": "", "content": "\")\n\n    def __init__(\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 392.76, "reasoning": "", "content": "        self,\n        key: Hash"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 399.35, "reasoning": "", "content": "able,\n        value: Any,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 405.64, "reasoning": "", "content": "\n        expires_at: float,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 412.26, "reasoning": "", "content": "\n    ) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 417.85, "reasoning": "", "content": " self.key = key"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 424.64, "reasoning": "", "content": "\n        self.value = value\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 430.64, "reasoning": "", "content": " self.expires"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 436.5, "reasoning": "", "content": "_at = expires"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 442.85, "reasoning": "", "content": "_at "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 448.42, "reasoning": "", "content": " # monotonic"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 453.22, "reasoning": "", "content": " timestamp"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 458.07, "reasoning": "", "content": " or"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 463.84, "reasoning": "", "content": " inf"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 470.23, "reasoning": "", "content": "\n        self.prev: Optional[_"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 476.91, "reasoning": "", "content": "Node] = None\n        self.next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 483.66, "reasoning": "", "content": ": Optional[_Node] = None\n\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 490.22, "reasoning": "", "content": "class _DoublyLinkedList:\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 495.96, "reasoning": "", "content": "    \"\"\"\n    Sentinel"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 501.26, "reasoning": "", "content": "-based"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 506.53, "reasoning": "", "content": " doubly"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 512.1, "reasoning": "", "content": " linked list for"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 517.93, "reasoning": "", "content": " O(1) insertion"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 522.76, "reasoning": "", "content": " /"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 527.6, "reasoning": "", "content": " removal."}
+{"type": "chunk", "run_id": "python_code", "t_ms": 533.12, "reasoning": "", "content": "\n\n    *"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 538.47, "reasoning": "", "content": " ``"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 543.33, "reasoning": "", "content": "head``"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 548.56, "reasoning": "", "content": " is the **"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 554.09, "reasoning": "", "content": "most"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 559.58, "reasoning": "", "content": "-re"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 565.54, "reasoning": "", "content": "cently-used** end"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 571.8, "reasoning": "", "content": ".\n    * ``tail"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 577.94, "reasoning": "", "content": "`` sentinel"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 583.47, "reasoning": "", "content": " sits"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 588.26, "reasoning": "", "content": " just past"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 593.77, "reasoning": "", "content": " the **"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 599.36, "reasoning": "", "content": "least"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 605.19, "reasoning": "", "content": "-recent"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 611.82, "reasoning": "", "content": "ly-used** entry"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 617.41, "reasoning": "", "content": ".\n    \"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 623.92, "reasoning": "", "content": "\n\n    def __init__(self)"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 630.53, "reasoning": "", "content": " -> None:\n        self.head ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 636.07, "reasoning": "", "content": " _Node(_"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 641.34, "reasoning": "", "content": "SENTIN"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 647.1, "reasoning": "", "content": "EL_HEAD"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 653.33, "reasoning": "", "content": ", None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 658.8, "reasoning": "", "content": ", float"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 665.43, "reasoning": "", "content": "(\"inf\"))\n        self.tail ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 672.03, "reasoning": "", "content": " _Node(_SENTINEL_T"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 678.85, "reasoning": "", "content": "AIL, None, float(\"inf\"))"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 684.72, "reasoning": "", "content": "\n        self.head.next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 690.54, "reasoning": "", "content": " = self.tail\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 697.2, "reasoning": "", "content": " self.tail.prev = self.head\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 702.46, "reasoning": "", "content": "    #"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 707.26, "reasoning": "", "content": " --"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 712.55, "reasoning": "", "content": " helpers ----------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 718.6, "reasoning": "", "content": "\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 723.84, "reasoning": "", "content": "    def add"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 729.09, "reasoning": "", "content": "_after"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 735.56, "reasoning": "", "content": "_head"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 742.08, "reasoning": "", "content": "(self, node: _Node) ->"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 748.15, "reasoning": "", "content": " None:\n        \"\"\"Insert"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 753.45, "reasoning": "", "content": " *"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 759.28, "reasoning": "", "content": "node* right"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 765.37, "reasoning": "", "content": " after the head sentinel"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 770.93, "reasoning": "", "content": " (MRU position"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 777.44, "reasoning": "", "content": ").\"\"\"\n        first"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 783.23, "reasoning": "", "content": " = self.head.next\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 789.29, "reasoning": "", "content": "        node.prev = self"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 795.69, "reasoning": "", "content": ".head\n        node.next = first"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 802.26, "reasoning": "", "content": "\n        self.head.next = node\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 808.94, "reasoning": "", "content": "        first.prev = node\n\n    def"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 815.54, "reasoning": "", "content": " remove(self"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 822.1, "reasoning": "", "content": ", node: _Node) -> None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 828.24, "reasoning": "", "content": ":\n        \"\"\"Un"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 834.08, "reasoning": "", "content": "link *node* in"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 840.9, "reasoning": "", "content": " O(1).\"\"\"\n        prev"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 846.96, "reasoning": "", "content": "_node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 853.38, "reasoning": "", "content": " ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 859.17, "reasoning": "", "content": " node.prev\n        next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 865.82, "reasoning": "", "content": "_node = node.next\n        assert"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 871.86, "reasoning": "", "content": " prev_node is not None and"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 878.65, "reasoning": "", "content": " next_node is not None\n        prev"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 885.26, "reasoning": "", "content": "_node.next = next_node\n        next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 891.98, "reasoning": "", "content": "_node.prev = prev_node\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 898.65, "reasoning": "", "content": "        node.prev = None\n        node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 905.21, "reasoning": "", "content": ".next = None\n\n    def pop"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 910.55, "reasoning": "", "content": "_l"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 917.19, "reasoning": "", "content": "ru(self) -> Optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 923.89, "reasoning": "", "content": "[_Node]:\n        \"\"\"Remove and"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 929.23, "reasoning": "", "content": " return the least"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 935.84, "reasoning": "", "content": "-recently-used real"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 941.77, "reasoning": "", "content": " node.\"\"\"\n        l"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 948.38, "reasoning": "", "content": "ru = self.tail.prev\n        if"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 954.72, "reasoning": "", "content": " lru is self"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 960.02, "reasoning": "", "content": ".head:         "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 965.86, "reasoning": "", "content": " # empty list\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 972.4, "reasoning": "", "content": "            return None\n        assert"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 978.78, "reasoning": "", "content": " lru is not"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 985.5, "reasoning": "", "content": " None\n        self.remove(lru)"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 992.08, "reasoning": "", "content": "\n        return lru\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 997.33, "reasoning": "", "content": "    def __"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1003.92, "reasoning": "", "content": "len__(self) -> int:\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1009.2, "reasoning": "", "content": "        count"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1015.72, "reasoning": "", "content": " = 0\n        cur"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1021.55, "reasoning": "", "content": " = self.head.next\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1028.15, "reasoning": "", "content": "        while cur is not None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1034.73, "reasoning": "", "content": " and cur is"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1041.42, "reasoning": "", "content": " not self.tail:\n            count +="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1048.27, "reasoning": "", "content": " 1\n            cur = cur.next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1054.41, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1059.21, "reasoning": "", "content": " # type"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1065.45, "reasoning": "", "content": ": ignore["}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1071.94, "reasoning": "", "content": "assignment"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1078.63, "reasoning": "", "content": "]\n        return count\n\n\n# unique"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1083.91, "reasoning": "", "content": " sent"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1089.73, "reasoning": "", "content": "inels so"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1095.01, "reasoning": "", "content": " we"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1099.81, "reasoning": "", "content": " can"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1105.09, "reasoning": "", "content": " detect"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1110.45, "reasoning": "", "content": " them"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1116.11, "reasoning": "", "content": " cheap"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1121.45, "reasoning": "", "content": "ly\n_SENT"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1127.49, "reasoning": "", "content": "INEL_HEAD = object()"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1134.15, "reasoning": "", "content": "\n_SENT"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1140.89, "reasoning": "", "content": "INEL_TAIL = object()\n\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1146.88, "reasoning": "", "content": "# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1152.96, "reasoning": "", "content": "-----------\n# Cache"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1158.83, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1164.7, "reasoning": "", "content": "# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1171.04, "reasoning": "", "content": "-----------\n\nclass LRUCache:"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1177.57, "reasoning": "", "content": "\n    \"\"\"\n    Thread"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1183.13, "reasoning": "", "content": "-safe LRU cache"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1188.0, "reasoning": "", "content": " with optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1194.49, "reasoning": "", "content": " per-entry"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1200.45, "reasoning": "", "content": " TTL.\n\n    Parameters"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1206.81, "reasoning": "", "content": "\n    ----------\n    capacity"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1212.89, "reasoning": "", "content": ":\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1218.7, "reasoning": "", "content": "        Maximum number of entries"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1223.58, "reasoning": "", "content": " to keep"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1228.46, "reasoning": "", "content": ". "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1234.63, "reasoning": "", "content": " Must be ≥"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1241.16, "reasoning": "", "content": " 1.\n    ttl:"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1246.73, "reasoning": "", "content": "\n        Time"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1252.32, "reasoning": "", "content": "-to"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1258.43, "reasoning": "", "content": "-live **"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1264.24, "reasoning": "", "content": "in seconds** for every"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1269.86, "reasoning": "", "content": " entry.  Pass"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1276.01, "reasoning": "", "content": " ``None``"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1281.9, "reasoning": "", "content": "\n        (the"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1287.52, "reasoning": "", "content": " default) for"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1292.07, "reasoning": "", "content": " *"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1297.85, "reasoning": "", "content": "no*"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1303.53, "reasoning": "", "content": " expiration.\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1309.12, "reasoning": "", "content": " timer"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1314.66, "reasoning": "", "content": ":\n        Callable"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1319.53, "reasoning": "", "content": " returning"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1324.35, "reasoning": "", "content": " the current"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1330.18, "reasoning": "", "content": " monotonic timestamp"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1336.05, "reasoning": "", "content": ".\n        Ex"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1341.34, "reasoning": "", "content": "posed"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1346.18, "reasoning": "", "content": " for testing"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1351.04, "reasoning": "", "content": ";"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1356.67, "reasoning": "", "content": " defaults to :"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1362.86, "reasoning": "", "content": "func:`time.mon"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1369.13, "reasoning": "", "content": "otonic`.\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1375.45, "reasoning": "", "content": "    Examples\n    --------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1381.78, "reasoning": "", "content": "\n    >>> cache = LR"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1388.2, "reasoning": "", "content": "UCache(capacity=2"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1393.84, "reasoning": "", "content": ")"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1399.93, "reasoning": "", "content": "\n    >>> cache.put(\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1406.61, "reasoning": "", "content": "a\", 1)\n    >>>"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1413.21, "reasoning": "", "content": " cache.put(\"b\", 2"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1419.92, "reasoning": "", "content": ")\n    >>> cache.get(\"a"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1426.63, "reasoning": "", "content": "\")\n    1\n    >>>"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1433.45, "reasoning": "", "content": " cache.put(\"c\","}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1439.45, "reasoning": "", "content": " 3)  "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1445.33, "reasoning": "", "content": " # evicts \"b"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1452.17, "reasoning": "", "content": "\" ("}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1459.0, "reasoning": "", "content": "LRU)\n    >>> cache.get"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1465.8, "reasoning": "", "content": "(\"b\")\n    None\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1472.41, "reasoning": "", "content": " \"\"\"\n\n    def"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1479.06, "reasoning": "", "content": " __init__(\n        self,\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1485.77, "reasoning": "", "content": "        capacity: int,\n        *,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1492.51, "reasoning": "", "content": "\n        ttl: Optional[float"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1499.19, "reasoning": "", "content": "] = None,\n        timer=time"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1505.99, "reasoning": "", "content": ".monotonic,\n    ) ->"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1512.63, "reasoning": "", "content": " None:\n        if capacity < "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1519.39, "reasoning": "", "content": "1:\n            raise ValueError(\"capacity"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1526.33, "reasoning": "", "content": " must be >= 1\")\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1532.9, "reasoning": "", "content": "        if ttl is not None and"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1539.7, "reasoning": "", "content": " ttl <= 0:\n            raise"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1545.09, "reasoning": "", "content": " ValueError(\"ttl"}
+{"type": "run_end", "run_id": "python_code", "dflash2": true, "ttft_ms": 28.4, "client_ttft_ms": 28.91, "wall_ms": 1547.15, "prompt_tokens": 58, "completion_tokens": 1024, "decode_tps": 675.2, "e2e_tps": 661.9, "accept_rate": 68.2, "server_log_line": "2026-12-05 22:23:18.874  INFO  req#10 done | openai-chat | output limit | prompt 58 | output 1,024 | cache 0 (0.0%) | TTFT 28.4 ms | total 1.5s | prefill 2.08k tok/s | decode 675.2 tok/s | dflash2 accepted 767/1,125 (68.2%)"}
+{"type": "run_start", "run_id": "zh_reasoning", "label": "Chinese Math Reasoning (Thinking ON, 512 tok)", "prompt": "请一步步推导并求解一元二次方程 5x^2 - 26x + 24 = 0，把两个根代回原方程验算，再配成顶点式并求出最小值。", "thinking": true, "dflash2": true}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 29.0, "reasoning": "We", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 35.19, "reasoning": " need to solve 5x² -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 41.44, "reasoning": " 26x + 24", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 47.79, "reasoning": " = 0.\n\nDiscriminant", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 54.15, "reasoning": ": 26² - 4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 60.51, "reasoning": "·5·24 = 6", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 66.91, "reasoning": "76 - 4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 73.11, "reasoning": "80 = 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 79.12, "reasoning": "96 = 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 85.24, "reasoning": "4².\n\nRoot", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 90.75, "reasoning": "s: (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 97.02, "reasoning": "26 ± 14)/1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 103.38, "reasoning": "0 = 40/10", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 109.81, "reasoning": " = 4, and", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 116.19, "reasoning": " 12/10 = ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 122.35, "reasoning": "6/5 = 1.", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 128.54, "reasoning": "2.\n\nVerify", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 134.13, "reasoning": ": x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 140.37, "reasoning": "=4: 5·16", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 146.71, "reasoning": " - 2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 153.18, "reasoning": "6·4 + 24 =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 159.63, "reasoning": " 80 - 104", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 166.16, "reasoning": " + 24 = 0.", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 172.62, "reasoning": " ✓\nx =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 178.91, "reasoning": " 6/5: 5·", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 185.17, "reasoning": "(", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 191.38, "reasoning": "36/25) - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 197.74, "reasoning": "26·(6/5)", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 204.1, "reasoning": " + 24 = 36", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 210.33, "reasoning": "/5 - 156/", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 216.75, "reasoning": "5 + 120/5", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 221.82, "reasoning": " = 0", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 227.75, "reasoning": ". ✓\n\nVertex form", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 233.57, "reasoning": ": 5x² -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 239.89, "reasoning": " 26x + 24", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 246.1, "reasoning": " = 5(x² - (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 252.34, "reasoning": "26/5)x) + ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 258.09, "reasoning": "24 = 5[(", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 264.11, "reasoning": "x - 13/5", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 270.27, "reasoning": ")² - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 276.56, "reasoning": "169/25] +", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 282.89, "reasoning": " 24 = 5(x -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 289.22, "reasoning": " 13/5)² -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 295.46, "reasoning": " 169/5 + ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 301.88, "reasoning": "24 = 5(x - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 308.28, "reasoning": "13/5)² - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 314.68, "reasoning": "169/5 + 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 321.05, "reasoning": "20/5 = 5(x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 327.46, "reasoning": " - 13/5)²", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 333.8, "reasoning": " - 49/5.\n\n", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 338.9, "reasoning": "Vertex", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 345.29, "reasoning": ": (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 351.57, "reasoning": "13/5, -49", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 357.88, "reasoning": "/5) = (2.6", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 364.32, "reasoning": ", -9", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 370.74, "reasoning": ".8). Minimum value -49", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 376.06, "reasoning": "/5 = -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 382.34, "reasoning": "9.8 at", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 388.8, "reasoning": " x = 13/5.", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 393.87, "reasoning": "\n\nAlso can", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 398.91, "reasoning": " check: minimum", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 403.94, "reasoning": " =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 408.96, "reasoning": " -D", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 414.9, "reasoning": "/(4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 421.12, "reasoning": "a) = -196/", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 427.47, "reasoning": "20 = -4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 433.66, "reasoning": "9/5. ✓\n\nAlso", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 438.0, "reasoning": " note", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 442.54, "reasoning": " vertex", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 447.13, "reasoning": " x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 452.13, "reasoning": " =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 457.87, "reasoning": " (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 462.88, "reasoning": "x1+x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 468.86, "reasoning": "2)/2 = (4 +", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 475.17, "reasoning": " 1.2)/2 = ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 481.38, "reasoning": "2.6 ✓.\n\nLet", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 487.19, "reasoning": " me present step by step,", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 491.83, "reasoning": " including fact", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 496.86, "reasoning": "oring method:", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 502.18, "reasoning": " 5x²", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 508.55, "reasoning": " - 26x + 2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 514.9, "reasoning": "4 = (5x - 6", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 520.78, "reasoning": ")(x - 4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 527.13, "reasoning": "). Check: 5x·", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 533.06, "reasoning": "x =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 539.39, "reasoning": " 5x², ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 545.58, "reasoning": "5x·(-4) = -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 551.96, "reasoning": "20x, -6x =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 558.3, "reasoning": " -2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 564.59, "reasoning": "6x, (-", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 569.89, "reasoning": "6)(-4", "content": ""}
+{"type": "run_end", "run_id": "zh_reasoning", "dflash2": true, "ttft_ms": 28.6, "client_ttft_ms": 29.0, "wall_ms": 571.43, "prompt_tokens": 68, "completion_tokens": 512, "decode_tps": 945.3, "e2e_tps": 896.0, "accept_rate": 81.4, "server_log_line": "2026-12-05 22:23:19.695  INFO  req#11 done | openai-chat | output limit | prompt 68 | output 512 | cache 0 (0.0%) | TTFT 28.6 ms | total 571 ms | prefill 2.42k tok/s | decode 945.3 tok/s | dflash2 accepted 421/517 (81.4%)"}

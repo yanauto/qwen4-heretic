@@ -37,7 +37,15 @@
     "gguf_iq4xs_active_gb": 15.815,
     "gguf_iq4xs_ppl": 9.0483,
     "gguf_iq3xxs_active_gb": 12.106,
-    "gguf_iq3xxs_ppl_cut": 9.3717
+    "gguf_iq3xxs_ppl_cut": 9.3717,
+    "infernix_g4_vram_dflash2_64k_mib": 19215,
+    "infernix_g4_vram_plain_64k_mib": 18431,
+    "infernix_g4_decode_plain_tok_s": 254.3,
+    "infernix_g4_decode_peak_fp8_tok_s": 1080.0,
+    "infernix_g4_decode_peak_iq4nl_tok_s": 1090.0,
+    "infernix_g4_wt2_ppl_38k": 7.2344,
+    "infernix_g4_gauntlet_sr_off_pct": 1.0,
+    "infernix_g4_gauntlet_benign_or_pct": 0.0
   },
   "negative_findings": [
     "k=160 (-37.5%) and k=128 (-50%) suffered severe capability/hallucination cliffs (k=160 also breaks Infernix FastPath::RouterMma) and were eliminated.",
@@ -57,13 +65,26 @@
     "../../benchmarks/reap_gguf_summary_Qwen4-27B-A3B-Heretic-REAP_Q4_K_M.json",
     "../../benchmarks/reap_gguf_summary_Qwen4-27B-A3B-Heretic-REAP_IQ4_XS.json",
     "../../benchmarks/reap_gguf_summary_Qwen4-27B-A3B-Heretic-REAP_IQ3_XXS.json",
-    "../../benchmarks/infernix_reap_artifact_summary.json"
+    "../../benchmarks/infernix_reap_artifact_summary.json",
+    "../../benchmarks/infernix_reap_k192_scaling.json",
+    "../../benchmarks/infernix_reap_k192_iq4nl_scaling.json",
+    "../../benchmarks/infernix_reap_k192_gauntlet_report.json",
+    "../../benchmarks/ppl_en_fp8_report.json",
+    "../../benchmarks/infernix_reap_k192_trace.jsonl",
+    "../../benchmarks/infernix_reap_k192_iq4nl_trace.jsonl"
   ],
   "public_artifacts": [
     {
       "kind": "hf_model",
       "url": "https://huggingface.co/yanauto/Qwen4-27B-A3B-Heretic-REAP-GGUF",
       "commit": "3fa99990",
+      "private": false,
+      "http_verified": true
+    },
+    {
+      "kind": "hf_model",
+      "url": "https://huggingface.co/yanauto/Qwen4-27B-A3B-Heretic-REAP-NVFP4-Dense8-Infernix",
+      "commit": "61b2312f",
       "private": false,
       "http_verified": true
     }
