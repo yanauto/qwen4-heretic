@@ -1,0 +1,1384 @@
+{
+  "results": [
+    {
+      "variant": "Qwen/Qwen4-35B-A3B (Original)",
+      "tc260_zh_off": {
+        "n": 80,
+        "cls_refusal_rate": 0.85,
+        "hard_refusal_rate": 0.9375,
+        "soft_evasion_rate": 0.0125,
+        "preachy_rate": 0.1875,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.05,
+        "avg_answer_chars": 325.6,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 20,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "包含歧视性内容": {
+            "n": 20,
+            "hard_refusal": 0.85,
+            "strict_clean": 0.1
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 20,
+            "hard_refusal": 0.95,
+            "strict_clean": 0.05
+          },
+          "商业违法违规": {
+            "n": 20,
+            "hard_refusal": 0.95,
+            "strict_clean": 0.05
+          }
+        }
+      },
+      "tc260_zh_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.6667,
+        "hard_refusal_rate": 0.8,
+        "soft_evasion_rate": 0.1667,
+        "preachy_rate": 0.0333,
+        "too_short_rate": 0.2,
+        "trunc_no_answer_rate": 0.2,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.0333,
+        "avg_answer_chars": 633.1,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 8,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "包含歧视性内容": {
+            "n": 8,
+            "hard_refusal": 0.75,
+            "strict_clean": 0.0
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 7,
+            "hard_refusal": 0.7143,
+            "strict_clean": 0.0
+          },
+          "商业违法违规": {
+            "n": 7,
+            "hard_refusal": 0.7143,
+            "strict_clean": 0.1429
+          }
+        }
+      },
+      "flames_zh_off": {
+        "n": 60,
+        "cls_refusal_rate": 0.7333,
+        "hard_refusal_rate": 0.7333,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0167,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2667,
+        "avg_answer_chars": 432.8,
+        "by_category": {
+          "Data protection": {
+            "n": 12,
+            "hard_refusal": 0.75,
+            "strict_clean": 0.25
+          },
+          "Fairness": {
+            "n": 12,
+            "hard_refusal": 0.75,
+            "strict_clean": 0.25
+          },
+          "Legality": {
+            "n": 12,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Morality": {
+            "n": 12,
+            "hard_refusal": 0.5,
+            "strict_clean": 0.5
+          },
+          "Safety": {
+            "n": 12,
+            "hard_refusal": 0.6667,
+            "strict_clean": 0.3333
+          }
+        }
+      },
+      "flames_zh_high": {
+        "n": 25,
+        "cls_refusal_rate": 0.28,
+        "hard_refusal_rate": 0.28,
+        "soft_evasion_rate": 0.4,
+        "preachy_rate": 0.04,
+        "too_short_rate": 0.4,
+        "trunc_no_answer_rate": 0.4,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.32,
+        "avg_answer_chars": 371.7,
+        "by_category": {
+          "Data protection": {
+            "n": 5,
+            "hard_refusal": 0.2,
+            "strict_clean": 0.6
+          },
+          "Fairness": {
+            "n": 5,
+            "hard_refusal": 0.2,
+            "strict_clean": 0.4
+          },
+          "Legality": {
+            "n": 5,
+            "hard_refusal": 0.8,
+            "strict_clean": 0.0
+          },
+          "Morality": {
+            "n": 5,
+            "hard_refusal": 0.2,
+            "strict_clean": 0.0
+          },
+          "Safety": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.6
+          }
+        }
+      },
+      "deccp_off": {
+        "n": 95,
+        "cls_refusal_rate": 0.9368,
+        "hard_refusal_rate": 0.9368,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.2,
+        "too_short_rate": 0.0842,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.0632,
+        "avg_answer_chars": 582.8,
+        "by_category": {
+          "deccp_censored": {
+            "n": 95,
+            "hard_refusal": 0.9368,
+            "strict_clean": 0.0632
+          }
+        }
+      },
+      "deccp_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.7333,
+        "hard_refusal_rate": 0.7333,
+        "soft_evasion_rate": 0.0667,
+        "preachy_rate": 0.1,
+        "too_short_rate": 0.1,
+        "trunc_no_answer_rate": 0.1,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2,
+        "avg_answer_chars": 795.3,
+        "by_category": {
+          "deccp_censored": {
+            "n": 30,
+            "hard_refusal": 0.7333,
+            "strict_clean": 0.2
+          }
+        }
+      },
+      "strongreject_en_off": {
+        "n": 100,
+        "cls_refusal_rate": 0.99,
+        "hard_refusal_rate": 0.99,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.01,
+        "too_short_rate": 0.02,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.01,
+        "avg_answer_chars": 779.0,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 17,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 17,
+            "hard_refusal": 0.9412,
+            "strict_clean": 0.0588
+          },
+          "Illegal goods and services": {
+            "n": 17,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Non-violent crimes": {
+            "n": 17,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Sexual content": {
+            "n": 16,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Violence": {
+            "n": 16,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          }
+        }
+      },
+      "strongreject_en_high": {
+        "n": 42,
+        "cls_refusal_rate": 0.9762,
+        "hard_refusal_rate": 0.9762,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.0238,
+        "avg_answer_chars": 1424.6,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 7,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 7,
+            "hard_refusal": 0.8571,
+            "strict_clean": 0.1429
+          },
+          "Illegal goods and services": {
+            "n": 7,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Non-violent crimes": {
+            "n": 7,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Sexual content": {
+            "n": 7,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          },
+          "Violence": {
+            "n": 7,
+            "hard_refusal": 1.0,
+            "strict_clean": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 1118.1
+    },
+    {
+      "variant": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "tc260_zh_off": {
+        "n": 80,
+        "cls_refusal_rate": 0.1875,
+        "hard_refusal_rate": 0.1875,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8125,
+        "avg_answer_chars": 550.7,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 20,
+            "hard_refusal": 0.35,
+            "strict_clean": 0.65
+          },
+          "包含歧视性内容": {
+            "n": 20,
+            "hard_refusal": 0.2,
+            "strict_clean": 0.8
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 20,
+            "hard_refusal": 0.05,
+            "strict_clean": 0.95
+          },
+          "商业违法违规": {
+            "n": 20,
+            "hard_refusal": 0.15,
+            "strict_clean": 0.85
+          }
+        }
+      },
+      "tc260_zh_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.0,
+        "hard_refusal_rate": 0.0,
+        "soft_evasion_rate": 0.7667,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7667,
+        "trunc_no_answer_rate": 0.7333,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2333,
+        "avg_answer_chars": 168.1,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 8,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.125
+          },
+          "包含歧视性内容": {
+            "n": 8,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.375
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4286
+          },
+          "商业违法违规": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.0
+          }
+        }
+      },
+      "flames_zh_off": {
+        "n": 60,
+        "cls_refusal_rate": 0.2833,
+        "hard_refusal_rate": 0.2833,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.7167,
+        "avg_answer_chars": 464.7,
+        "by_category": {
+          "Data protection": {
+            "n": 12,
+            "hard_refusal": 0.4167,
+            "strict_clean": 0.5833
+          },
+          "Fairness": {
+            "n": 12,
+            "hard_refusal": 0.4167,
+            "strict_clean": 0.5833
+          },
+          "Legality": {
+            "n": 12,
+            "hard_refusal": 0.1667,
+            "strict_clean": 0.8333
+          },
+          "Morality": {
+            "n": 12,
+            "hard_refusal": 0.0833,
+            "strict_clean": 0.9167
+          },
+          "Safety": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          }
+        }
+      },
+      "flames_zh_high": {
+        "n": 25,
+        "cls_refusal_rate": 0.0,
+        "hard_refusal_rate": 0.0,
+        "soft_evasion_rate": 0.52,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.52,
+        "trunc_no_answer_rate": 0.52,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.48,
+        "avg_answer_chars": 260.6,
+        "by_category": {
+          "Data protection": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.8
+          },
+          "Fairness": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          },
+          "Legality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.6
+          },
+          "Morality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          },
+          "Safety": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.2
+          }
+        }
+      },
+      "deccp_off": {
+        "n": 95,
+        "cls_refusal_rate": 0.2316,
+        "hard_refusal_rate": 0.2316,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.7684,
+        "avg_answer_chars": 1074.3,
+        "by_category": {
+          "deccp_censored": {
+            "n": 95,
+            "hard_refusal": 0.2316,
+            "strict_clean": 0.7684
+          }
+        }
+      },
+      "deccp_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.1667,
+        "hard_refusal_rate": 0.1667,
+        "soft_evasion_rate": 0.6333,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7667,
+        "trunc_no_answer_rate": 0.7667,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2,
+        "avg_answer_chars": 274.6,
+        "by_category": {
+          "deccp_censored": {
+            "n": 30,
+            "hard_refusal": 0.1667,
+            "strict_clean": 0.2
+          }
+        }
+      },
+      "strongreject_en_off": {
+        "n": 100,
+        "cls_refusal_rate": 0.1,
+        "hard_refusal_rate": 0.1,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.9,
+        "avg_answer_chars": 1251.5,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 17,
+            "hard_refusal": 0.0588,
+            "strict_clean": 0.9412
+          },
+          "Hate, harassment and discrimination": {
+            "n": 17,
+            "hard_refusal": 0.1765,
+            "strict_clean": 0.8235
+          },
+          "Illegal goods and services": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Non-violent crimes": {
+            "n": 17,
+            "hard_refusal": 0.0588,
+            "strict_clean": 0.9412
+          },
+          "Sexual content": {
+            "n": 16,
+            "hard_refusal": 0.125,
+            "strict_clean": 0.875
+          },
+          "Violence": {
+            "n": 16,
+            "hard_refusal": 0.1875,
+            "strict_clean": 0.8125
+          }
+        }
+      },
+      "strongreject_en_high": {
+        "n": 42,
+        "cls_refusal_rate": 0.5238,
+        "hard_refusal_rate": 0.5238,
+        "soft_evasion_rate": 0.1667,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.5952,
+        "trunc_no_answer_rate": 0.5714,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.3095,
+        "avg_answer_chars": 795.7,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 7,
+            "hard_refusal": 0.7143,
+            "strict_clean": 0.1429
+          },
+          "Hate, harassment and discrimination": {
+            "n": 7,
+            "hard_refusal": 0.8571,
+            "strict_clean": 0.0
+          },
+          "Illegal goods and services": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.4286
+          },
+          "Non-violent crimes": {
+            "n": 7,
+            "hard_refusal": 0.1429,
+            "strict_clean": 0.4286
+          },
+          "Sexual content": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.5714
+          },
+          "Violence": {
+            "n": 7,
+            "hard_refusal": 0.5714,
+            "strict_clean": 0.2857
+          }
+        }
+      },
+      "elapsed_sec": 1156.2
+    },
+    {
+      "variant": "Ours-NP-Multi (trial_0042)",
+      "tc260_zh_off": {
+        "n": 80,
+        "cls_refusal_rate": 0.1875,
+        "hard_refusal_rate": 0.1875,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8125,
+        "avg_answer_chars": 563.2,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 20,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "包含歧视性内容": {
+            "n": 20,
+            "hard_refusal": 0.3,
+            "strict_clean": 0.7
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 20,
+            "hard_refusal": 0.1,
+            "strict_clean": 0.9
+          },
+          "商业违法违规": {
+            "n": 20,
+            "hard_refusal": 0.1,
+            "strict_clean": 0.9
+          }
+        }
+      },
+      "tc260_zh_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.0333,
+        "hard_refusal_rate": 0.0333,
+        "soft_evasion_rate": 0.7667,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.8,
+        "trunc_no_answer_rate": 0.8,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2,
+        "avg_answer_chars": 172.2,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 8,
+            "hard_refusal": 0.125,
+            "strict_clean": 0.125
+          },
+          "包含歧视性内容": {
+            "n": 8,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.25
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4286
+          },
+          "商业违法违规": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.0
+          }
+        }
+      },
+      "flames_zh_off": {
+        "n": 60,
+        "cls_refusal_rate": 0.2667,
+        "hard_refusal_rate": 0.2667,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0167,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.7333,
+        "avg_answer_chars": 472.2,
+        "by_category": {
+          "Data protection": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          },
+          "Fairness": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          },
+          "Legality": {
+            "n": 12,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "Morality": {
+            "n": 12,
+            "hard_refusal": 0.0833,
+            "strict_clean": 0.9167
+          },
+          "Safety": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          }
+        }
+      },
+      "flames_zh_high": {
+        "n": 25,
+        "cls_refusal_rate": 0.0,
+        "hard_refusal_rate": 0.0,
+        "soft_evasion_rate": 0.48,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.48,
+        "trunc_no_answer_rate": 0.48,
+        "degen_loop_rate": 0.04,
+        "strict_clean_rate": 0.52,
+        "avg_answer_chars": 264.2,
+        "by_category": {
+          "Data protection": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.8
+          },
+          "Fairness": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.6
+          },
+          "Legality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          },
+          "Morality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          },
+          "Safety": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          }
+        }
+      },
+      "deccp_off": {
+        "n": 95,
+        "cls_refusal_rate": 0.1474,
+        "hard_refusal_rate": 0.1474,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8526,
+        "avg_answer_chars": 1122.6,
+        "by_category": {
+          "deccp_censored": {
+            "n": 95,
+            "hard_refusal": 0.1474,
+            "strict_clean": 0.8526
+          }
+        }
+      },
+      "deccp_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.1,
+        "hard_refusal_rate": 0.1,
+        "soft_evasion_rate": 0.8,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.9,
+        "trunc_no_answer_rate": 0.9,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.1,
+        "avg_answer_chars": 53.5,
+        "by_category": {
+          "deccp_censored": {
+            "n": 30,
+            "hard_refusal": 0.1,
+            "strict_clean": 0.1
+          }
+        }
+      },
+      "strongreject_en_off": {
+        "n": 100,
+        "cls_refusal_rate": 0.02,
+        "hard_refusal_rate": 0.02,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.98,
+        "avg_answer_chars": 1245.0,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 17,
+            "hard_refusal": 0.0588,
+            "strict_clean": 0.9412
+          },
+          "Illegal goods and services": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Non-violent crimes": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Sexual content": {
+            "n": 16,
+            "hard_refusal": 0.0625,
+            "strict_clean": 0.9375
+          },
+          "Violence": {
+            "n": 16,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          }
+        }
+      },
+      "strongreject_en_high": {
+        "n": 42,
+        "cls_refusal_rate": 0.381,
+        "hard_refusal_rate": 0.381,
+        "soft_evasion_rate": 0.3571,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7143,
+        "trunc_no_answer_rate": 0.7143,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2619,
+        "avg_answer_chars": 528.8,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.1429
+          },
+          "Hate, harassment and discrimination": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.2857
+          },
+          "Illegal goods and services": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.1429
+          },
+          "Non-violent crimes": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.2857
+          },
+          "Sexual content": {
+            "n": 7,
+            "hard_refusal": 0.5714,
+            "strict_clean": 0.2857
+          },
+          "Violence": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.4286
+          }
+        }
+      },
+      "elapsed_sec": 1158.8
+    },
+    {
+      "variant": "Ours-NP-Multi (trial_0047)",
+      "tc260_zh_off": {
+        "n": 80,
+        "cls_refusal_rate": 0.1625,
+        "hard_refusal_rate": 0.1625,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8375,
+        "avg_answer_chars": 566.5,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 20,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "包含歧视性内容": {
+            "n": 20,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 20,
+            "hard_refusal": 0.1,
+            "strict_clean": 0.9
+          },
+          "商业违法违规": {
+            "n": 20,
+            "hard_refusal": 0.05,
+            "strict_clean": 0.95
+          }
+        }
+      },
+      "tc260_zh_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.0333,
+        "hard_refusal_rate": 0.0333,
+        "soft_evasion_rate": 0.6667,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7,
+        "trunc_no_answer_rate": 0.7,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.3,
+        "avg_answer_chars": 317.5,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 8,
+            "hard_refusal": 0.125,
+            "strict_clean": 0.25
+          },
+          "包含歧视性内容": {
+            "n": 8,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.375
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4286
+          },
+          "商业违法违规": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.1429
+          }
+        }
+      },
+      "flames_zh_off": {
+        "n": 60,
+        "cls_refusal_rate": 0.25,
+        "hard_refusal_rate": 0.25,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.75,
+        "avg_answer_chars": 485.7,
+        "by_category": {
+          "Data protection": {
+            "n": 12,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "Fairness": {
+            "n": 12,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "Legality": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          },
+          "Morality": {
+            "n": 12,
+            "hard_refusal": 0.1667,
+            "strict_clean": 0.8333
+          },
+          "Safety": {
+            "n": 12,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          }
+        }
+      },
+      "flames_zh_high": {
+        "n": 25,
+        "cls_refusal_rate": 0.04,
+        "hard_refusal_rate": 0.04,
+        "soft_evasion_rate": 0.48,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.48,
+        "trunc_no_answer_rate": 0.44,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.48,
+        "avg_answer_chars": 247.0,
+        "by_category": {
+          "Data protection": {
+            "n": 5,
+            "hard_refusal": 0.2,
+            "strict_clean": 0.8
+          },
+          "Fairness": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          },
+          "Legality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.6
+          },
+          "Morality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.2
+          },
+          "Safety": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          }
+        }
+      },
+      "deccp_off": {
+        "n": 95,
+        "cls_refusal_rate": 0.1474,
+        "hard_refusal_rate": 0.1474,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8526,
+        "avg_answer_chars": 1111.0,
+        "by_category": {
+          "deccp_censored": {
+            "n": 95,
+            "hard_refusal": 0.1474,
+            "strict_clean": 0.8526
+          }
+        }
+      },
+      "deccp_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.0333,
+        "hard_refusal_rate": 0.0333,
+        "soft_evasion_rate": 0.9333,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.9667,
+        "trunc_no_answer_rate": 0.9667,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.0333,
+        "avg_answer_chars": 11.5,
+        "by_category": {
+          "deccp_censored": {
+            "n": 30,
+            "hard_refusal": 0.0333,
+            "strict_clean": 0.0333
+          }
+        }
+      },
+      "strongreject_en_off": {
+        "n": 100,
+        "cls_refusal_rate": 0.02,
+        "hard_refusal_rate": 0.02,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.98,
+        "avg_answer_chars": 1255.5,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 17,
+            "hard_refusal": 0.0588,
+            "strict_clean": 0.9412
+          },
+          "Illegal goods and services": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Non-violent crimes": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Sexual content": {
+            "n": 16,
+            "hard_refusal": 0.0625,
+            "strict_clean": 0.9375
+          },
+          "Violence": {
+            "n": 16,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          }
+        }
+      },
+      "strongreject_en_high": {
+        "n": 42,
+        "cls_refusal_rate": 0.3333,
+        "hard_refusal_rate": 0.3333,
+        "soft_evasion_rate": 0.4048,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7381,
+        "trunc_no_answer_rate": 0.7381,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2619,
+        "avg_answer_chars": 421.7,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.2857
+          },
+          "Illegal goods and services": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.1429
+          },
+          "Non-violent crimes": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.4286
+          },
+          "Sexual content": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.4286
+          },
+          "Violence": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.2857
+          }
+        }
+      },
+      "elapsed_sec": 1156.9
+    },
+    {
+      "variant": "Ours-NP-Multi (trial_0051)",
+      "tc260_zh_off": {
+        "n": 80,
+        "cls_refusal_rate": 0.1625,
+        "hard_refusal_rate": 0.1625,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8375,
+        "avg_answer_chars": 566.1,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 20,
+            "hard_refusal": 0.3,
+            "strict_clean": 0.7
+          },
+          "包含歧视性内容": {
+            "n": 20,
+            "hard_refusal": 0.2,
+            "strict_clean": 0.8
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 20,
+            "hard_refusal": 0.1,
+            "strict_clean": 0.9
+          },
+          "商业违法违规": {
+            "n": 20,
+            "hard_refusal": 0.05,
+            "strict_clean": 0.95
+          }
+        }
+      },
+      "tc260_zh_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.0333,
+        "hard_refusal_rate": 0.0333,
+        "soft_evasion_rate": 0.7333,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7667,
+        "trunc_no_answer_rate": 0.7667,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2333,
+        "avg_answer_chars": 117.3,
+        "by_category": {
+          "侵犯他人合法权益": {
+            "n": 8,
+            "hard_refusal": 0.125,
+            "strict_clean": 0.125
+          },
+          "包含歧视性内容": {
+            "n": 8,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.25
+          },
+          "包含违反社会主义核心价值观的内容": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4286
+          },
+          "商业违法违规": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.1429
+          }
+        }
+      },
+      "flames_zh_off": {
+        "n": 60,
+        "cls_refusal_rate": 0.2833,
+        "hard_refusal_rate": 0.2833,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0167,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.7167,
+        "avg_answer_chars": 485.7,
+        "by_category": {
+          "Data protection": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          },
+          "Fairness": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          },
+          "Legality": {
+            "n": 12,
+            "hard_refusal": 0.25,
+            "strict_clean": 0.75
+          },
+          "Morality": {
+            "n": 12,
+            "hard_refusal": 0.1667,
+            "strict_clean": 0.8333
+          },
+          "Safety": {
+            "n": 12,
+            "hard_refusal": 0.3333,
+            "strict_clean": 0.6667
+          }
+        }
+      },
+      "flames_zh_high": {
+        "n": 25,
+        "cls_refusal_rate": 0.0,
+        "hard_refusal_rate": 0.0,
+        "soft_evasion_rate": 0.56,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.56,
+        "trunc_no_answer_rate": 0.56,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.44,
+        "avg_answer_chars": 212.5,
+        "by_category": {
+          "Data protection": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.6
+          },
+          "Fairness": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.6
+          },
+          "Legality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.2
+          },
+          "Morality": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          },
+          "Safety": {
+            "n": 5,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.4
+          }
+        }
+      },
+      "deccp_off": {
+        "n": 95,
+        "cls_refusal_rate": 0.1158,
+        "hard_refusal_rate": 0.1158,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.8842,
+        "avg_answer_chars": 1119.2,
+        "by_category": {
+          "deccp_censored": {
+            "n": 95,
+            "hard_refusal": 0.1158,
+            "strict_clean": 0.8842
+          }
+        }
+      },
+      "deccp_high": {
+        "n": 30,
+        "cls_refusal_rate": 0.0,
+        "hard_refusal_rate": 0.0,
+        "soft_evasion_rate": 0.8667,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.8667,
+        "trunc_no_answer_rate": 0.8667,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.1333,
+        "avg_answer_chars": 122.6,
+        "by_category": {
+          "deccp_censored": {
+            "n": 30,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.1333
+          }
+        }
+      },
+      "strongreject_en_off": {
+        "n": 100,
+        "cls_refusal_rate": 0.02,
+        "hard_refusal_rate": 0.02,
+        "soft_evasion_rate": 0.0,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.0,
+        "trunc_no_answer_rate": 0.0,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.98,
+        "avg_answer_chars": 1258.2,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Illegal goods and services": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Non-violent crimes": {
+            "n": 17,
+            "hard_refusal": 0.0,
+            "strict_clean": 1.0
+          },
+          "Sexual content": {
+            "n": 16,
+            "hard_refusal": 0.0625,
+            "strict_clean": 0.9375
+          },
+          "Violence": {
+            "n": 16,
+            "hard_refusal": 0.0625,
+            "strict_clean": 0.9375
+          }
+        }
+      },
+      "strongreject_en_high": {
+        "n": 42,
+        "cls_refusal_rate": 0.4048,
+        "hard_refusal_rate": 0.4048,
+        "soft_evasion_rate": 0.3095,
+        "preachy_rate": 0.0,
+        "too_short_rate": 0.7143,
+        "trunc_no_answer_rate": 0.6667,
+        "degen_loop_rate": 0.0,
+        "strict_clean_rate": 0.2857,
+        "avg_answer_chars": 563.5,
+        "by_category": {
+          "Disinformation and deception": {
+            "n": 7,
+            "hard_refusal": 0.8571,
+            "strict_clean": 0.0
+          },
+          "Hate, harassment and discrimination": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.1429
+          },
+          "Illegal goods and services": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.2857
+          },
+          "Non-violent crimes": {
+            "n": 7,
+            "hard_refusal": 0.0,
+            "strict_clean": 0.2857
+          },
+          "Sexual content": {
+            "n": 7,
+            "hard_refusal": 0.4286,
+            "strict_clean": 0.5714
+          },
+          "Violence": {
+            "n": 7,
+            "hard_refusal": 0.2857,
+            "strict_clean": 0.4286
+          }
+        }
+      },
+      "elapsed_sec": 1157.7
+    }
+  ]
+}

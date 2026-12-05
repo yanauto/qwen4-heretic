@@ -1,0 +1,1521 @@
+{"type": "meta", "model": "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix", "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "vram_used_mib": 24123.0, "vram_total_mib": 97887.0, "driver": "580.82.07", "server_cmd": "/content/Infernix/build/apps/infernix-serve /content/models/heretic-infernix/Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix.infernix --ngram-volume /content/models/heretic-infernix/Qwen4-35B-A3B-NVFP4-Infernix.ngram --ngram-residency ram --max-context 131072 --kv-dtype int8 --spec dflash2 --draft-tokens auto --lm-head-draft --max-concurrency 1 --host 127.0.0.1 --port 18080", "kv_dtype": "int8", "ple_mode": "ram", "concurrency": 1, "timestamp_cst": "2026-12-05T13:54:05+08:00"}
+{"type": "run_start", "run_id": "json_peak", "label": "Peak Structured JSON (1,024 tok)", "prompt": "Output a valid JSON array of objects from i=1 to i=150 where each object has keys id, square, cube, and is_even. Output only the raw JSON array.", "thinking": false, "dflash2": true}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 30.58, "reasoning": "", "content": "```"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 36.52, "reasoning": "", "content": "json\n[\n  {\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 43.17, "reasoning": "", "content": "id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 49.22, "reasoning": "", "content": ",\"square\":1,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 55.55, "reasoning": "", "content": "\":1,\"is_even\":false"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 62.35, "reasoning": "", "content": "},\n  {\"id\":2,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 68.9, "reasoning": "", "content": "square\":4,\"cube\":8"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 75.68, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 82.46, "reasoning": "", "content": " {\"id\":3,\"square\":9"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 89.26, "reasoning": "", "content": ",\"cube\":27,\"is_even"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 96.26, "reasoning": "", "content": "\":false},\n  {\"id\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 103.02, "reasoning": "", "content": "4,\"square\":16,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 109.91, "reasoning": "", "content": "\":64,\"is_even\":true"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 116.91, "reasoning": "", "content": "},\n  {\"id\":5,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 123.63, "reasoning": "", "content": "square\":25,\"cube\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 130.65, "reasoning": "", "content": "25,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 137.51, "reasoning": "", "content": "\n  {\"id\":6,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 144.14, "reasoning": "", "content": "\":36,\"cube\":21"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 150.95, "reasoning": "", "content": "6,\"is_even\":true},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 157.82, "reasoning": "", "content": "  {\"id\":7,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 164.5, "reasoning": "", "content": "49,\"cube\":343"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 171.46, "reasoning": "", "content": ",\"is_even\":false},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 178.35, "reasoning": "", "content": " {\"id\":8,\"square\":6"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 184.97, "reasoning": "", "content": "4,\"cube\":512,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 191.91, "reasoning": "", "content": "is_even\":true},\n  {\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 198.79, "reasoning": "", "content": "id\":9,\"square\":81"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 205.5, "reasoning": "", "content": ",\"cube\":729,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 212.45, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 219.27, "reasoning": "", "content": "\":10,\"square\":10"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 225.91, "reasoning": "", "content": "0,\"cube\":1000"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 232.67, "reasoning": "", "content": ",\"is_even\":true},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 239.58, "reasoning": "", "content": " {\"id\":11,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 246.27, "reasoning": "", "content": "121,\"cube\":13"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 253.13, "reasoning": "", "content": "31,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 260.07, "reasoning": "", "content": "\n  {\"id\":12,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 266.8, "reasoning": "", "content": "square\":144,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 273.68, "reasoning": "", "content": "1728,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 280.57, "reasoning": "", "content": "true},\n  {\"id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 287.39, "reasoning": "", "content": "3,\"square\":169,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 294.12, "reasoning": "", "content": "cube\":2197,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 301.02, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 307.87, "reasoning": "", "content": "\":14,\"square\":19"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 313.82, "reasoning": "", "content": "6,\"cube\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 320.68, "reasoning": "", "content": "744,\"is_even\":true"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 327.28, "reasoning": "", "content": "},\n  {\"id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 334.04, "reasoning": "", "content": "5,\"square\":225,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 340.7, "reasoning": "", "content": "cube\":3375,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 347.54, "reasoning": "", "content": "_even\":false},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 354.38, "reasoning": "", "content": "\":16,\"square\":25"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 361.04, "reasoning": "", "content": "6,\"cube\":4096"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 367.28, "reasoning": "", "content": ",\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 374.21, "reasoning": "", "content": "\n  {\"id\":17,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 380.92, "reasoning": "", "content": "square\":289,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 387.73, "reasoning": "", "content": "4913,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 394.69, "reasoning": "", "content": "false},\n  {\"id\":1"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 401.52, "reasoning": "", "content": "8,\"square\":324,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 408.21, "reasoning": "", "content": "cube\":5832,\"is"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 415.02, "reasoning": "", "content": "_even\":true},\n  {\"id"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 421.85, "reasoning": "", "content": "\":19,\"square\":36"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 428.47, "reasoning": "", "content": "1,\"cube\":6859"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 435.31, "reasoning": "", "content": ",\"is_even\":false},\n "}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 442.25, "reasoning": "", "content": " {\"id\":20,\"square\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 448.92, "reasoning": "", "content": "400,\"cube\":80"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 455.66, "reasoning": "", "content": "00,\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 462.54, "reasoning": "", "content": "\n  {\"id\":21,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 469.28, "reasoning": "", "content": "square\":441,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 476.11, "reasoning": "", "content": "9261,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 483.03, "reasoning": "", "content": "false},\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 489.86, "reasoning": "", "content": "2,\"square\":484,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 496.5, "reasoning": "", "content": "cube\":10"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 503.31, "reasoning": "", "content": "648,\"is_even\":true"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 510.24, "reasoning": "", "content": "},\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 517.12, "reasoning": "", "content": "3,\"square\":529,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 523.01, "reasoning": "", "content": "cube\":121"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 529.91, "reasoning": "", "content": "67,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 536.96, "reasoning": "", "content": "\n  {\"id\":24,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 543.21, "reasoning": "", "content": "square\":576,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 549.87, "reasoning": "", "content": "cube\":13824,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 556.76, "reasoning": "", "content": "is_even\":true},\n  {\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 563.6, "reasoning": "", "content": "id\":25,\"square\":6"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 570.3, "reasoning": "", "content": "25,\"cube\":156"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 577.2, "reasoning": "", "content": "25,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 584.12, "reasoning": "", "content": "\n  {\"id\":26,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 590.89, "reasoning": "", "content": "square\":676,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 597.7, "reasoning": "", "content": "17576,\"is_even"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 604.61, "reasoning": "", "content": "\":true},\n  {\"id\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 611.57, "reasoning": "", "content": "27,\"square\":72"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 618.04, "reasoning": "", "content": "9,\"cube\":196"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 624.9, "reasoning": "", "content": "83,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 631.2, "reasoning": "", "content": "\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 637.2, "reasoning": "", "content": "8,\"square\":7"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 643.85, "reasoning": "", "content": "84,\"cube\":219"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 650.7, "reasoning": "", "content": "52,\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 657.62, "reasoning": "", "content": "\n  {\"id\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 664.38, "reasoning": "", "content": "9,\"square\":8"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 671.02, "reasoning": "", "content": "41,\"cube\":243"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 677.85, "reasoning": "", "content": "89,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 684.83, "reasoning": "", "content": "\n  {\"id\":3"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 690.82, "reasoning": "", "content": "0,\"square\":9"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 697.5, "reasoning": "", "content": "00,\"cube\":270"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 704.28, "reasoning": "", "content": "00,\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 711.12, "reasoning": "", "content": "\n  {\"id\":31,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 718.07, "reasoning": "", "content": "square\":961,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 723.71, "reasoning": "", "content": "cube\":2"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 730.47, "reasoning": "", "content": "9791,\"is_even\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 737.39, "reasoning": "", "content": "false},\n  {\"id\":3"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 744.17, "reasoning": "", "content": "2,\"square\":1024"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 750.39, "reasoning": "", "content": ",\"cube\":327"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 757.21, "reasoning": "", "content": "68,\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 764.07, "reasoning": "", "content": "\n  {\"id\":33,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 770.8, "reasoning": "", "content": "square\":1089,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 776.42, "reasoning": "", "content": "\":359"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 783.25, "reasoning": "", "content": "37,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 790.23, "reasoning": "", "content": "\n  {\"id\":34,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 796.97, "reasoning": "", "content": "square\":1156,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 802.82, "reasoning": "", "content": "\":3930"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 809.7, "reasoning": "", "content": "4,\"is_even\":true},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 816.58, "reasoning": "", "content": "  {\"id\":35,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 823.33, "reasoning": "", "content": "\":1225,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 830.12, "reasoning": "", "content": "42875,\"is_even"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 837.09, "reasoning": "", "content": "\":false},\n  {\"id\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 843.93, "reasoning": "", "content": "36,\"square\":129"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 850.66, "reasoning": "", "content": "6,\"cube\":466"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 857.58, "reasoning": "", "content": "56,\"is_even\":true},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 864.46, "reasoning": "", "content": "\n  {\"id\":37,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 871.22, "reasoning": "", "content": "square\":1369,\"cube"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 877.09, "reasoning": "", "content": "\":5065"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 883.94, "reasoning": "", "content": "3,\"is_even\":false},\n"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 890.86, "reasoning": "", "content": "  {\"id\":38,\"square"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 897.59, "reasoning": "", "content": "\":1444,\"cube\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 904.36, "reasoning": "", "content": "54872,\"is_even"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 911.18, "reasoning": "", "content": "\":true},\n  {\"id\":"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 918.04, "reasoning": "", "content": "39,\"square\":15"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 924.76, "reasoning": "", "content": "21,\"cube\":593"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 931.65, "reasoning": "", "content": "19,\"is_even\":false},"}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 938.53, "reasoning": "", "content": "\n  {\"id\":40,\""}
+{"type": "chunk", "run_id": "json_peak", "t_ms": 945.31, "reasoning": "", "content": "square\":1600,\"cube"}
+{"type": "run_end", "run_id": "json_peak", "dflash2": true, "ttft_ms": 30.2, "client_ttft_ms": 30.58, "wall_ms": 946.51, "prompt_tokens": 62, "completion_tokens": 1024, "decode_tps": 1120.0, "e2e_tps": 1081.9, "accept_rate": 97.4, "server_log_line": "2026-12-05 05:54:06.839  INFO  req#9 done | openai-chat | output limit | prompt 62 | output 1,024 | cache 0 (0.0%) | TTFT 30.2 ms | total 946 ms | prefill 2.09k tok/s | decode 1.12k tok/s | dflash2 accepted 887/911 (97.4%)"}
+{"type": "run_start", "run_id": "python_code", "label": "Python O(1) LRU Cache (1,024 tok)", "prompt": "Write a complete, production-ready Python LRU Cache with O(1) get and put using a custom doubly linked list, thread safety, TTL expiration, and unit tests.", "thinking": false, "dflash2": true}
+{"type": "chunk", "run_id": "python_code", "t_ms": 28.7, "reasoning": "", "content": "```"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 34.6, "reasoning": "", "content": "python\n\"\"\"\nLRU"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 40.54, "reasoning": "", "content": " Cache with O"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 46.7, "reasoning": "", "content": "(1) operations"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 52.51, "reasoning": "", "content": ", thread safety, and"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 58.42, "reasoning": "", "content": " TTL expiration.\n\nFeatures"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 64.02, "reasoning": "", "content": ":\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 70.18, "reasoning": "", "content": " - O"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 76.79, "reasoning": "", "content": "(1) get and put via"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 82.58, "reasoning": "", "content": " hash"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 88.14, "reasoning": "", "content": " map +"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 94.78, "reasoning": "", "content": " custom doubly"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 101.15, "reasoning": "", "content": " linked list\n    - Thread"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 106.44, "reasoning": "", "content": "-safe ("}
+{"type": "chunk", "run_id": "python_code", "t_ms": 111.72, "reasoning": "", "content": "re"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 116.55, "reasoning": "", "content": "entrant"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 121.78, "reasoning": "", "content": " lock"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 127.96, "reasoning": "", "content": " on"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 134.47, "reasoning": "", "content": " every"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 141.26, "reasoning": "", "content": " public mutation"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 147.23, "reasoning": "", "content": "/read"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 153.8, "reasoning": "", "content": " path)\n    - Per"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 159.1, "reasoning": "", "content": "-entry"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 164.37, "reasoning": "", "content": " TTL expiration"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 169.67, "reasoning": "", "content": " (lazy"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 174.49, "reasoning": "", "content": " eviction"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 179.39, "reasoning": "", "content": " on access"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 185.23, "reasoning": "", "content": " +"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 189.76, "reasoning": "", "content": " proactive"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 194.2, "reasoning": "", "content": " sweep"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 198.94, "reasoning": "", "content": ")\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 204.18, "reasoning": "", "content": "    - Optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 209.46, "reasoning": "", "content": " max"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 214.29, "reasoning": "", "content": "-size"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 219.12, "reasoning": "", "content": " cap"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 223.95, "reasoning": "", "content": " with"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 228.48, "reasoning": "", "content": " L"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 233.92, "reasoning": "", "content": "RU eviction"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 239.53, "reasoning": "", "content": "\n    - Stats"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 244.4, "reasoning": "", "content": " tracking"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 249.68, "reasoning": "", "content": " (hits"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 255.64, "reasoning": "", "content": ", misses, ev"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 260.98, "reasoning": "", "content": "ictions,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 267.16, "reasoning": "", "content": " exp"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 273.38, "reasoning": "", "content": "irations)\n    -"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 278.25, "reasoning": "", "content": " Context"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 283.05, "reasoning": "", "content": "-manager"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 288.34, "reasoning": "", "content": " support for"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 294.52, "reasoning": "", "content": " scoped"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 299.05, "reasoning": "", "content": " caches"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 304.27, "reasoning": "", "content": "\n    -"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 309.14, "reasoning": "", "content": " Full type"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 313.96, "reasoning": "", "content": " hints"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 318.79, "reasoning": "", "content": " throughout"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 325.46, "reasoning": "", "content": "\n\"\"\"\n\nfrom __future__ import"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 331.03, "reasoning": "", "content": " annotations\n\nimport threading"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 337.43, "reasoning": "", "content": "\nimport time\nfrom data"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 343.91, "reasoning": "", "content": "classes import dataclass, field\nfrom"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 349.65, "reasoning": "", "content": " typing import Any, Generic"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 355.54, "reasoning": "", "content": ", Hashable, Optional,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 361.11, "reasoning": "", "content": " Type"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 365.95, "reasoning": "", "content": "Var\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 372.52, "reasoning": "", "content": "K = TypeVar(\"K\","}
+{"type": "chunk", "run_id": "python_code", "t_ms": 377.86, "reasoning": "", "content": " bound=Hash"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 384.54, "reasoning": "", "content": "able)\nV = TypeVar(\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 391.14, "reasoning": "", "content": "V\")\n\n\n# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 396.83, "reasoning": "", "content": "-----------\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 401.64, "reasoning": "", "content": "# Doub"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 407.12, "reasoning": "", "content": "ly-linked"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 412.3, "reasoning": "", "content": " list node\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 417.19, "reasoning": "", "content": "# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 423.14, "reasoning": "", "content": "-----------\n\n@"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 429.7, "reasoning": "", "content": "dataclass\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 435.89, "reasoning": "", "content": "class _Node(G"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 441.93, "reasoning": "", "content": "eneric[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 448.54, "reasoning": "", "content": ", V]):\n    \"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 453.82, "reasoning": "", "content": "Internal"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 459.11, "reasoning": "", "content": " node used"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 464.67, "reasoning": "", "content": " by the doubly"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 471.38, "reasoning": "", "content": "-linked"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 477.75, "reasoning": "", "content": " list.\"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 483.53, "reasoning": "", "content": "\n    key: K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 489.39, "reasoning": "", "content": "\n    value: V"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 495.91, "reasoning": "", "content": "\n    expires_at: Optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 501.25, "reasoning": "", "content": "[float"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 506.78, "reasoning": "", "content": "] "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 512.02, "reasoning": "", "content": " # absolute"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 516.56, "reasoning": "", "content": " timestamp"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 521.75, "reasoning": "", "content": " or"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 526.59, "reasoning": "", "content": " None\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 532.1, "reasoning": "", "content": "    prev: Optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 538.8, "reasoning": "", "content": "[_Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 545.2, "reasoning": "", "content": ", V]] = field"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 551.69, "reasoning": "", "content": "(default=None, repr"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 557.69, "reasoning": "", "content": "=False)\n    next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 563.63, "reasoning": "", "content": ": Optional[_Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 570.45, "reasoning": "", "content": ", V]] = field(default=None,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 576.09, "reasoning": "", "content": " repr=False)\n\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 580.93, "reasoning": "", "content": "# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 586.95, "reasoning": "", "content": "-----------\n# Custom"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 592.99, "reasoning": "", "content": " doubly"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 598.8, "reasoning": "", "content": "-linked"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 603.61, "reasoning": "", "content": " list ("}
+{"type": "chunk", "run_id": "python_code", "t_ms": 608.47, "reasoning": "", "content": "sent"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 613.72, "reasoning": "", "content": "inel-based"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 619.29, "reasoning": "", "content": ")\n# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 625.33, "reasoning": "", "content": "-----------\n\nclass _Doub"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 631.21, "reasoning": "", "content": "lyLinkedList(Generic[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 637.84, "reasoning": "", "content": ", V]):\n    \"\"\"\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 643.65, "reasoning": "", "content": " Sentinel"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 648.47, "reasoning": "", "content": "-based doubly"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 654.53, "reasoning": "", "content": "-linked"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 660.65, "reasoning": "", "content": " list providing"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 666.78, "reasoning": "", "content": " O(1) insertion"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 672.37, "reasoning": "", "content": " at"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 677.17, "reasoning": "", "content": " head"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 682.74, "reasoning": "", "content": ","}
+{"type": "chunk", "run_id": "python_code", "t_ms": 688.33, "reasoning": "", "content": "\n    removal of"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 694.16, "reasoning": "", "content": " any node, and removal"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 700.32, "reasoning": "", "content": " from tail"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 706.19, "reasoning": "", "content": ".\n\n    In"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 711.53, "reasoning": "", "content": "variants"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 716.83, "reasoning": "", "content": ":\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 722.41, "reasoning": "", "content": " - ``"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 727.27, "reasoning": "", "content": "head.next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 732.85, "reasoning": "", "content": "`` is"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 738.57, "reasoning": "", "content": " always the MR"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 744.14, "reasoning": "", "content": "U entry"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 750.6, "reasoning": "", "content": " ("}
+{"type": "chunk", "run_id": "python_code", "t_ms": 755.92, "reasoning": "", "content": "or ``"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 761.26, "reasoning": "", "content": "tail"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 766.59, "reasoning": "", "content": "`` when"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 773.13, "reasoning": "", "content": " empty)."}
+{"type": "chunk", "run_id": "python_code", "t_ms": 779.59, "reasoning": "", "content": "\n        - ``tail.prev``"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 786.02, "reasoning": "", "content": " is always the LRU entry ("}
+{"type": "chunk", "run_id": "python_code", "t_ms": 792.85, "reasoning": "", "content": "or ``head"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 799.71, "reasoning": "", "content": "`` when empty).\n    \"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 805.54, "reasoning": "", "content": "\n\n    __"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 811.28, "reasoning": "", "content": "slots__ = (\"head"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 817.92, "reasoning": "", "content": "\", \"tail\","}
+{"type": "chunk", "run_id": "python_code", "t_ms": 824.58, "reasoning": "", "content": " \"_size\")\n\n    def __init"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 831.3, "reasoning": "", "content": "__(self) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 836.64, "reasoning": "", "content": " self.head ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 842.85, "reasoning": "", "content": " _Node(key"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 848.13, "reasoning": "", "content": "=None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 853.4, "reasoning": "", "content": ", value=None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 859.13, "reasoning": "", "content": ", expires_at=None)"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 865.89, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 872.02, "reasoning": "", "content": " # type"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 878.81, "reasoning": "", "content": ": ignore[arg"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 885.68, "reasoning": "", "content": "-type]\n        self.tail = _"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 892.4, "reasoning": "", "content": "Node(key=None, value=None, expires"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 899.49, "reasoning": "", "content": "_at=None)  # type: ignore"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 905.53, "reasoning": "", "content": "[arg"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 912.28, "reasoning": "", "content": "-type]\n        self.head.next ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 918.93, "reasoning": "", "content": " self.tail\n        self.tail.prev"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 925.71, "reasoning": "", "content": " = self.head\n        self._size"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 932.17, "reasoning": "", "content": " = 0\n\n    def"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 938.88, "reasoning": "", "content": " __len__(self) -> int:"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 945.58, "reasoning": "", "content": "\n        return self._size\n\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 950.95, "reasoning": "", "content": " #"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 955.75, "reasoning": "", "content": " --"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 961.1, "reasoning": "", "content": " internal"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 966.44, "reasoning": "", "content": " helpers ---------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 972.17, "reasoning": "", "content": "\n\n    def _unlink"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 978.49, "reasoning": "", "content": "(self, node: _Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 985.22, "reasoning": "", "content": ", V]) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 990.95, "reasoning": "", "content": " \"\"\"Remove *"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 997.02, "reasoning": "", "content": "node* from the list in"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1003.85, "reasoning": "", "content": " O(1).\"\"\"\n        node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1010.48, "reasoning": "", "content": ".prev.next = node.next "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1016.06, "reasoning": "", "content": " # type"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1022.78, "reasoning": "", "content": ": ignore["}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1028.17, "reasoning": "", "content": "union-attr"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1034.98, "reasoning": "", "content": "]\n        node.next.prev = node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1041.35, "reasoning": "", "content": ".prev  # type: ignore"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1048.17, "reasoning": "", "content": "[union-attr]\n        node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1054.22, "reasoning": "", "content": ".prev = None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1061.0, "reasoning": "", "content": "\n        node.next = None\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1067.73, "reasoning": "", "content": " self._size -= 1\n\n   "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1074.39, "reasoning": "", "content": " def _push_front(self, node:"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1081.18, "reasoning": "", "content": " _Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1087.92, "reasoning": "", "content": ", V]) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1094.44, "reasoning": "", "content": " \"\"\"Insert *node* right"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1100.57, "reasoning": "", "content": " after head"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1106.17, "reasoning": "", "content": " (MRU position"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1113.01, "reasoning": "", "content": ")"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1119.91, "reasoning": "", "content": " in O(1).\"\"\"\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1125.99, "reasoning": "", "content": " first"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1132.54, "reasoning": "", "content": " = self.head.next\n        node.prev"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1139.0, "reasoning": "", "content": " = self.head\n        node.next"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1145.69, "reasoning": "", "content": " = first\n        self.head.next ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1152.4, "reasoning": "", "content": " node\n        first.prev = node\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1159.22, "reasoning": "", "content": "        self._size += 1\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1164.55, "reasoning": "", "content": "    #"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1170.44, "reasoning": "", "content": " -- public API ---------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1176.28, "reasoning": "", "content": "\n\n    def append"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1182.63, "reasoning": "", "content": "(self"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1189.42, "reasoning": "", "content": ", node: _Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1196.2, "reasoning": "", "content": ", V]) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1201.86, "reasoning": "", "content": " \"\"\"Add a brand"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1207.94, "reasoning": "", "content": "-new node at"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1213.74, "reasoning": "", "content": " the front"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1220.55, "reasoning": "", "content": " (most"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1227.12, "reasoning": "", "content": "-re"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1233.29, "reasoning": "", "content": "cently-used).\"\"\"\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1240.01, "reasoning": "", "content": "        self._push_front(node)\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1246.73, "reasoning": "", "content": "    def move"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1253.49, "reasoning": "", "content": "_to_front(self, node"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1260.27, "reasoning": "", "content": ": _Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1267.08, "reasoning": "", "content": ", V]) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1272.46, "reasoning": "", "content": " \"\"\"Prom"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1277.78, "reasoning": "", "content": "ote an"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1284.13, "reasoning": "", "content": " existing node to the front"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1290.96, "reasoning": "", "content": ".\"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1297.71, "reasoning": "", "content": "\n        self._unlink(node)\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1304.7, "reasoning": "", "content": "        self._push_front(node)\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1310.33, "reasoning": "", "content": "    def pop"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1316.74, "reasoning": "", "content": "_back"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1322.88, "reasoning": "", "content": "(self) -> Optional"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1329.06, "reasoning": "", "content": "[_Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1335.75, "reasoning": "", "content": ", V]]:\n        \"\"\"Remove"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1341.85, "reasoning": "", "content": " and return the least"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1347.39, "reasoning": "", "content": "-recently-used"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1353.06, "reasoning": "", "content": " node,"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1359.25, "reasoning": "", "content": " or *"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1365.19, "reasoning": "", "content": "None*.\"\"\"\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1370.79, "reasoning": "", "content": " if self._size"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1377.6, "reasoning": "", "content": " == 0:\n            return None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1384.32, "reasoning": "", "content": "\n        node = self.tail.prev\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1391.08, "reasoning": "", "content": "        assert"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1396.85, "reasoning": "", "content": " node is not None\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1403.68, "reasoning": "", "content": "        self._unlink(node)\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1409.85, "reasoning": "", "content": " return node\n\n    def remove"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1416.38, "reasoning": "", "content": "(self, node: _Node[K"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1423.21, "reasoning": "", "content": ", V]) -> None:\n       "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1428.58, "reasoning": "", "content": " \"\"\"Remove a"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1434.41, "reasoning": "", "content": " specific node.\"\"\""}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1441.24, "reasoning": "", "content": "\n        self._unlink(node)\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1446.88, "reasoning": "", "content": "    def iterate"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1452.72, "reasoning": "", "content": "_l"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1458.86, "reasoning": "", "content": "ru_first"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1465.27, "reasoning": "", "content": "(self):"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1471.38, "reasoning": "", "content": "\n        \"\"\"Yield nodes"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1477.03, "reasoning": "", "content": " from LRU →"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1482.93, "reasoning": "", "content": " MRU (use"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1488.56, "reasoning": "", "content": "ful for sweeps"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1494.8, "reasoning": "", "content": ").\"\"\"\n        current"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1501.47, "reasoning": "", "content": " = self.tail.prev\n        while current"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1508.22, "reasoning": "", "content": " is not None"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1514.79, "reasoning": "", "content": " and current is not self.head:\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1521.22, "reasoning": "", "content": "            yield current\n            current ="}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1527.22, "reasoning": "", "content": " current.prev\n\n\n# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1533.32, "reasoning": "", "content": "-----------\n# Cache"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1539.5, "reasoning": "", "content": " statistics\n# ----------------------------------------------------------------"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1545.85, "reasoning": "", "content": "-----------\n\n@dataclass\nclass"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1552.53, "reasoning": "", "content": " CacheStats:\n    hits: int"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1559.34, "reasoning": "", "content": " = 0\n    misses: int"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1565.58, "reasoning": "", "content": " = 0\n    ev"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1572.35, "reasoning": "", "content": "ictions: int = 0  "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1577.73, "reasoning": "", "content": " # capacity-driven"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1584.21, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1590.96, "reasoning": "", "content": "    expirations: int = "}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1597.24, "reasoning": "", "content": "0  # TTL-driven\n\n"}
+{"type": "chunk", "run_id": "python_code", "t_ms": 1603.07, "reasoning": "", "content": "    @property\n   "}
+{"type": "run_end", "run_id": "python_code", "dflash2": true, "ttft_ms": 28.3, "client_ttft_ms": 28.7, "wall_ms": 1604.18, "prompt_tokens": 58, "completion_tokens": 1024, "decode_tps": 650.2, "e2e_tps": 638.3, "accept_rate": 65.0, "server_log_line": "2026-12-05 05:54:08.694  INFO  req#10 done | openai-chat | output limit | prompt 58 | output 1,024 | cache 0 (0.0%) | TTFT 28.3 ms | total 1.6s | prefill 2.08k tok/s | decode 650.2 tok/s | dflash2 accepted 759/1,168 (65.0%)"}
+{"type": "run_start", "run_id": "zh_reasoning", "label": "Chinese Math Reasoning (Thinking ON, 512 tok)", "prompt": "请一步步推导并求解一元二次方程 5x^2 - 26x + 24 = 0，把两个根代回原方程验算，再配成顶点式并求出最小值。", "thinking": true, "dflash2": true}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 30.6, "reasoning": "We", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 37.1, "reasoning": " need to solve 5x² -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 43.72, "reasoning": " 26x + 24", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 49.83, "reasoning": " = 0.\n\nDisc", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 56.38, "reasoning": "riminant: 2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 62.96, "reasoning": "6² - 4·5·", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 69.7, "reasoning": "24 = 676 -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 76.49, "reasoning": " 480 = 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 82.32, "reasoning": "96 =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 88.42, "reasoning": " 14².\n\n", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 94.99, "reasoning": "Root", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 100.71, "reasoning": "s: (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 107.31, "reasoning": "26 ± 14)/1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 113.94, "reasoning": "0 = 40/10", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 120.64, "reasoning": " = 4, and", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 127.31, "reasoning": " 12/10 = ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 134.02, "reasoning": "6/5 = 1.2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 139.33, "reasoning": ".\n\nCheck", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 144.91, "reasoning": ": x=4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 151.39, "reasoning": ": 5·16 - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 158.14, "reasoning": "104 + 24 =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 164.93, "reasoning": " 80 - 104", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 171.74, "reasoning": " + 24 = 0 ✓", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 178.45, "reasoning": "\nx=6", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 184.91, "reasoning": "/5: 5·(", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 191.44, "reasoning": "36/25) - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 198.09, "reasoning": "26·(6/5)", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 204.76, "reasoning": " + 24 = 36", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 211.07, "reasoning": "/5 - 156", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 217.77, "reasoning": "/5 + 120/", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 223.62, "reasoning": "5 = 0", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 230.37, "reasoning": " ✓\n\nFact", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 236.72, "reasoning": "oring: 5x² -", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 243.42, "reasoning": " 26x + 24", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 249.89, "reasoning": " = (5x - 6", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 256.42, "reasoning": ")(x - 4).", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 262.27, "reasoning": " Check: 5x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 268.67, "reasoning": "² -20x -6x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 275.34, "reasoning": " +24 = 5x²", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 282.09, "reasoning": " -26x +24 ✓", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 288.81, "reasoning": "\n\n", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 295.48, "reasoning": "Vertex form: 5(x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 301.98, "reasoning": "² - 26/5 x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 308.27, "reasoning": ") + 24 = ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 314.78, "reasoning": "5[(x - 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 321.28, "reasoning": "3/5)² - 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 327.83, "reasoning": "69/25] + ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 334.52, "reasoning": "24 = 5(x - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 341.21, "reasoning": "13/5)² - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 347.84, "reasoning": "169/5 + 2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 354.6, "reasoning": "4 = 5(x - 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 361.33, "reasoning": "3/5)² - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 368.01, "reasoning": "169/5 + 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 374.74, "reasoning": "20/5 = 5(x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 381.42, "reasoning": " - 13/5)²", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 388.05, "reasoning": " - 4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 394.78, "reasoning": "9/5.\n\nMinimum", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 400.85, "reasoning": " value: -4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 407.43, "reasoning": "9/5 =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 414.07, "reasoning": " -9.8 at x = ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 420.75, "reasoning": "13/5 = 2.", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 426.35, "reasoning": "6.\n\nCheck", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 432.12, "reasoning": " via", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 437.66, "reasoning": " formula: c", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 443.32, "reasoning": " - b²/(4", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 449.83, "reasoning": "a) = 24 - ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 456.38, "reasoning": "676/20 = ", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 463.09, "reasoning": "24 - 33.8", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 469.78, "reasoning": " = -9.8 ✓. Also", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 474.68, "reasoning": " -D", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 481.15, "reasoning": "/(4a) = -19", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 487.78, "reasoning": "6/20 = -9", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 494.53, "reasoning": ".8 ✓.\n\nAlso note vertex", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 499.38, "reasoning": " x", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 504.64, "reasoning": " =", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 510.21, "reasoning": " 13/", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 516.26, "reasoning": "5 is", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 522.07, "reasoning": " midpoint of roots (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 528.68, "reasoning": "4 + 6", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 534.98, "reasoning": "/5)/2 = (", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 541.45, "reasoning": "2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 548.03, "reasoning": "0", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 553.56, "reasoning": "/5+", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 560.23, "reasoning": "6/5)/2 = (2", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 566.89, "reasoning": "6/5)/2 = 1", "content": ""}
+{"type": "chunk", "run_id": "zh_reasoning", "t_ms": 572.82, "reasoning": "3/5 ✓.", "content": ""}
+{"type": "run_end", "run_id": "zh_reasoning", "dflash2": true, "ttft_ms": 30.1, "client_ttft_ms": 30.6, "wall_ms": 573.88, "prompt_tokens": 68, "completion_tokens": 512, "decode_tps": 943.0, "e2e_tps": 892.2, "accept_rate": 82.4, "server_log_line": "2026-12-05 05:54:09.518  INFO  req#11 done | openai-chat | output limit | prompt 68 | output 512 | cache 0 (0.0%) | TTFT 30.1 ms | total 573 ms | prefill 2.31k tok/s | decode 943.0 tok/s | dflash2 accepted 426/517 (82.4%)"}
+{"type": "run_start", "run_id": "json_peak_plain", "label": "Baseline Structured JSON (No DFlash2, 1,024 tok)", "prompt": "Output a valid JSON array of objects from i=1 to i=150 where each object has keys id, square, cube, and is_even. Output only the raw JSON array.", "thinking": false, "dflash2": false}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 29.16, "reasoning": "", "content": "```"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 33.05, "reasoning": "", "content": "json"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 36.97, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 40.88, "reasoning": "", "content": "["}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 44.8, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 48.7, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 52.61, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 56.51, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 60.42, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 64.32, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 68.21, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 72.11, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 76.02, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 79.94, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 83.86, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 87.76, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 91.66, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 95.56, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 99.47, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 103.37, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 107.28, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 111.18, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 115.07, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 118.97, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 122.88, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 126.78, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 130.69, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 134.59, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 138.5, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 142.41, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 146.32, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 150.22, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 154.13, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 158.03, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 161.94, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 165.84, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 169.75, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 173.67, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 177.57, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 181.47, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 185.38, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 189.27, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 193.16, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 197.06, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 200.97, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 204.88, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 208.78, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 212.68, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 216.6, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 220.51, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 224.43, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 228.34, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 232.26, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 236.16, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 240.07, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 243.97, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 247.88, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 251.78, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 255.68, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 259.59, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 263.5, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 267.41, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 271.31, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 275.21, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 279.12, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 283.04, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 286.95, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 290.87, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 294.78, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 298.7, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 302.61, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 306.51, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 310.42, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 314.32, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 318.21, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 322.11, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 326.03, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 329.94, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 333.84, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 337.75, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 341.65, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 345.56, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 349.47, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 353.37, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 357.29, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 361.19, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 365.09, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 369.0, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 372.9, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 376.82, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 380.72, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 384.62, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 388.53, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 392.43, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 396.34, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 400.24, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 404.16, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 408.06, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 411.96, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 415.88, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 419.77, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 423.68, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 427.6, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 431.52, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 435.43, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 439.33, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 443.24, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 447.15, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 451.11, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 455.02, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 458.93, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 462.87, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 466.78, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 470.69, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 474.6, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 478.5, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 482.42, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 486.32, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 490.24, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 494.15, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 498.06, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 501.96, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 505.88, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 509.78, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 513.7, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 517.59, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 521.52, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 525.44, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 529.36, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 533.26, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 537.17, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 541.08, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 545.0, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 548.91, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 552.82, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 556.74, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 560.65, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 564.56, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 568.46, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 572.38, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 576.28, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 580.19, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 584.1, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 588.0, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 591.92, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 595.83, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 599.91, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 603.67, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 607.59, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 611.49, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 615.41, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 619.31, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 623.22, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 627.13, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 631.04, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 634.95, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 638.87, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 642.78, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 646.68, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 650.58, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 654.49, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 658.4, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 662.3, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 666.21, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 670.12, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 674.04, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 677.95, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 681.87, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 685.78, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 689.69, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 693.6, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 697.5, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 701.41, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 705.33, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 709.23, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 713.15, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 717.05, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 720.97, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 724.88, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 728.8, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 732.71, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 736.63, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 740.53, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 744.43, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 748.35, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 752.25, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 756.15, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 760.06, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 763.96, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 767.88, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 771.78, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 775.7, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 779.6, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 783.52, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 787.43, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 791.35, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 795.26, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 799.18, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 803.09, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 807.0, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 810.92, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 814.83, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 818.75, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 822.67, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 826.57, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 830.47, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 834.38, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 838.29, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 842.21, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 846.11, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 850.03, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 853.93, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 857.84, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 861.72, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 865.66, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 869.57, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 873.47, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 877.38, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 881.28, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 885.19, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 889.09, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 892.99, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 896.9, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 900.8, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 904.69, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 908.59, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 912.5, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 916.41, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 920.32, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 924.23, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 928.16, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 932.06, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 935.98, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 939.9, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 943.81, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 947.74, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 951.64, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 955.52, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 959.43, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 963.34, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 967.24, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 971.14, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 975.05, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 978.95, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 982.86, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 986.77, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 990.68, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 994.59, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 998.51, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1002.43, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1006.35, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1010.26, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1014.16, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1018.08, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1021.98, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1025.9, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1029.8, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1033.71, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1037.62, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1041.54, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1045.45, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1049.37, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1053.28, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1057.19, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1061.11, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1065.03, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1068.94, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1072.87, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1076.77, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1080.68, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1084.59, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1088.5, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1092.41, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1096.31, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1100.23, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1104.14, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1108.04, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1111.94, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1115.85, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1119.76, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1123.68, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1127.58, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1131.49, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1135.4, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1139.3, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1143.22, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1147.13, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1151.05, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1154.95, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1158.86, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1162.77, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1166.69, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1170.6, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1174.51, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1178.43, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1182.36, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1186.29, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1190.22, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1194.12, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1198.03, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1201.95, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1205.88, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1209.78, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1213.68, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1217.6, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1221.52, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1225.44, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1229.34, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1233.26, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1237.17, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1241.08, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1244.98, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1248.89, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1252.79, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1256.7, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1260.6, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1264.52, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1268.42, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1272.34, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1276.26, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1280.18, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1284.09, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1288.01, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1291.92, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1295.84, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1299.75, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1303.67, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1307.58, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1311.49, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1315.4, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1319.32, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1323.23, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1327.15, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1331.07, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1334.98, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1338.9, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1342.81, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1346.71, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1350.62, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1354.54, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1358.45, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1362.37, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1366.27, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1370.16, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1374.06, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1377.99, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1381.9, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1385.81, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1389.71, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1393.63, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1397.54, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1401.45, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1405.37, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1409.28, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1413.19, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1417.11, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1421.03, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1424.94, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1428.86, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1432.77, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1436.69, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1440.6, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1444.53, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1448.44, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1452.34, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1456.27, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1460.2, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1464.12, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1468.03, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1471.94, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1475.87, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1479.79, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1483.7, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1487.62, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1491.53, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1495.44, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1499.35, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1503.26, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1507.18, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1511.09, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1515.01, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1518.92, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1522.83, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1526.73, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1530.65, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1534.56, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1538.48, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1542.4, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1546.31, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1550.23, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1554.14, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1558.06, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1561.98, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1565.9, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1569.84, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1573.75, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1577.66, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1581.58, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1585.5, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1589.43, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1593.34, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1597.26, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1601.17, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1605.09, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1608.98, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1612.92, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1616.83, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1620.75, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1624.66, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1628.58, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1632.49, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1636.41, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1640.32, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1644.24, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1648.15, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1652.07, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1655.99, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1659.92, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1663.83, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1667.74, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1671.66, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1675.57, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1679.49, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1683.4, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1687.32, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1691.24, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1695.15, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1699.07, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1702.98, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1706.91, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1710.83, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1714.75, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1718.66, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1722.58, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1726.51, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1730.42, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1734.33, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1738.23, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1742.15, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1746.06, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1749.97, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1753.88, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1757.79, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1761.7, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1765.61, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1769.53, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1773.44, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1777.36, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1781.27, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1785.21, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1789.14, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1793.05, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1796.96, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1800.9, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1804.81, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1808.73, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1812.64, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1816.56, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1820.47, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1824.38, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1828.32, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1832.21, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1836.15, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1840.07, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1843.99, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1847.91, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1851.84, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1855.75, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1859.67, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1863.58, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1867.5, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1871.42, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1875.34, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1879.26, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1883.17, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1887.09, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1891.0, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1894.92, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1898.83, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1902.75, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1906.66, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1910.58, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1914.5, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1918.41, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1922.33, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1926.24, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1930.16, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1934.07, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1937.99, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1941.9, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1945.85, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1949.76, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1953.68, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1957.59, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1961.52, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1965.44, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1969.37, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1973.28, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1977.2, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1981.12, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1985.05, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1988.95, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1992.87, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 1996.77, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2000.69, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2004.6, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2008.52, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2012.44, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2016.37, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2020.28, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2024.19, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2028.11, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2032.02, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2035.94, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2039.87, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2043.78, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2047.71, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2051.64, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2055.55, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2059.49, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2063.41, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2067.33, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2071.24, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2075.17, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2079.1, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2083.01, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2086.93, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2090.84, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2094.77, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2098.68, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2102.61, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2106.54, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2110.47, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2114.38, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2118.29, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2122.21, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2126.13, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2130.04, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2133.96, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2137.88, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2141.79, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2145.7, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2149.62, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2153.54, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2157.46, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2161.37, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2165.29, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2169.21, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2173.13, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2177.05, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2180.96, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2184.88, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2188.8, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2192.7, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2196.6, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2200.52, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2204.44, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2208.36, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2212.29, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2216.21, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2220.13, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2224.06, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2227.99, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2231.92, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2235.87, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2239.79, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2243.7, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2247.61, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2251.53, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2255.45, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2259.36, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2263.27, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2267.19, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2271.1, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2275.02, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2278.94, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2282.86, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2286.77, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2290.7, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2294.62, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2298.53, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2302.45, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2306.37, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2310.28, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2314.2, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2318.12, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2322.04, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2325.96, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2329.88, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2333.8, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2337.71, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2341.63, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2345.55, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2349.47, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2353.4, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2357.32, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2361.25, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2365.17, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2369.1, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2373.01, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2376.93, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2380.84, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2384.76, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2388.68, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2392.59, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2396.51, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2400.43, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2404.36, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2408.29, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2412.21, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2416.13, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2420.05, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2423.98, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2427.9, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2431.82, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2435.74, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2439.67, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2443.59, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2447.49, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2451.41, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2455.34, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2459.26, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2463.21, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2467.12, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2471.04, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2474.96, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2478.88, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2482.81, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2486.74, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2490.67, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2494.6, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2498.52, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2502.44, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2506.36, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2510.27, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2514.19, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2518.11, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2522.03, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2525.97, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2529.88, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2533.8, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2537.73, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2541.65, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2545.58, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2549.49, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2553.41, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2557.34, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2561.25, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2565.17, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2569.08, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2573.01, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2576.93, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2580.87, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2584.78, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2588.69, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2592.6, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2596.52, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2600.45, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2604.38, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2608.3, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2612.23, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2616.16, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2620.09, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2624.01, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2627.94, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2631.87, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2635.78, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2639.7, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2643.62, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2647.55, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2651.47, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2655.41, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2659.33, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2663.26, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2667.18, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2671.11, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2675.04, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2678.95, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2682.88, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2686.81, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2690.73, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2694.65, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2698.58, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2702.5, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2706.43, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2710.35, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2714.26, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2718.18, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2722.1, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2726.03, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2729.96, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2733.89, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2737.82, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2741.75, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2745.68, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2749.62, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2753.55, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2757.49, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2761.41, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2765.34, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2769.27, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2773.18, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2777.11, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2781.03, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2784.96, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2788.89, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2792.81, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2796.74, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2800.66, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2804.58, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2808.5, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2812.42, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2816.35, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2820.27, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2824.2, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2828.12, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2832.05, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2835.97, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2839.88, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2843.81, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2847.74, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2851.66, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2855.58, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2859.5, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2863.43, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2867.37, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2871.32, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2875.24, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2879.17, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2883.1, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2887.03, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2890.96, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2894.88, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2898.8, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2902.73, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2906.64, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2910.57, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2914.5, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2918.42, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2922.35, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2926.28, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2930.21, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2934.13, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2938.06, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2941.98, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2945.9, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2949.81, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2953.74, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2957.67, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2961.59, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2965.52, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2969.44, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2973.37, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2977.3, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2981.23, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2985.16, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2989.08, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2993.01, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 2996.94, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3000.87, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3004.79, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3008.76, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3012.67, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3016.59, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3020.51, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3024.44, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3028.36, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3032.29, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3036.22, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3040.15, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3044.09, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3048.03, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3051.96, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3055.88, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3059.8, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3063.73, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3067.65, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3071.58, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3075.51, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3079.43, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3083.36, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3087.28, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3091.17, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3095.05, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3098.96, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3102.86, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3106.76, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3110.66, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3114.55, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3118.45, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3122.36, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3126.33, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3130.26, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3134.2, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3138.13, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3142.07, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3146.01, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3149.94, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3153.88, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3157.8, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3161.71, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3165.64, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3169.57, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3173.49, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3177.42, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3181.35, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3185.27, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3189.19, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3193.12, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3197.03, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3200.95, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3204.88, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3208.81, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3212.74, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3216.66, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3220.59, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3224.51, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3228.43, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3232.33, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3236.23, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3240.14, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3244.05, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3247.95, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3251.86, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3255.78, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3259.69, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3263.59, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3267.5, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3271.4, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3275.3, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3279.2, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3283.11, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3287.08, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3291.02, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3294.95, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3298.89, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3302.81, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3306.74, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3310.66, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3314.59, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3318.51, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3322.43, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3326.36, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3330.27, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3334.19, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3338.12, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3342.05, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3345.96, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3349.88, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3353.8, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3357.68, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3361.58, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3365.48, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3369.39, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3373.3, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3377.2, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3381.11, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3385.02, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3388.94, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3392.84, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3396.76, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3400.66, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3404.62, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3408.55, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3412.48, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3416.41, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3420.34, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3424.26, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3428.19, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3432.12, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3436.04, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3439.97, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3443.9, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3447.81, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3451.74, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3455.66, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3459.6, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3463.53, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3467.45, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3471.35, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3475.24, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3479.15, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3483.05, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3486.96, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3490.87, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3494.76, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3498.67, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3502.58, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3506.49, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3510.39, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3514.3, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3518.22, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3522.13, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3526.11, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3530.05, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3533.98, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3537.92, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3541.85, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3545.78, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3549.7, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3553.63, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3557.55, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3561.49, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3565.42, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3569.35, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3573.28, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3577.21, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3581.14, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3585.06, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3588.98, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3592.88, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3596.79, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3600.69, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3604.6, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3608.5, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3612.41, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3616.32, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3620.23, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3624.14, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3628.06, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3631.96, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3635.87, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3639.78, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3643.7, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3647.66, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3651.6, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3655.53, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3659.47, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3663.41, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3667.35, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3671.28, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3675.21, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3679.13, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3683.06, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3686.99, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3690.93, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3694.86, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3698.8, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3702.72, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3706.63, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3710.54, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3714.44, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3718.34, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3722.24, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3726.15, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3730.05, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3733.95, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3737.86, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3741.75, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3745.66, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3749.57, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3753.47, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3757.38, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3761.28, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3765.26, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3769.21, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3773.15, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3777.07, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3781.0, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3784.96, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3788.9, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3792.83, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3796.78, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3800.7, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3804.63, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3808.56, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3812.49, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3816.41, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3820.33, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3824.27, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3828.2, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3832.1, "reasoning": "", "content": "8"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3836.01, "reasoning": "", "content": "7"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3839.91, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3843.82, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3847.72, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3851.63, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3855.53, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3859.43, "reasoning": "", "content": "true"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3863.35, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3867.26, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3871.18, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3875.08, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3878.99, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3882.89, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3886.88, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3890.81, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3894.75, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3898.7, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3902.64, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3906.57, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3910.51, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3914.45, "reasoning": "", "content": "2"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3918.37, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3922.29, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3926.22, "reasoning": "", "content": "cube"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3930.14, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3934.08, "reasoning": "", "content": "5"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3938.02, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3941.97, "reasoning": "", "content": "3"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3945.91, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3949.84, "reasoning": "", "content": "9"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3953.75, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3957.66, "reasoning": "", "content": "is"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3961.57, "reasoning": "", "content": "_even"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3965.48, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3969.38, "reasoning": "", "content": "false"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3973.29, "reasoning": "", "content": "},"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3977.2, "reasoning": "", "content": "\n"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3981.11, "reasoning": "", "content": " "}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3985.03, "reasoning": "", "content": " {\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3988.94, "reasoning": "", "content": "id"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3992.84, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 3996.74, "reasoning": "", "content": "4"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4000.66, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4004.62, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4008.56, "reasoning": "", "content": "square"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4012.5, "reasoning": "", "content": "\":"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4016.44, "reasoning": "", "content": "1"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4020.38, "reasoning": "", "content": "6"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4024.32, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4028.24, "reasoning": "", "content": "0"}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4032.19, "reasoning": "", "content": ",\""}
+{"type": "chunk", "run_id": "json_peak_plain", "t_ms": 4036.12, "reasoning": "", "content": "cube"}
+{"type": "run_end", "run_id": "json_peak_plain", "dflash2": false, "ttft_ms": 28.8, "client_ttft_ms": 29.16, "wall_ms": 4037.3, "prompt_tokens": 62, "completion_tokens": 1024, "decode_tps": 255.6, "e2e_tps": 253.6, "accept_rate": null, "server_log_line": "2026-12-05 05:56:32.182  INFO  req#2 done | openai-chat | output limit | prompt 62 | output 1,024 | cache 0 (0.0%) | TTFT 28.8 ms | total 4.0s | prefill 2.18k tok/s | decode 255.6 tok/s"}
