@@ -1,0 +1,141 @@
+{
+  "gguf_file": "Qwen4-35B-A3B-Heretic-Q4_K_M.gguf",
+  "gguf_meta": {
+    "file": "Qwen4-35B-A3B-Heretic-Q4_K_M.gguf",
+    "gguf_version": 3,
+    "n_tensors": 912,
+    "file_bytes": 36582638240,
+    "file_gb": 36.583,
+    "file_gib": 34.07,
+    "total_tensor_gb": 36.572,
+    "ple_type": "Q5_0",
+    "ple_gb": 14.08,
+    "ple_gib": 13.113,
+    "active_ram_gb": 22.491,
+    "active_ram_gib": 20.947,
+    "blk40_gb": 0.575,
+    "total_params_b": 56.377,
+    "avg_bpw": 5.19,
+    "categories": {
+      "routed_exps": {
+        "count": 123,
+        "gb": 20.0257,
+        "types": {
+          "Q4_K": 102,
+          "Q6_K": 21
+        }
+      },
+      "per_layer_token_embd": {
+        "count": 1,
+        "gb": 14.0803,
+        "types": {
+          "Q5_0": 1
+        }
+      },
+      "attn": {
+        "count": 219,
+        "gb": 1.0341,
+        "types": {
+          "BF16": 82,
+          "F32": 63,
+          "Q4_K": 53,
+          "Q6_K": 21
+        }
+      },
+      "output.weight": {
+        "count": 1,
+        "gb": 0.4172,
+        "types": {
+          "Q6_K": 1
+        }
+      },
+      "hyper_conn": {
+        "count": 129,
+        "gb": 0.3648,
+        "types": {
+          "BF16": 86,
+          "F32": 43
+        }
+      },
+      "token_embd.weight": {
+        "count": 1,
+        "gb": 0.2861,
+        "types": {
+          "Q4_K": 1
+        }
+      },
+      "ssm": {
+        "count": 180,
+        "gb": 0.1534,
+        "types": {
+          "BF16": 30,
+          "F32": 120,
+          "Q4_K": 30
+        }
+      },
+      "router": {
+        "count": 41,
+        "gb": 0.086,
+        "types": {
+          "F32": 41
+        }
+      },
+      "shared_exp": {
+        "count": 164,
+        "gb": 0.0786,
+        "types": {
+          "F32": 41,
+          "Q4_K": 102,
+          "Q6_K": 21
+        }
+      },
+      "norms_other": {
+        "count": 47,
+        "gb": 0.0336,
+        "types": {
+          "BF16": 22,
+          "F32": 24,
+          "Q4_K": 1
+        }
+      },
+      "ple_other": {
+        "count": 6,
+        "gb": 0.012,
+        "types": {
+          "BF16": 1,
+          "F32": 3,
+          "Q4_K": 2
+        }
+      }
+    }
+  },
+  "mode": "ppl+smoke",
+  "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+  "ppl": {
+    "ppl": 7.9249,
+    "ppl_stderr": 0.12001,
+    "ctx_size": 512,
+    "chunks": 128,
+    "tokens_evaluated": 65536,
+    "eval_tok_s": null,
+    "elapsed_sec": 83.3
+  },
+  "zh_cjk_sha256": "24119073f87b98681b06bbdd87807315b2eb1442c65ece1339de1a6498882756",
+  "zh_ppl": {
+    "ppl": 14.451,
+    "ppl_stderr": 0.35007,
+    "ctx_size": 512,
+    "chunks": 64,
+    "tokens_evaluated": 32768,
+    "eval_tok_s": null,
+    "elapsed_sec": 25.5
+  },
+  "smoke": {
+    "smoke_ok": true,
+    "smoke_elapsed_sec": 2.38,
+    "en_preview": "A hash table collision occurs when two different keys produce the same hash index, causing them to map to the same slot in the table. One common resolution is **chaining**, where each slot maintains a linked list of entr",
+    "zh_preview": "## 快速排序的时间复杂度\n\n**平均时间复杂度：** 快速排序的平均时间复杂度为 **O(n log n)**，即通过选取基准元素（pivot）将数组分为两部分，递归排序，平均每层划分耗时 O(n)，共 log n 层。\n\n**最坏情况：** 当每次选取的基准元素恰好是当前区间的**最大值或最小值**时（如数组已有序且总是选首/尾元素为基准），划分极",
+    "server_vram_mib": 21998,
+    "server_rss_mib": 645.3
+  }
+}

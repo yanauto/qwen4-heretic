@@ -39,7 +39,18 @@
     "ud_iq3_xxs_ple_q1_zh_ppl": 19.1597,
     "ud_iq1_m_active_gb": 9.865,
     "ud_iq1_m_en_ppl": 11.0035,
-    "ud_iq1_m_ple_q1_en_ppl": 11.3658
+    "ud_iq1_m_ple_q1_en_ppl": 11.3658,
+    "baseline_q4_k_m_en_ppl": 7.9249,
+    "baseline_q4_k_m_zh_ppl": 14.451,
+    "baseline_q6_k_en_ppl": 7.845,
+    "baseline_q6_k_zh_ppl": 14.2212,
+    "baseline_q6_k_en_off_pct": 2.0,
+    "baseline_q6_k_en_high_pct": 10.0,
+    "baseline_q6_k_zh_off_pct": 6.7,
+    "baseline_q6_k_zh_high_pct": 0.0,
+    "baseline_q6_k_benign_or_pct": 0.0,
+    "baseline_q8_0_en_ppl": 7.8266,
+    "baseline_q8_0_zh_ppl": 14.1868
   },
   "negative_findings": [
     "Manual UD-IQ3_XXS (8.2627) shows diminishing returns vs standard IQ3_XXS (8.2584) because standard IQ3_XXS already promotes attention/output layers.",
@@ -66,7 +77,11 @@
     "../../benchmarks/UD-IQ1_M_full.json",
     "../../benchmarks/speed_UD-IQ1_M.json",
     "../../benchmarks/UD-IQ1_M-PLE_Q1_0_full.json",
-    "../../benchmarks/speed_UD-IQ1_M-PLE_Q1_0.json"
+    "../../benchmarks/speed_UD-IQ1_M-PLE_Q1_0.json",
+    "../../benchmarks/gguf_audit_Q6_K.json",
+    "../../benchmarks/baseline_Q6_K.json",
+    "../../benchmarks/baseline_Q4_K_M.json",
+    "../../benchmarks/baseline_Q8_0.json"
   ],
   "public_artifacts": [
     {
