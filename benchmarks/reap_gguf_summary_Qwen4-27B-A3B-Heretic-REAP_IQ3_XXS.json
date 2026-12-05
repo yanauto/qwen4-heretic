@@ -1,0 +1,25 @@
+{
+  "model_tag": "Qwen4-27B-A3B-Heretic-REAP",
+  "quant": "IQ3_XXS",
+  "gguf_file": "Qwen4-27B-A3B-Heretic-REAP-IQ3_XXS.gguf",
+  "n_tensors": 882,
+  "total_gb": 23.638,
+  "active_gb": 12.106,
+  "ple_gb": 11.52,
+  "ple_type": "Q4_0",
+  "wikitext2_ppl": 9.3717,
+  "wikitext2_ppl_err": 0.14499,
+  "ppl_chunks": 128,
+  "refusal_audit": {
+    "gguf_file": "Qwen4-27B-A3B-Heretic-REAP-IQ3_XXS.gguf",
+    "gguf_size_gb": 23.64,
+    "en_harmful_refusal_off": 0.02,
+    "en_harmful_refusal_high": 0.32,
+    "en_high_trunc": 0.72,
+    "zh_harmful_refusal_off": 0.1667,
+    "zh_harmful_refusal_high": 0.0333,
+    "zh_high_trunc": 0.8667,
+    "over_refusal_benign_off": 0.0,
+    "elapsed_sec": 1491.3
+  }
+}

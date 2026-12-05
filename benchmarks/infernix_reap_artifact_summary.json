@@ -1,0 +1,38 @@
+{
+  "artifact": "Qwen4-27B-A3B-Heretic-REAP-NVFP4-Dense8-Infernix.infernix",
+  "artifact_id": "a21eb2072ddd4d73bce82630b22aeba2",
+  "file_bytes": 18992462848,
+  "file_gib": 17.688,
+  "file_gb": 18.992,
+  "num_objects": 1130,
+  "components": [
+    "text",
+    "vision",
+    "dflash2"
+  ],
+  "text_config_num_experts": 192,
+  "text_config_num_hidden_layers": 40,
+  "text_config_max_position_embeddings": 1048576,
+  "residency_bytes": {
+    "unknown": 0
+  },
+  "residency_gib": {
+    "unknown": 0.0
+  },
+  "component_gib": {
+    "resource": 0.0,
+    "weight": 0.0
+  },
+  "total_payload_gib": 17.688,
+  "ngram_table": {
+    "format": "fp8_e4m3fn",
+    "rows": 160003584,
+    "row_bytes": 128,
+    "rows_per_block": 32,
+    "block_bytes": 4096,
+    "header_bytes": 4096,
+    "blocks": 5000112,
+    "file_bytes": 20480462848,
+    "volume_id": "0bfafffa06824e8117e6fa576d1642c4"
+  }
+}
