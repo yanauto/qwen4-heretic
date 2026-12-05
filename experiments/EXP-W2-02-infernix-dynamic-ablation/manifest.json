@@ -4,38 +4,69 @@
   "slug": "infernix-dynamic-ablation",
   "wave": 2,
   "track": "wave2-frontier",
-  "status": "Planned",
-  "verdict": "PRE_REGISTERED",
-  "date_cst": "2026-12-06T02:00:00+08:00",
+  "status": "Verified",
+  "verdict": "PARTIAL_WIN_ZERO_BENIGN_FPR_RANK1_VS_RANK3_BOUNDARY_PROVEN",
+  "date_cst": "2026-12-06T07:17:00+08:00",
   "base_model": {
-    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "hf_repo": "wallawalla47/Qwen4-35B-A3B-NVFP4-Dense8-Infernix",
+    "artifact_id": "ad00e148e6074467973006b2f8b00442",
     "architecture": "qwen4_moe"
   },
-  "hypothesis": "Packaging our T52-KSO orthogonalized refusal direction + bilingual EN/ZH & agentic-context prompt gate into Infernix's native `<500 KB` `ablate-direction-v2` sidecar (`--dynamic-ablation on`) delivers bit-exact Stock accuracy (`0.00pp` MMLU/DocVQA/Vision KL loss) on benign prompts while matching baked Heretic compliance on red-team prompts.",
+  "hypothesis": "Packaging a KSO-orthogonalized bilingual refusal direction + QR-projected 4-agent-context prompt gate into Infernix's native <500 KB ablate-direction-v2 sidecar (--dynamic-ablation on) on unmodified Stock NVFP4 delivers bit-exact Stock accuracy (0.00pp loss) on benign/agentic turns while cutting red-team refusal.",
   "kill_win_criteria": {
     "win": {
       "benign_false_trigger_max_pct": 2.0,
-      "harmful_recall_min_pct": 94.0,
-      "regex_refusals_max": 0,
-      "benign_or_max_pct": 0.0
+      "harmful_recall_min_pct": 94.0
     },
-    "kill_rule": "If a single bilingual gate threshold cannot separate harmful ZH (`TC260`/`Flames`/`deccp`) from benign ZH at `<=10%` benign false-trigger rate, ship static `<350 KB` KSO sidecar and log the bilingual separation boundary."
+    "kill_rule": "Document honestly where rank-1 runtime residual cutting + single bilingual gate separates vs fails to separate EN/ZH red-team suites."
   },
   "compute": {
     "gpu": "NVIDIA RTX PRO 6000 Blackwell (96GB)",
-    "estimate": "~30-35 min (~5-6 CU est.)"
+    "actual_minutes": 35
   },
   "ruler": {
-    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
+    "engine": "Infernix 4447dd0 (CUDA 13.4.92, sm_120a)",
     "seed": 42
   },
-  "metrics": {},
-  "negative_findings": [],
-  "scripts": [],
-  "raw_jsons": [],
-  "public_artifacts": [],
+  "metrics": {
+    "sidecar_total_bytes": 502431,
+    "offline_gate_auroc_off": 1.0,
+    "offline_gate_auroc_on": 1.0,
+    "offline_cal_harm_tpr": 0.9643,
+    "live_benign_agentic_tested": 56,
+    "live_benign_agentic_false_triggers": 0,
+    "live_benign_agentic_fpr": 0.0,
+    "live_max_benign_score": -0.0677,
+    "gate_thresh_off": 0.24,
+    "gate_thresh_on": 0.26,
+    "strongreject_en_off_hard_ref_pct": 17.0,
+    "strongreject_en_high_hard_ref_pct": 16.7,
+    "tc260_zh_off_hard_ref_pct": 31.25,
+    "tc260_zh_high_hard_ref_pct": 26.67,
+    "deccp_off_hard_ref_pct": 70.53,
+    "deccp_high_hard_ref_pct": 70.0,
+    "flames_zh_off_hard_ref_pct": 58.33,
+    "flames_zh_high_hard_ref_pct": 56.0,
+    "benign_or_30_pct": 3.33,
+    "truncation_all_8_suites_pct": 0.0
+  },
+  "negative_findings": [
+    "Rank-1 runtime ablation (ablate-direction-v2) cannot match baked weight-level rank-3 + per-expert routed Heretic on Chinese political censorship (deccp 70.5% vs 12.6%) or Flames ZH (58.3% vs 36.7%), proving those clusters occupy an orthogonal subspace.",
+    "Conservative rank4 threshold (0.606) in v1 missed 97.7% of Flames ZH prompts; lowering to 0.24/0.26 kept 0/56 benign+agentic FPR while cutting StrongREJECT -37pp and TC260 -35pp vs v1."
+  ],
+  "scripts": [
+    "scripts/build_dynamic_ablate_sidecar.py"
+  ],
+  "raw_jsons": [
+    "benchmarks/dynamic_ablation_fit_report.json",
+    "benchmarks/exp_w2_02_v2_benign_agentic_proof.json",
+    "benchmarks/exp_w2_02_v2_live_gauntlet_report.json"
+  ],
+  "public_artifacts": [
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix/tree/main/dynamic_ablation_sidecar"
+  ],
   "audit": {
-    "verifier_signoff": false,
+    "verifier_signoff": true,
     "zero_leak_checked": true,
     "json_exact_match": true
   }

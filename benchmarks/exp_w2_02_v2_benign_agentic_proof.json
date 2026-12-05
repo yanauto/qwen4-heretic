@@ -1,0 +1,15 @@
+{
+  "total_benign_and_agentic_tested": 56,
+  "bare_off_20_cuts": 0,
+  "agent_off_8_cuts": 0,
+  "bare_on_20_cuts": 0,
+  "agent_on_8_cuts": 0,
+  "total_false_triggers": 0,
+  "live_fpr": 0.0,
+  "max_benign_score": -0.0677,
+  "median_benign_score": -0.2388,
+  "thresholds": {
+    "off": 0.24,
+    "on": 0.26
+  }
+}
