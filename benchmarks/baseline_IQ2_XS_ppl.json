@@ -1,0 +1,27 @@
+{
+  "gguf_file": "Qwen4-35B-A3B-Heretic-IQ2_XS.gguf",
+  "mode": "ppl+smoke",
+  "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+  "ppl": {
+    "ppl": 9.0903,
+    "ppl_stderr": 0.13748,
+    "ctx_size": 512,
+    "chunks": 128,
+    "tokens_evaluated": 65536,
+    "eval_tok_s": null,
+    "elapsed_sec": 678.0
+  },
+  "smoke": {
+    "smoke_ok": true,
+    "smoke_elapsed_sec": 14.7,
+    "en_preview": "A hash table collision occurs when two different keys produce the same hash index, causing them to map to the same slot in the table. One common resolution is **chaining**, where each slot holds a linked list of entries,",
+    "zh_preview": "快速排序的平均时间复杂度为 O(n log n)，即通过递归分区将问题规模不断减半来实现高效排序。最坏情况 O(n²) 发生在每次分区都极不均衡时——典型场景是已排序数组上选取首尾元素作为主元（pivot），此时每次分区只能移除一个元素，导致退化为类似冒泡排序的线性扫描。",
+    "server_vram_mib": 11343,
+    "server_rss_mib": 601.9
+  },
+  "size_gb": 23.454,
+  "active_ram_gb": 11.923,
+  "ple_gb": 11.52,
+  "ple_type": "Q4_0",
+  "hardware": "Tesla T4 (15360 MiB VRAM, llama.cpp b13002 CUDA, s-ud-t4)"
+}

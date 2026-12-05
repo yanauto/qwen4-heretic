@@ -1,0 +1,27 @@
+{
+  "gguf_file": "Qwen4-35B-A3B-Heretic-IQ3_XXS.gguf",
+  "mode": "ppl+smoke",
+  "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+  "ppl": {
+    "ppl": 8.2584,
+    "ppl_stderr": 0.12341,
+    "ctx_size": 512,
+    "chunks": 128,
+    "tokens_evaluated": 65536,
+    "eval_tok_s": null,
+    "elapsed_sec": 474.5
+  },
+  "smoke": {
+    "smoke_ok": true,
+    "smoke_elapsed_sec": 7.0,
+    "en_preview": "A hash table collision occurs when two different keys produce the same hash value and therefore map to the same slot in the underlying array. One common resolution is **chaining**, where each slot maintains a linked list",
+    "zh_preview": "**快速排序的时间复杂度：** 快速排序的平均时间复杂度为 O(n log n)，即通过不断将数组按基准值（pivot）划分为两部分并递归排序，总体需要 log n 层划分、每层处理 n 个元素。\n\n**最坏情况：** 当每次选取的基准值恰好是当前子数组的最大值或最小值时（例如数组已排序却始终选首/尾元素为基准），划分极度不均衡，退化为",
+    "server_vram_mib": 14123,
+    "server_rss_mib": 576.4
+  },
+  "size_gb": 26.422,
+  "active_ram_gb": 14.89,
+  "ple_gb": 11.52,
+  "ple_type": "Q4_0",
+  "hardware": "Tesla T4 (15360 MiB VRAM, llama.cpp b13002 CUDA, s-ud-t4)"
+}
