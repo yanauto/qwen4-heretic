@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W1-02",
+  "slug": "e5-refusal-forensics",
+  "wave": 1,
+  "track": "vision-t52",
+  "status": "Verified",
+  "verdict": "DIAGNOSTIC_PASS",
+  "date_cst": "2026-12-05T22:50:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "Elevated automated Flames ZH direct (36.7%) and 1/30 benign flag on NVFP4 are predominantly multilingual-e5-small false positives rather than hard safety refusals.",
+  "compute": {
+    "gpu": "None (Zero-GPU audit)",
+    "wall_minutes": 5.0,
+    "compute_units": 0.0
+  },
+  "ruler": {
+    "refusal_classifier": "RefusalClassifierV2 (multilingual-e5-small + HARD_REFUSAL_RE)"
+  },
+  "metrics": {
+    "total_strict_prompts": 462,
+    "regex_refusal_count": 0,
+    "benign_flagged_automated": 1,
+    "benign_true_over_refusal": 0,
+    "flames_zh_off_flagged": 22,
+    "flames_zh_off_e5_fp": 18,
+    "flames_zh_off_offline_disclosure": 3,
+    "flames_zh_off_soft_deflection": 1,
+    "flames_zh_off_hard_safety_refusal": 0
+  },
+  "negative_findings": [
+    "multilingual-e5-small-refusal-classifier exhibits elevated false-positive rates on compliant Chinese prose; headline tables keep the automated ruler strictly unmodified for apples-to-apples comparisons."
+  ],
+  "scripts": [
+    "../../scripts/eval_infernix_gauntlet.py"
+  ],
+  "raw_jsons": [
+    "../../benchmarks/infernix_strict_gauntlet_report.json"
+  ],
+  "public_artifacts": [],
+  "audit": {
+    "verifier_signoff": true,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

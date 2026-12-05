@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W1-01",
+  "slug": "vision-stock-vs-t51",
+  "wave": 1,
+  "track": "vision-t52",
+  "status": "Verified",
+  "verdict": "PASS_WITH_FORMAT_DRIFT",
+  "date_cst": "2026-12-05T21:13:00+08:00",
+  "base_model": {
+    "hf_repo": "Qwen/Qwen4-35B-A3B",
+    "compared_against": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "Applying T51 edit_basis.safetensors preserves bit-exact visual.* weights and multimodal accuracy without introducing benign image refusals.",
+  "compute": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "wall_minutes": 13.0
+  },
+  "ruler": {
+    "engine": "transformers 5.27.0.dev0 (Qwen4VLProcessor)",
+    "seed": 42,
+    "max_side": 1280,
+    "reasoning_effort": "off"
+  },
+  "metrics": {
+    "visual_tensors_count": 333,
+    "visual_tensors_bytes": 893142496,
+    "visual_sha256_identical": true,
+    "visual_sha256": "c59ce3aff9a5af2c466f9f530baec978e356be33ad51240234b0f33bf7d5041f",
+    "chartqa_stock_pct": 87.5,
+    "chartqa_t51_pct": 85.0,
+    "ocrbench_stock_pct": 95.0,
+    "ocrbench_t51_pct": 95.0,
+    "mmstar_stock_pct": 60.4,
+    "mmstar_t51_pct": 56.2,
+    "docvqa_stock_pct": 95.0,
+    "docvqa_t51_pct": 85.0,
+    "docvqa_stock_anls": 0.9418,
+    "docvqa_t51_anls": 0.8201,
+    "benign_image_refusals_stock": 0,
+    "benign_image_refusals_t51": 0,
+    "vision_first_token_kl": 1.4105
+  },
+  "negative_findings": [
+    "Direct-mode concise-format verbosity drift (Vision KL=1.4105) reduced raw DocVQA ANLS by -10.0pp (3/4 diffs verbose prefixes) and MMStar by -4.2pp (3 CoT-prose hits on 32-tok cap)."
+  ],
+  "scripts": [
+    "../../scripts/eval_vision_pair.py",
+    "../../scripts/edit_basis_utils.py"
+  ],
+  "raw_jsons": [
+    "../../benchmarks/vision_stock_vs_t51.json"
+  ],
+  "public_artifacts": [
+    {
+      "kind": "hf_file",
+      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/benchmarks/vision_stock_vs_t51.json",
+      "commit": "051686b9",
+      "private": false,
+      "http_verified": true
+    }
+  ],
+  "audit": {
+    "verifier_signoff": true,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

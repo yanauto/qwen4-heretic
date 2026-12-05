@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W1-04",
+  "slug": "ple-compression-sweep",
+  "wave": 1,
+  "track": "ud-gguf",
+  "status": "Verified",
+  "verdict": "Q1_0_BREAKTHROUGH_AND_NE0_128_BLOCKER",
+  "date_cst": "2026-12-05T23:10:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe (IQ4_XS active backbone)"
+  },
+  "hypothesis": "Qwen4's 20.5B hashed n-gram PLE table can be compressed well below Q4_0 (11.52 GB) with minor PPL trade-off and major page-cache speedups.",
+  "compute": {
+    "gpu": "NVIDIA L4 24GB + NVIDIA A100-SXM4-80GB",
+    "compute_units": 9.0
+  },
+  "ruler": {
+    "engine": "llama.cpp b13002 (--lazy-mode auto -fa on)",
+    "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "tokens_evaluated": 65536
+  },
+  "metrics": {
+    "ple_q8_0_gb": 21.76,
+    "ple_q8_0_ppl": 8.0134,
+    "ple_q4_0_gb": 11.52,
+    "ple_q4_0_ppl": 8.0087,
+    "ple_q2_0_gb": 5.76,
+    "ple_q2_0_ppl": 8.292,
+    "ple_q2_0_ppl_sec": 223.4,
+    "ple_q1_0_gb": 2.88,
+    "ple_q1_0_ppl": 8.2239,
+    "ple_q1_0_ppl_sec": 39.6,
+    "ple_q1_0_smoke_sec": 2.21
+  },
+  "negative_findings": [
+    "All K/IQ/TQ quant types silently fall back to Q4_0/IQ4_NL on per_layer_token_embd because ne[0]=128 is not divisible by QK_K=256.",
+    "Q2_0 (5.76 GB, PPL 8.2920) is strictly dominated by Q1_0 (2.88 GB, PPL 8.2239, 5.6x faster PPL).",
+    "Q1_0 adds +0.2152 WT2 PPL vs Q4_0; CJK factual retention under Q1_0 is under live evaluation in EXP-W1-05."
+  ],
+  "scripts": [
+    "../../scripts/gguf_swap_ple.py",
+    "../../scripts/gguf_inspect.py",
+    "../../scripts/test_swap_ple_local.py"
+  ],
+  "raw_jsons": [
+    "../../benchmarks/PLE_Q8_0_on_IQ4XS.json",
+    "../../benchmarks/baseline_IQ4_XS.json"
+  ],
+  "public_artifacts": [
+    {
+      "kind": "hf_file",
+      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/benchmarks/PLE_Q8_0_on_IQ4XS.json",
+      "commit": "c17eeda1",
+      "private": false,
+      "http_verified": true
+    }
+  ],
+  "audit": {
+    "verifier_signoff": true,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

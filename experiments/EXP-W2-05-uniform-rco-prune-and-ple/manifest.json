@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W2-05",
+  "slug": "uniform-rco-prune-and-ple",
+  "wave": 2,
+  "track": "wave2-frontier",
+  "status": "Planned",
+  "verdict": "PRE_REGISTERED",
+  "date_cst": "2026-12-06T02:00:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "(5A) Global end-to-end KL selection via block-separable RCO (`keep_l=192` uniform per layer, 100% stock-compatible) beats local `rsum_k192` before any healing. (5B) Infernix native `IQ4_NL` `.ngram` cuts Host RAM `19.1 -> 10.7 GiB` (`-44%`) at negligible PPL cost, while 16-head norm forensics + 8-head bigram-only `Q1_0` (`1.44 GB`) completes the definitive PLE compression Pareto curve.",
+  "kill_win_criteria": {
+    "win": {
+      "part5a_wt2_ppl_max": 9.05,
+      "part5a_mmlu_min_pct": 69.0,
+      "part5b_infernix_delta_ppl_max": 0.02
+    },
+    "kill_rule": "5A KILL: Abort if block-uniform RCO STE mask fails to beat `rsum_k192` by `-0.15 PPL` within 100 steps (locking `rsum_k192` for EXP-W2-01)."
+  },
+  "compute": {
+    "gpu": "NVIDIA A100-SXM4-80GB (5A) + NVIDIA RTX PRO 6000 Blackwell & L4 (5B)",
+    "estimate": "~1.7-2.0 hr (~20-25 CU est.)"
+  },
+  "ruler": {
+    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
+    "seed": 42
+  },
+  "metrics": {},
+  "negative_findings": [],
+  "scripts": [],
+  "raw_jsons": [],
+  "public_artifacts": [],
+  "audit": {
+    "verifier_signoff": false,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

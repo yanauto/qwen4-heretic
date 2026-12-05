@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W2-03",
+  "slug": "rco-gguf-kl-optimal",
+  "wave": 2,
+  "track": "wave2-frontier",
+  "status": "Planned",
+  "verdict": "PRE_REGISTERED",
+  "date_cst": "2026-12-06T02:00:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "Optimizing per-tensor GGUF quant-type assignments across Qwen4's 40 hybrid layers via `IST-DASLab/RCO` Riemannian manifold KL minimization strictly beats manual UD-GGUF heuristics at exact `10.0 GB` and `14.5 GB` active-RAM budgets (+ `2.88 GB PLE Q1_0`).",
+  "kill_win_criteria": {
+    "win": {
+      "delta_ppl_vs_ud_max": -0.15,
+      "en_off_max_pct": 3.0,
+      "zh_off_max_pct": 10.0,
+      "benign_or_max_pct": 0.0
+    },
+    "kill_rule": "If `RCO-10G` fails to beat `UD-IQ1_M` by at least `-0.10 PPL` at iso-size, stop before running the `14.5 GB` budget and publish the honest RCO-vs-UD table."
+  },
+  "compute": {
+    "gpu": "NVIDIA A100-SXM4-80GB (+ L4/CPU candidate quantizer)",
+    "estimate": "~1.8-2.2 hr (~24-29 CU est.)"
+  },
+  "ruler": {
+    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
+    "seed": 42
+  },
+  "metrics": {},
+  "negative_findings": [],
+  "scripts": [],
+  "raw_jsons": [],
+  "public_artifacts": [],
+  "audit": {
+    "verifier_signoff": false,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

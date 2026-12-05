@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W2-00",
+  "slug": "frontier-triage-blockers",
+  "wave": 2,
+  "track": "frontier-scout",
+  "status": "Blocked / Infeasible",
+  "verdict": "ZERO_GPU_GUARD_5PLUS_BLOCKERS_PROVEN",
+  "date_cst": "2026-12-06T01:55:00+08:00",
+  "base_model": {
+    "hf_repo": "Qwen/Qwen4-35B-A3B",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "Static source-code verification against transformers 5.27, llama.cpp b13002, and Infernix eliminates infeasible Wave 2 branches at zero GPU cost.",
+  "compute": {
+    "gpu": "None (Zero-GPU static audit)",
+    "wall_minutes": 12.0,
+    "compute_units": 0.0
+  },
+  "ruler": {
+    "engine": "Source code audit (llama.cpp b13002, Infernix 9c3ac59, transformers 5.27.0.dev0)"
+  },
+  "metrics": {
+    "hard_blockers_proven": 6,
+    "rejected_low_roi": 4,
+    "cu_saved_estimate": 250
+  },
+  "negative_findings": [
+    "prism.hadamard throws on LLM_ARCH_QWEN4EXP (llama-model.cpp:2256-2269).",
+    "llama.cpp build_cvec is never called in qwen4exp.cpp (silent NO-OP).",
+    "Non-uniform per-layer num_experts is blocked in transformers, llama.cpp, and Infernix.",
+    "Infernix --loop-adapter is Qwen3.5/3.8 dense only, not qwen4_exp.",
+    "OPTIC (arXiv:2610.31309) does not apply to Qwen4's single-layer hashed n-gram PLE.",
+    "oQ4e-mtp requires macOS Metal (jundot/omlx); mlx-lm/mlx-vlm main lack qwen4_moe.py."
+  ],
+  "scripts": [],
+  "raw_jsons": [],
+  "public_artifacts": [],
+  "audit": {
+    "verifier_signoff": false,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

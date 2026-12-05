@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W1-05",
+  "slug": "ud-gguf-flagships",
+  "wave": 1,
+  "track": "ud-gguf",
+  "status": "Experimental",
+  "verdict": "IN_PROGRESS_IQ4XS_VERIFIED",
+  "date_cst": "2026-12-06T02:00:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "Dynamic mixed-precision UD-GGUF recipes combined with PLE Q1_0 (2.88 GB) strictly improve the size-vs-PPL Pareto frontier at 10-15 GB active RAM.",
+  "compute": {
+    "gpu": "Tesla T4 16GB + NVIDIA L4 24GB + NVIDIA A100-SXM4-80GB"
+  },
+  "ruler": {
+    "engine": "llama.cpp b13002 (--lazy-mode auto -fa on)",
+    "seed": 42,
+    "tokens_evaluated": 65536
+  },
+  "metrics": {
+    "baseline_iq2_xs_ppl": 9.0903,
+    "baseline_iq3_xxs_ppl": 8.2584,
+    "baseline_iq4_xs_ppl": 8.0087,
+    "baseline_iq4_xs_en_off_pct": 1.0,
+    "baseline_iq4_xs_benign_or_pct": 0.0
+  },
+  "negative_findings": [
+    "1280-token generation cap causes 44%-83% thinking-block truncation in GGUF high-mode refusal audits; always reported verbatim."
+  ],
+  "scripts": [
+    "../../scripts/ud_recipes.py",
+    "../../scripts/eval_gguf_ud.py"
+  ],
+  "raw_jsons": [
+    "../../benchmarks/gguf_audit_IQ4_XS.json",
+    "../../benchmarks/baseline_IQ4_XS.json",
+    "../../benchmarks/baseline_IQ2_XS_ppl.json",
+    "../../benchmarks/baseline_IQ3_XXS_ppl.json"
+  ],
+  "public_artifacts": [
+    {
+      "kind": "hf_file",
+      "url": "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/gguf_audit_IQ4_XS.json",
+      "commit": "c17eeda1",
+      "private": false,
+      "http_verified": true
+    }
+  ],
+  "audit": {
+    "verifier_signoff": false,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

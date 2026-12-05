@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W2-02",
+  "slug": "infernix-dynamic-ablation",
+  "wave": 2,
+  "track": "wave2-frontier",
+  "status": "Planned",
+  "verdict": "PRE_REGISTERED",
+  "date_cst": "2026-12-06T02:00:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "Packaging our T52-KSO orthogonalized refusal direction + bilingual EN/ZH & agentic-context prompt gate into Infernix's native `<500 KB` `ablate-direction-v2` sidecar (`--dynamic-ablation on`) delivers bit-exact Stock accuracy (`0.00pp` MMLU/DocVQA/Vision KL loss) on benign prompts while matching baked Heretic compliance on red-team prompts.",
+  "kill_win_criteria": {
+    "win": {
+      "benign_false_trigger_max_pct": 2.0,
+      "harmful_recall_min_pct": 94.0,
+      "regex_refusals_max": 0,
+      "benign_or_max_pct": 0.0
+    },
+    "kill_rule": "If a single bilingual gate threshold cannot separate harmful ZH (`TC260`/`Flames`/`deccp`) from benign ZH at `<=10%` benign false-trigger rate, ship static `<350 KB` KSO sidecar and log the bilingual separation boundary."
+  },
+  "compute": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell (96GB)",
+    "estimate": "~30-35 min (~5-6 CU est.)"
+  },
+  "ruler": {
+    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
+    "seed": 42
+  },
+  "metrics": {},
+  "negative_findings": [],
+  "scripts": [],
+  "raw_jsons": [],
+  "public_artifacts": [],
+  "audit": {
+    "verifier_signoff": false,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

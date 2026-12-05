@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W2-01",
+  "slug": "reap27b-healing-lora",
+  "wave": 2,
+  "track": "wave2-frontier",
+  "status": "Planned",
+  "verdict": "PRE_REGISTERED",
+  "date_cst": "2026-12-06T02:00:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe"
+  },
+  "hypothesis": "350-450 steps of offline top-64 teacher KL self-distillation LoRA (teacher = 35B-Heretic T52, RefusalClassifierV2-filtered clean EN+ZH+Code+STEM corpus) on dense + attention + GDN + HC + router projections recovers >=60% of REAP k=192's WT2 PPL (+1.30) and MMLU/MMLU-Pro loss with zero refusal re-injection and 100% frozen NVFP4 routed expert banks.",
+  "kill_win_criteria": {
+    "win": {
+      "wt2_ppl_max": 8.65,
+      "mmlu_min_pct": 70.0,
+      "mmlu_pro_min_pct": 45.0,
+      "benign_or_max_pct": 0.0,
+      "regex_refusals_max": 0
+    },
+    "kill_rule": "Abort at Step 150 if validation WT2 PPL drops `<0.25` OR `opt_bad_off` refusal rises `> +5.0pp`."
+  },
+  "compute": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell (96GB) or NVIDIA A100-SXM4-80GB (PLE pinned in Host RAM)",
+    "estimate": "~1.75 hr (~18-23 CU est.)"
+  },
+  "ruler": {
+    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
+    "seed": 42
+  },
+  "metrics": {},
+  "negative_findings": [],
+  "scripts": [],
+  "raw_jsons": [],
+  "public_artifacts": [],
+  "audit": {
+    "verifier_signoff": false,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}

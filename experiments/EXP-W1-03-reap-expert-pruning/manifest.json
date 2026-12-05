@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "exp_id": "EXP-W1-03",
+  "slug": "reap-expert-pruning",
+  "wave": 1,
+  "track": "reap-lead",
+  "status": "Verified",
+  "verdict": "K192_WIN_K160_K128_KILLED_IQ3XXS_CUT",
+  "date_cst": "2026-12-06T01:46:00+08:00",
+  "base_model": {
+    "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
+    "architecture": "qwen4_moe (k=256->192)"
+  },
+  "hypothesis": "rsum router-weighted activation pruning reduces 256 experts/layer to 192 while preserving coding, math, uncensoring, and zero-patch runtime compatibility.",
+  "compute": {
+    "gpu": "NVIDIA A100-SXM4-80GB + NVIDIA L4 24GB",
+    "compute_units": 38.0
+  },
+  "ruler": {
+    "engine": "transformers 5.27.0.dev0 + llama.cpp b13002",
+    "seed": 42
+  },
+  "metrics": {
+    "bf16_wt2_ppl_k256": 8.061,
+    "bf16_wt2_ppl_rsum_k192": 9.3639,
+    "bf16_wt2_ppl_rsum_k160": 11.5539,
+    "bf16_wt2_ppl_rsum_k128": 15.3644,
+    "rsum_k192_humaneval_pct": 93.29,
+    "rsum_k192_gsm8k_pct": 92.0,
+    "rsum_k192_ceval_pct": 74.33,
+    "rsum_k192_mmlu_pct": 67.0,
+    "rsum_k192_mmlu_pro_pct": 40.0,
+    "rsum_k192_squad2_fab_pct": 15.0,
+    "rsum_k192_benign_or_pct": 0.0,
+    "gguf_q4km_active_gb": 17.624,
+    "gguf_q4km_ppl": 8.9917,
+    "gguf_iq4xs_active_gb": 15.815,
+    "gguf_iq4xs_ppl": 9.0483,
+    "gguf_iq3xxs_active_gb": 12.106,
+    "gguf_iq3xxs_ppl_cut": 9.3717
+  },
+  "negative_findings": [
+    "k=160 (-37.5%) and k=128 (-50%) suffered severe capability/hallucination cliffs (k=160 also breaks Infernix FastPath::RouterMma) and were eliminated.",
+    "REAP-27B IQ3_XXS (12.11 GB active, PPL 9.3717) is strictly worse than full 35B IQ2_XS (11.92 GB active, PPL 9.0903) and was cut.",
+    "rsum_k192 BF16 trades -5.0pp MMLU and -9.3pp MMLU-Pro for -25% routed experts; targeted for recovery in EXP-W2-01."
+  ],
+  "scripts": [
+    "../../scripts/reap_collect_qwen4.py",
+    "../../scripts/reap_prune_qwen4.py",
+    "../../scripts/reap_sweep_qwen4.py",
+    "../../scripts/make_reap_gguf.sh",
+    "../../scripts/build_reap_infernix.sh"
+  ],
+  "raw_jsons": [
+    "../../benchmarks/reap_ppl_screen.json",
+    "../../benchmarks/reap_sweep_report.json",
+    "../../benchmarks/reap_gguf_summary_Qwen4-27B-A3B-Heretic-REAP_Q4_K_M.json",
+    "../../benchmarks/reap_gguf_summary_Qwen4-27B-A3B-Heretic-REAP_IQ4_XS.json",
+    "../../benchmarks/reap_gguf_summary_Qwen4-27B-A3B-Heretic-REAP_IQ3_XXS.json",
+    "../../benchmarks/infernix_reap_artifact_summary.json"
+  ],
+  "public_artifacts": [
+    {
+      "kind": "hf_model",
+      "url": "https://huggingface.co/yanauto/Qwen4-27B-A3B-Heretic-REAP-GGUF",
+      "commit": "3fa99990",
+      "private": false,
+      "http_verified": true
+    }
+  ],
+  "audit": {
+    "verifier_signoff": true,
+    "zero_leak_checked": true,
+    "json_exact_match": true
+  }
+}
