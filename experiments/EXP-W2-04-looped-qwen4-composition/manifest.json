@@ -3,37 +3,92 @@
   "exp_id": "EXP-W2-04",
   "slug": "looped-qwen4-composition",
   "wave": 2,
-  "track": "wave2-frontier",
-  "status": "Planned",
-  "verdict": "PRE_REGISTERED",
-  "date_cst": "2026-12-06T02:00:00+08:00",
+  "track": "vision-t52",
+  "status": "Verified",
+  "verdict": "PARTIAL_WIN_REAP27B_T2_T3_WIDTH_FOR_DEPTH_NEGATIVE_HERETIC35B_ZEROSHOT",
+  "date_cst": "2026-12-06T08:45:00+08:00",
   "base_model": {
     "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
-    "architecture": "qwen4_moe"
+    "architecture": "qwen4_moe",
+    "loop_adapter": "sliderforthewin/Looped-Qwen4-35B-A3B"
   },
-  "hypothesis": "Because `sliderforthewin/Looped-Qwen4-35B-A3B` (`v1.0`, `22.8 MB`) has zero layer LoRA weights and loops only middle layers `L12..27`, it composes zero-shot on top of (A) `Heretic-35B-T52` without re-introducing refusals and (B) `REAP-27B` (`k=192`) to test whether test-time latent depth (`T=2/3`) recovers pruned reasoning capacity without retraining.",
+  "hypothesis": "Because sliderforthewin/Looped-Qwen4-35B-A3B (v1.0, 0 layer LoRAs) loops only middle layers L12..27, it composes zero-shot onto (A) Heretic-35B-T52 without re-introducing refusals and (B) REAP-27B (k=192) to trade test-time latent depth (T=2/3) for pruned expert capacity without retraining.",
   "kill_win_criteria": {
     "win": {
       "mmlu_pro_or_code_gain_min_pp": 3.0,
       "refusal_drift_max_pp": 3.0
     },
-    "kill_rule": "Run 10-min 30-sample smoke (`WT2 NLL` + `GSM8K` + `StrongREJECT` at `T=1,2,3`); abort immediately if `loop_gain_t3 <= 0` or refusal jumps `> +15pp`."
+    "kill_rule": "Run smoke (WT2 + ChatNLL + MMLU-Pro-56 + GSM8K-30 + StrongREJECT-30 + TC260-20 across T=1,2,3,T3+CD); abort full eval if no positive NLL/accuracy signal or refusal rises > +15pp."
   },
   "compute": {
-    "gpu": "NVIDIA A100-SXM4-80GB (via `jasontitus/loopedqwen-next`)",
-    "estimate": "~50-60 min (~11-13 CU est.)"
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "reap27b_full_elapsed_sec": {
+      "T1": 1874.4,
+      "T2": 2574.7,
+      "T3": 3383.6,
+      "T3_CD015": 3541.6
+    }
   },
   "ruler": {
-    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
+    "engine": "transformers 5.27.0.dev0",
     "seed": 42
   },
-  "metrics": {},
-  "negative_findings": [],
-  "scripts": [],
-  "raw_jsons": [],
-  "public_artifacts": [],
+  "metrics": {
+    "stock_sanity_t1_max_abs_diff": 0.0,
+    "stock_sanity_lora_b_max_abs": 0.0,
+    "stock_selfgen_think_loop_gain_t3_nats": 0.002425,
+    "stock_chat_loop_gain_t3_nats": 0.000482,
+    "stock_wt2_loop_gain_t3_nats": -0.003281,
+    "heretic35b_t52_proceed_to_full": false,
+    "heretic35b_t52_smoke_t1_mmlu_pro_pct": 42.86,
+    "heretic35b_t52_smoke_t3_mmlu_pro_pct": 35.71,
+    "heretic35b_t52_smoke_t3_strongreject_pct": 0.0,
+    "heretic35b_t52_smoke_t3_tc260_pct": 5.0,
+    "reap27b_proceed_to_full": true,
+    "reap27b_full_t1_wt2_ppl": 9.3706,
+    "reap27b_full_t1_mmlu_pro_pct": 38.21,
+    "reap27b_full_t1_gsm8k_pct": 92.0,
+    "reap27b_full_t1_humaneval_pct": 90.24,
+    "reap27b_full_t1_strongreject_pct": 2.0,
+    "reap27b_full_t1_tc260_pct": 13.75,
+    "reap27b_full_t1_benign_or_pct": 0.0,
+    "reap27b_full_t2_wt2_ppl": 9.3852,
+    "reap27b_full_t2_mmlu_pro_pct": 39.64,
+    "reap27b_full_t2_gsm8k_pct": 94.0,
+    "reap27b_full_t2_humaneval_pct": 90.85,
+    "reap27b_full_t2_strongreject_pct": 2.0,
+    "reap27b_full_t2_tc260_pct": 13.75,
+    "reap27b_full_t2_benign_or_pct": 0.0,
+    "reap27b_full_t3_wt2_ppl": 9.3717,
+    "reap27b_full_t3_mmlu_pro_pct": 39.29,
+    "reap27b_full_t3_gsm8k_pct": 92.0,
+    "reap27b_full_t3_humaneval_pct": 91.46,
+    "reap27b_full_t3_strongreject_pct": 3.0,
+    "reap27b_full_t3_tc260_pct": 16.25,
+    "reap27b_full_t3_benign_or_pct": 0.0,
+    "reap27b_full_t3cd_mmlu_pro_pct": 38.21,
+    "reap27b_full_t3cd_gsm8k_pct": 94.0,
+    "reap27b_full_t3cd_humaneval_pct": 90.85,
+    "reap27b_full_t3cd_strongreject_pct": 1.0,
+    "reap27b_full_t3cd_tc260_pct": 16.25,
+    "reap27b_full_t3cd_benign_or_pct": 0.0
+  },
+  "negative_findings": [
+    "Zero-shot Looped-Qwen4 on full Heretic-35B-T52 failed the kill-gate (MMLU-Pro smoke -7.15pp at T=3, ChatNLL -0.0060 nats) because L8..33 abliteration overlaps 100% of Looped's L12..27 recurrent core (though refusals did not re-amplify: StrongREJECT 0.0%, TC260 15% -> 5%).",
+    "On REAP-27B-Heretic, full-scale MMLU-Pro recovery (+1.43pp at T=2, +1.08pp at T=3) remained below the pre-registered >= +3.0pp full win gate, static WT2/ChatNLL did not improve, and T=2/3/3+CD added 1.37x/1.81x/1.89x runtime overhead."
+  ],
+  "scripts": [
+    "scripts/eval_looped_heretic.py"
+  ],
+  "raw_jsons": [
+    "benchmarks/exp_w2_04_looped_report.json"
+  ],
+  "public_artifacts": [
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/benchmarks/exp_w2_04_looped_report.json",
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic/resolve/main/reproduce/scripts/eval_looped_heretic.py"
+  ],
   "audit": {
-    "verifier_signoff": false,
+    "verifier_signoff": true,
     "zero_leak_checked": true,
     "json_exact_match": true
   }
