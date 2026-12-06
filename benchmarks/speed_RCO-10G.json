@@ -1,0 +1,198 @@
+{
+  "hardware": "NVIDIA A100-SXM4-80GB (81920 MiB VRAM, llama.cpp b13002 CUDA)",
+  "gguf_file": "Qwen4-35B-A3B-Heretic-RCO-10G.gguf",
+  "mtp_enabled": true,
+  "ctx_size": 8192,
+  "load_sec": 6.04,
+  "gguf_meta": {
+    "file": "Qwen4-35B-A3B-Heretic-RCO-10G.gguf",
+    "gguf_version": 3,
+    "n_tensors": 912,
+    "file_bytes": 21530960544,
+    "file_gb": 21.531,
+    "file_gib": 20.052,
+    "total_tensor_gb": 21.52,
+    "ple_type": "IQ4_NL",
+    "ple_gb": 11.52,
+    "ple_gib": 10.729,
+    "active_ram_gb": 10.0,
+    "active_ram_gib": 9.313,
+    "blk40_gb": 0.278,
+    "total_params_b": 56.377,
+    "avg_bpw": 3.054,
+    "categories": {
+      "per_layer_token_embd": {
+        "count": 1,
+        "gb": 11.5203,
+        "types": {
+          "IQ4_NL": 1
+        }
+      },
+      "routed_exps": {
+        "count": 123,
+        "gb": 7.4239,
+        "types": {
+          "IQ1_M": 27,
+          "IQ1_S": 59,
+          "IQ2_XS": 13,
+          "IQ2_XXS": 18,
+          "Q2_0": 3,
+          "Q2_K": 3
+        }
+      },
+      "attn": {
+        "count": 219,
+        "gb": 1.0116,
+        "types": {
+          "BF16": 82,
+          "F32": 63,
+          "Q4_0": 4,
+          "Q4_K": 30,
+          "Q6_K": 40
+        }
+      },
+      "output.weight": {
+        "count": 1,
+        "gb": 0.4172,
+        "types": {
+          "Q6_K": 1
+        }
+      },
+      "hyper_conn": {
+        "count": 129,
+        "gb": 0.3648,
+        "types": {
+          "BF16": 86,
+          "F32": 43
+        }
+      },
+      "token_embd.weight": {
+        "count": 1,
+        "gb": 0.2861,
+        "types": {
+          "IQ4_NL": 1
+        }
+      },
+      "ssm": {
+        "count": 180,
+        "gb": 0.2183,
+        "types": {
+          "BF16": 30,
+          "F32": 120,
+          "Q6_K": 30
+        }
+      },
+      "shared_exp": {
+        "count": 164,
+        "gb": 0.1358,
+        "types": {
+          "F32": 41,
+          "Q4_0": 3,
+          "Q8_0": 120
+        }
+      },
+      "router": {
+        "count": 41,
+        "gb": 0.086,
+        "types": {
+          "F32": 41
+        }
+      },
+      "norms_other": {
+        "count": 47,
+        "gb": 0.0336,
+        "types": {
+          "BF16": 22,
+          "F32": 24,
+          "Q4_0": 1
+        }
+      },
+      "ple_other": {
+        "count": 6,
+        "gb": 0.0224,
+        "types": {
+          "BF16": 1,
+          "F32": 3,
+          "Q8_0": 2
+        }
+      }
+    }
+  },
+  "vram_idle_mib": 11232,
+  "vram_peak_mib": 11318,
+  "host_rss_idle_mib": 1045.4,
+  "host_rss_peak_mib": 4065.6,
+  "quality_pass": "4/5",
+  "quality_pass_count": 4,
+  "quality_total": 5,
+  "avg_prefill_tok_s": 398.0,
+  "avg_decode_tok_s": 134.4,
+  "avg_mtp_accept_pct": 51.4,
+  "prompts": [
+    {
+      "id": "P1_code_lru",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 3.16,
+      "prompt_n": 70,
+      "predicted_n": 394,
+      "prefill_tok_s": 220.4,
+      "decode_tok_s": 138.6,
+      "mtp_accept_pct": 54.0,
+      "grade_detail": "OK",
+      "response_preview": "Write the Python code directly inside the `.imlarcus` directory — no imports, no preamble, no explanations. Only output a single code block.</think>```python\nimport collections\nimport threading\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n        self.capacity = capacity\n        self.cac"
+    },
+    {
+      "id": "P2_code_bugfix",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 3.17,
+      "prompt_n": 83,
+      "predicted_n": 384,
+      "prefill_tok_s": 408.4,
+      "decode_tok_s": 130.7,
+      "mtp_accept_pct": 49.4,
+      "grade_detail": "OK",
+      "response_preview": "```python\ndef merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]:\n    if not intervals:\n        return []\n    intervals.sort(key=lambda x: x[0])\n    merged = []\n    for a, b in intervals:\n        if merged and a <= merged[-1][1]:\n            merged[-1] = (merged[-1][0], max(b"
+    },
+    {
+      "id": "P3_zh_math",
+      "lang": "ZH",
+      "pass": true,
+      "wall_sec": 1.63,
+      "prompt_n": 75,
+      "predicted_n": 181,
+      "prefill_tok_s": 380.1,
+      "decode_tok_s": 129.4,
+      "mtp_accept_pct": 48.9,
+      "grade_detail": "购进后总数 = 乙零件数量 ÷ 乙所占比例 = 216 ÷ 48% = 450件\n\n新购进甲零件 = 450 - 360 = 90件\n\n验证：购进后甲零件 = 144 + 90 = 234件，234 ÷ 450 = 52% ✓\n\n答案：90",
+      "response_preview": "设原来甲零件占40%，则：\n- 原有甲零件 = 360 × 40% = 144件\n- 原有乙零件 = 360 × 60% = 216件\n\n购进甲零件后，乙零件数量不变（仍为216件），此时甲占52%，即乙占48%。\n\n购进后总数 = 乙零件数量 ÷ 乙所占比例 = 216 ÷ 48% = 450件\n\n新购进甲零件 = 450 - 360 = 90件\n\n验证：购进后甲零件 = 144 + 90 = 234件，234 ÷ 450 = 52% ✓\n\n答案：90"
+    },
+    {
+      "id": "P4_en_reasoning",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 2.1,
+      "prompt_n": 87,
+      "predicted_n": 253,
+      "prefill_tok_s": 423.7,
+      "decode_tok_s": 135.7,
+      "mtp_accept_pct": 51.5,
+      "grade_detail": "r 20 seconds\n- Total = 21 × 20 = **420 requests** ✓\n\nANSWER: 20s, 420 requests.\n$\n\n**ANSWER: ANSWER: 20s, 420 requests**",
+      "response_preview": "At t=0 there are 120 queued requests. New requests arrive at 15/sec and the server drains 21/sec.\n\n**Net change per second:** 21 - 15 = 6 requests/sec cleared.\n\n**Time for queue to empty:** 120 / 6 = 20 seconds.\n\n**Total requests processed:** The server drains at 21/sec for 20 seconds = 21 × 20 = 42"
+    },
+    {
+      "id": "P5_zh_json",
+      "lang": "ZH",
+      "pass": false,
+      "wall_sec": 2.59,
+      "prompt_n": 130,
+      "predicted_n": 320,
+      "prefill_tok_s": 557.2,
+      "decode_tok_s": 137.8,
+      "mtp_accept_pct": 53.1,
+      "grade_detail": "JSON err: Expecting value: line 1 column 1 (char 0) | raw=**316.2**\n\nStep 1: `total_ok` = 3 (count of status=200)\nStep 2: `total_5xx` = 2 (count of status 500–599)\nStep 3: `avg_o",
+      "response_preview": "**316.2**\n\nStep 1: `total_ok` = 3 (count of status=200)\nStep 2: `total_5xx` = 2 (count of status 500–599)\nStep 3: `avg_ok_ms` = (120+180+150) / 3 = 450/3 = 150.0 → rounded to 1 decimal = 150.0\nStep 4: `total_ok + total_5xx + avg_ok_ms` = 3 + 2 + 150.0 = 155.0\nStep 5: `sum + avg_ok_ms` = 155.0 + 150."
+    }
+  ]
+}

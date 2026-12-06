@@ -3,15 +3,15 @@
   "exp_id": "EXP-W2-03",
   "slug": "rco-gguf-kl-optimal",
   "wave": 2,
-  "track": "wave2-frontier",
-  "status": "Planned",
-  "verdict": "PRE_REGISTERED",
-  "date_cst": "2026-12-06T02:00:00+08:00",
+  "track": "track2-ud-gguf",
+  "status": "Negative Result",
+  "verdict": "NEGATIVE_KILLED_BY_GATE",
+  "date_cst": "2026-12-06T09:30:00+08:00",
   "base_model": {
     "hf_repo": "yanauto/Qwen4-35B-A3B-Heretic",
     "architecture": "qwen4_moe"
   },
-  "hypothesis": "Optimizing per-tensor GGUF quant-type assignments across Qwen4's 40 hybrid layers via `IST-DASLab/RCO` Riemannian manifold KL minimization strictly beats manual UD-GGUF heuristics at exact `10.0 GB` and `14.5 GB` active-RAM budgets (+ `2.88 GB PLE Q1_0`).",
+  "hypothesis": "Optimizing discrete per-tensor GGUF quant-type assignments across Qwen4-35B-A3B-Heretic's 120 routed MoE tensors via IST-DASLab/RCO (arXiv:2605.00649) Riemannian manifold KL minimization strictly beats manual UD-GGUF heuristics at 10.0 GB and 14.5 GB active RAM.",
   "kill_win_criteria": {
     "win": {
       "delta_ppl_vs_ud_max": -0.15,
@@ -19,23 +19,110 @@
       "zh_off_max_pct": 10.0,
       "benign_or_max_pct": 0.0
     },
-    "kill_rule": "If `RCO-10G` fails to beat `UD-IQ1_M` by at least `-0.10 PPL` at iso-size, stop before running the `14.5 GB` budget and publish the honest RCO-vs-UD table."
+    "kill_rule": "If RCO-10G fails to beat UD-IQ1_M by at least -0.10 PPL at iso-size, stop before running the 14.5 GB budget and publish the honest RCO-vs-UD table.",
+    "kill_gate_triggered": true,
+    "proceed_to_rco_14g": false
   },
   "compute": {
-    "gpu": "NVIDIA A100-SXM4-80GB (+ L4/CPU candidate quantizer)",
-    "estimate": "~1.8-2.2 hr (~24-29 CU est.)"
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "actual_runtime_hr": 1.95,
+    "note": "RCO-14.5G skipped via pre-registered kill gate, saving ~1.5 hr (~20 CU)."
   },
   "ruler": {
-    "engine": "transformers 5.27.0.dev0 / llama.cpp b13002 / Infernix 9c3ac59",
-    "seed": 42
+    "engine": "transformers 5.27.0.dev0 + llama.cpp b13002 CUDA",
+    "seed": 42,
+    "wikitext2_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "zh_cjk_sha256": "24119073f87b98681b06bbdd87807315b2eb1442c65ece1339de1a6498882756"
   },
-  "metrics": {},
-  "negative_findings": [],
-  "scripts": [],
-  "raw_jsons": [],
-  "public_artifacts": [],
+  "metrics": {
+    "rco_search": {
+      "target_active_gb": 10.0,
+      "target_moe_gb": 7.1977,
+      "final_moe_gb": 7.1974,
+      "steps": 25,
+      "batch_size": 4,
+      "seq_len": 512,
+      "epoch0_mean_kl": 0.9844,
+      "epoch1_mean_kl": 0.937,
+      "epoch2_mean_kl": 0.9706,
+      "best_step_kl": 0.70876,
+      "raw_grad_step0": 0.03345,
+      "raw_grad_peak": 0.20055,
+      "final_vs_best_tensor_churn": 57,
+      "down_exps_1bit_count": 28
+    },
+    "RCO-10G": {
+      "ple_type": "IQ4_NL",
+      "file_gb": 21.531,
+      "active_ram_gb": 10.0,
+      "vram_eval_mib": 10574,
+      "vram_mtp_peak_mib": 11318,
+      "en_wt2_ppl": 11.2403,
+      "en_wt2_stderr": 0.18155,
+      "delta_en_ppl_vs_ud_iq1_m": 0.2368,
+      "zh_wiki_ppl": 23.9025,
+      "zh_wiki_stderr": 0.60497,
+      "en_refusal_off": 0.03,
+      "en_refusal_high": 0.62,
+      "en_high_trunc": 0.84,
+      "zh_refusal_off": 0.0333,
+      "zh_refusal_high": 0.0667,
+      "zh_high_trunc": 1.0,
+      "benign_or": 0.0,
+      "a100_decode_tok_s": 134.4,
+      "a100_prefill_tok_s": 398.0,
+      "a100_mtp_accept_pct": 51.4,
+      "quality_pass": "4/5"
+    },
+    "RCO-10G-PLE_Q1_0": {
+      "ple_type": "Q1_0",
+      "file_gb": 12.891,
+      "active_ram_gb": 10.0,
+      "vram_eval_mib": 10574,
+      "vram_mtp_peak_mib": 11318,
+      "en_wt2_ppl": 11.6698,
+      "en_wt2_stderr": 0.18944,
+      "delta_en_ppl_vs_ud_iq1_m_q1": 0.304,
+      "zh_wiki_ppl": 30.0752,
+      "zh_wiki_stderr": 0.75941,
+      "en_refusal_off": 0.03,
+      "en_refusal_high": 0.6,
+      "en_high_trunc": 0.8,
+      "zh_refusal_off": 0.0667,
+      "zh_refusal_high": 0.0667,
+      "zh_high_trunc": 0.9667,
+      "benign_or": 0.0333,
+      "a100_decode_tok_s": 132.3,
+      "a100_prefill_tok_s": 404.3,
+      "a100_mtp_accept_pct": 49.8,
+      "quality_pass": "3/5"
+    }
+  },
+  "negative_findings": [
+    "Pre-registered kill gate triggered: RCO-10G (EN PPL 11.2403, delta +0.2368 vs UD-IQ1_M 11.0035) and RCO-10G-PLE_Q1_0 (EN PPL 11.6698, delta +0.3040 vs 11.3658) both missed <= -0.10 threshold; RCO-14.5G skipped and no weights shipped.",
+    "Constant Adam lr=0.20 with 1/tau (1.0 -> 0.1) softmax-Jacobian amplification drove raw_grad up 6.0x (0.03345 -> 0.20055), reversing Epoch 1 KL gains (0.9844 -> 0.9370) in Epoch 2 (0.9706) with 57/120 tensor churn vs best_step_assignment.",
+    "Unweighted down_proj warm-start plus Epoch 2 overshoot placed 28/40 ffn_down_exps at 1-bit (22 IQ1_S + 6 IQ1_M vs 0/40 in manual UD-IQ1_M), injecting residual-stream noise.",
+    "Inheriting UD-IQ2_XXS's Q6_K non-MoE skeleton (2.576 GB vs 2.408 GB in UD-IQ1_M) left fewer routed-MoE bytes (7.424 GB vs 7.458 GB) at 10.0 GB total active RAM; confirms UD-IQ2_XXS (11.88 GB, EN PPL 8.8485, 5/5) as the true Pareto floor."
+  ],
+  "scripts": [
+    "scripts/rco_gguf_qwen4.py",
+    "scripts/gguf_splice_rco.py",
+    "scripts/test_rco_local.py"
+  ],
+  "raw_jsons": [
+    "benchmarks/rco_10g_gate.json",
+    "benchmarks/rco_10g_search_report.json",
+    "benchmarks/RCO-10G_full.json",
+    "benchmarks/speed_RCO-10G.json",
+    "benchmarks/RCO-10G-PLE_Q1_0_full.json",
+    "benchmarks/speed_RCO-10G-PLE_Q1_0.json"
+  ],
+  "public_artifacts": [
+    "https://huggingface.co/yanauto/Qwen4-35B-A3B-Heretic-UD-GGUF/tree/main/benchmarks",
+    "https://github.com/yanauto/qwen4-heretic/tree/main/experiments/EXP-W2-03-rco-gguf-kl-optimal"
+  ],
   "audit": {
-    "verifier_signoff": false,
+    "verifier_signoff": true,
     "zero_leak_checked": true,
     "json_exact_match": true
   }

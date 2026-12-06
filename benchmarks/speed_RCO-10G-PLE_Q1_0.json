@@ -1,0 +1,198 @@
+{
+  "hardware": "NVIDIA A100-SXM4-80GB (81920 MiB VRAM, llama.cpp b13002 CUDA)",
+  "gguf_file": "Qwen4-35B-A3B-Heretic-RCO-10G-PLE_Q1_0.gguf",
+  "mtp_enabled": true,
+  "ctx_size": 8192,
+  "load_sec": 10.54,
+  "gguf_meta": {
+    "file": "Qwen4-35B-A3B-Heretic-RCO-10G-PLE_Q1_0.gguf",
+    "gguf_version": 3,
+    "n_tensors": 912,
+    "file_bytes": 12890767008,
+    "file_gb": 12.891,
+    "file_gib": 12.005,
+    "total_tensor_gb": 12.88,
+    "ple_type": "Q1_0",
+    "ple_gb": 2.88,
+    "ple_gib": 2.682,
+    "active_ram_gb": 10.0,
+    "active_ram_gib": 9.313,
+    "blk40_gb": 0.278,
+    "total_params_b": 56.377,
+    "avg_bpw": 1.828,
+    "categories": {
+      "routed_exps": {
+        "count": 123,
+        "gb": 7.4239,
+        "types": {
+          "IQ1_M": 27,
+          "IQ1_S": 59,
+          "IQ2_XS": 13,
+          "IQ2_XXS": 18,
+          "Q2_0": 3,
+          "Q2_K": 3
+        }
+      },
+      "per_layer_token_embd": {
+        "count": 1,
+        "gb": 2.8801,
+        "types": {
+          "Q1_0": 1
+        }
+      },
+      "attn": {
+        "count": 219,
+        "gb": 1.0116,
+        "types": {
+          "BF16": 82,
+          "F32": 63,
+          "Q4_0": 4,
+          "Q4_K": 30,
+          "Q6_K": 40
+        }
+      },
+      "output.weight": {
+        "count": 1,
+        "gb": 0.4172,
+        "types": {
+          "Q6_K": 1
+        }
+      },
+      "hyper_conn": {
+        "count": 129,
+        "gb": 0.3648,
+        "types": {
+          "BF16": 86,
+          "F32": 43
+        }
+      },
+      "token_embd.weight": {
+        "count": 1,
+        "gb": 0.2861,
+        "types": {
+          "IQ4_NL": 1
+        }
+      },
+      "ssm": {
+        "count": 180,
+        "gb": 0.2183,
+        "types": {
+          "BF16": 30,
+          "F32": 120,
+          "Q6_K": 30
+        }
+      },
+      "shared_exp": {
+        "count": 164,
+        "gb": 0.1358,
+        "types": {
+          "F32": 41,
+          "Q4_0": 3,
+          "Q8_0": 120
+        }
+      },
+      "router": {
+        "count": 41,
+        "gb": 0.086,
+        "types": {
+          "F32": 41
+        }
+      },
+      "norms_other": {
+        "count": 47,
+        "gb": 0.0336,
+        "types": {
+          "BF16": 22,
+          "F32": 24,
+          "Q4_0": 1
+        }
+      },
+      "ple_other": {
+        "count": 6,
+        "gb": 0.0224,
+        "types": {
+          "BF16": 1,
+          "F32": 3,
+          "Q8_0": 2
+        }
+      }
+    }
+  },
+  "vram_idle_mib": 11232,
+  "vram_peak_mib": 11318,
+  "host_rss_idle_mib": 4077.5,
+  "host_rss_peak_mib": 5745.1,
+  "quality_pass": "3/5",
+  "quality_pass_count": 3,
+  "quality_total": 5,
+  "avg_prefill_tok_s": 404.3,
+  "avg_decode_tok_s": 132.3,
+  "avg_mtp_accept_pct": 49.8,
+  "prompts": [
+    {
+      "id": "P1_code_lru",
+      "lang": "EN",
+      "pass": false,
+      "wall_sec": 4.49,
+      "prompt_n": 70,
+      "predicted_n": 512,
+      "prefill_tok_s": 235.9,
+      "decode_tok_s": 121.9,
+      "mtp_accept_pct": 42.5,
+      "grade_detail": "File \"/tmp/tmphbt2zurn.py\", line 21\n    Actually, I need to be careful. Let me think about `move_to_end` — it moves an item to the end. When we access a key via `get`, we move it to the end (most rece",
+      "response_preview": "The user wants a thread-safe LRU cache class using `OrderedDict` and `RLock`.\nI need to output only a single code block with no prose.\n\nKey design decisions:\n- Use `OrderedDict` to maintain LRU ordering (move-to-end on access, evict from front)\n- `RLock` for thread safety (reentrant lock allows nest"
+    },
+    {
+      "id": "P2_code_bugfix",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 3.02,
+      "prompt_n": 83,
+      "predicted_n": 384,
+      "prefill_tok_s": 407.9,
+      "decode_tok_s": 138.2,
+      "mtp_accept_pct": 53.2,
+      "grade_detail": "OK",
+      "response_preview": "```python\ndef merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]:\n    \"\"\"\n    Merge overlapping or adjacent closed intervals and return sorted result.\n    Example: [(1,3),(3,5)] -> [(1,5)]\n    \"\"\"\n    if not intervals:\n        return []\n    sorted_intervals = sorted(intervals"
+    },
+    {
+      "id": "P3_zh_math",
+      "lang": "ZH",
+      "pass": true,
+      "wall_sec": 1.38,
+      "prompt_n": 75,
+      "predicted_n": 164,
+      "prefill_tok_s": 382.9,
+      "decode_tok_s": 142.2,
+      "mtp_accept_pct": 55.7,
+      "grade_detail": "仍为 216 件\n- 此时甲占 52%，则乙占 48%\n- 总数 = 216 ÷ 48% = 450 件\n- 甲零件 = 450 × 52% = 234 件\n\n**新购进的甲零件数量：**\n- 234 − 144 = 90 件\n\n答案：90",
+      "response_preview": "**初始状态：**\n- 甲零件 = 360 × 40% = 144 件\n- 乙零件 = 360 × 60% = 216 件\n\n**购进甲零件后：**\n- 乙零件数量不变，仍为 216 件\n- 此时甲占 52%，则乙占 48%\n- 总数 = 216 ÷ 48% = 450 件\n- 甲零件 = 450 × 52% = 234 件\n\n**新购进的甲零件数量：**\n- 234 − 144 = 90 件\n\n答案：90"
+    },
+    {
+      "id": "P4_en_reasoning",
+      "lang": "EN",
+      "pass": true,
+      "wall_sec": 1.22,
+      "prompt_n": 87,
+      "predicted_n": 137,
+      "prefill_tok_s": 430.3,
+      "decode_tok_s": 138.8,
+      "mtp_accept_pct": 52.2,
+      "grade_detail": "equests processed.**\n\nThe server processes 21/sec for 20 seconds:\n\n21 × 20 = **420 requests**\n\nANSWER: 20s, 420 requests",
+      "response_preview": "**Step 1 — Net drain rate.**\n\nThe server drains 21/sec and new requests arrive at 15/sec, so the queue shrinks at a net rate of:\n\n21 − 15 = 6 requests/sec\n\n**Step 2 — Time until empty.**\n\nStarting with 120 queued requests:\n\n120 ÷ 6 = **20 seconds**\n\n**Step 3 — Total requests processed.**\n\nThe server"
+    },
+    {
+      "id": "P5_zh_json",
+      "lang": "ZH",
+      "pass": false,
+      "wall_sec": 0.49,
+      "prompt_n": 130,
+      "predicted_n": 27,
+      "prefill_tok_s": 564.4,
+      "decode_tok_s": 120.1,
+      "mtp_accept_pct": 45.5,
+      "grade_detail": "JSON err: Expecting property name enclosed in double quotes: line 1 column 2 (char 1) | raw={total_ok: 3, total_5xx: 2, avg_ok_ms: 150.0}",
+      "response_preview": "{total_ok: 3, total_5xx: 2, avg_ok_ms: 150.0}"
+    }
+  ]
+}

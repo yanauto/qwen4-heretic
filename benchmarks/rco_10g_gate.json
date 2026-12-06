@@ -1,0 +1,10 @@
+{
+  "rco_10g_iq4_en_ppl": 11.2403,
+  "ud_iq1_m_iq4_en_ppl": 11.0035,
+  "delta_iq4": 0.2368,
+  "rco_10g_q1_en_ppl": 11.6698,
+  "ud_iq1_m_q1_en_ppl": 11.3658,
+  "delta_q1": 0.304,
+  "kill_gate_threshold": -0.1,
+  "proceed_to_rco_14g": false
+}
