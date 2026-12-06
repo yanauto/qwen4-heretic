@@ -1,0 +1,647 @@
+{
+  "experiment": "EXP-W2-01",
+  "base_model": "/content/models/Qwen4-35B-A3B-Heretic",
+  "keep_experts": 192,
+  "criterion": "rsum",
+  "rank": 16,
+  "alpha": 32.0,
+  "wrapped_lora_modules": 250,
+  "wrapped_delta_modules": 320,
+  "trainable_params": 373145600,
+  "steps_completed": 350,
+  "killed_early": false,
+  "kill_reason": "",
+  "pre_opt_ref_rate": 0.0,
+  "wt2_ppl_before": {
+    "n_chunks": 32,
+    "seq_len": 1024,
+    "tokens": 32736,
+    "nll": 2.240669,
+    "ppl": 9.3996
+  },
+  "wt2_ppl_after": {
+    "n_chunks": 32,
+    "seq_len": 1024,
+    "tokens": 32736,
+    "nll": 2.039462,
+    "ppl": 7.6865
+  },
+  "wt2_ppl_delta": -1.7131,
+  "history": [
+    {
+      "step": 1,
+      "lr": 4e-06,
+      "kl": 0.1466,
+      "ce": 1.762,
+      "grad_norm": 0.4762,
+      "elapsed_sec": 47.8
+    },
+    {
+      "step": 10,
+      "lr": 4e-05,
+      "kl": 0.2329,
+      "ce": 1.7588,
+      "grad_norm": 0.4149,
+      "elapsed_sec": 100.5
+    },
+    {
+      "step": 20,
+      "lr": 8e-05,
+      "kl": 0.1415,
+      "ce": 1.7633,
+      "grad_norm": 0.2712,
+      "elapsed_sec": 158.7
+    },
+    {
+      "step": 30,
+      "lr": 0.0001,
+      "kl": 0.1241,
+      "ce": 1.4979,
+      "grad_norm": 0.1946,
+      "elapsed_sec": 216.6
+    },
+    {
+      "step": 40,
+      "lr": 9.96e-05,
+      "kl": 0.246,
+      "ce": 2.0493,
+      "grad_norm": 0.2435,
+      "elapsed_sec": 274.3
+    },
+    {
+      "step": 50,
+      "lr": 9.88e-05,
+      "kl": 0.2394,
+      "ce": 2.0305,
+      "grad_norm": 0.2569,
+      "elapsed_sec": 332.2
+    },
+    {
+      "step": 60,
+      "lr": 9.76e-05,
+      "kl": 0.1538,
+      "ce": 1.6664,
+      "grad_norm": 0.201,
+      "elapsed_sec": 389.9
+    },
+    {
+      "step": 70,
+      "lr": 9.6e-05,
+      "kl": 0.1882,
+      "ce": 1.7977,
+      "grad_norm": 0.2274,
+      "elapsed_sec": 447.7
+    },
+    {
+      "step": 80,
+      "lr": 9.4e-05,
+      "kl": 0.1631,
+      "ce": 1.7875,
+      "grad_norm": 0.228,
+      "elapsed_sec": 506.1
+    },
+    {
+      "step": 90,
+      "lr": 9.17e-05,
+      "kl": 0.1784,
+      "ce": 1.8959,
+      "grad_norm": 0.2058,
+      "elapsed_sec": 564.5
+    },
+    {
+      "step": 100,
+      "lr": 8.9e-05,
+      "kl": 0.1222,
+      "ce": 1.636,
+      "grad_norm": 0.1751,
+      "elapsed_sec": 622.7
+    },
+    {
+      "step": 110,
+      "lr": 8.6e-05,
+      "kl": 0.1616,
+      "ce": 1.8514,
+      "grad_norm": 0.2084,
+      "elapsed_sec": 680.7
+    },
+    {
+      "step": 120,
+      "lr": 8.27e-05,
+      "kl": 0.159,
+      "ce": 1.5903,
+      "grad_norm": 0.2421,
+      "elapsed_sec": 739.0
+    },
+    {
+      "step": 130,
+      "lr": 7.91e-05,
+      "kl": 0.1496,
+      "ce": 1.3841,
+      "grad_norm": 0.173,
+      "elapsed_sec": 797.0
+    },
+    {
+      "step": 140,
+      "lr": 7.53e-05,
+      "kl": 0.1892,
+      "ce": 1.8063,
+      "grad_norm": 0.2157,
+      "elapsed_sec": 854.6
+    },
+    {
+      "step": 150,
+      "lr": 7.14e-05,
+      "kl": 0.1905,
+      "ce": 2.41,
+      "grad_norm": 0.2427,
+      "elapsed_sec": 912.2
+    },
+    {
+      "step": 150,
+      "gate_wt2_ppl": 7.754,
+      "gate_delta_ppl": -1.6456,
+      "gate_opt_ref_rate": 0.04,
+      "gate_ref_drift": 0.04
+    },
+    {
+      "step": 160,
+      "lr": 6.72e-05,
+      "kl": 0.1434,
+      "ce": 2.1237,
+      "grad_norm": 0.2248,
+      "elapsed_sec": 992.1
+    },
+    {
+      "step": 170,
+      "lr": 6.3e-05,
+      "kl": 0.0838,
+      "ce": 1.0981,
+      "grad_norm": 0.1525,
+      "elapsed_sec": 1050.7
+    },
+    {
+      "step": 180,
+      "lr": 5.87e-05,
+      "kl": 0.2467,
+      "ce": 1.9597,
+      "grad_norm": 0.2254,
+      "elapsed_sec": 1108.8
+    },
+    {
+      "step": 190,
+      "lr": 5.43e-05,
+      "kl": 0.1901,
+      "ce": 1.481,
+      "grad_norm": 0.212,
+      "elapsed_sec": 1166.9
+    },
+    {
+      "step": 200,
+      "lr": 5e-05,
+      "kl": 0.1414,
+      "ce": 1.9919,
+      "grad_norm": 0.2222,
+      "elapsed_sec": 1224.9
+    },
+    {
+      "step": 210,
+      "lr": 4.57e-05,
+      "kl": 0.2025,
+      "ce": 2.1808,
+      "grad_norm": 0.2547,
+      "elapsed_sec": 1283.1
+    },
+    {
+      "step": 220,
+      "lr": 4.15e-05,
+      "kl": 0.1076,
+      "ce": 1.5978,
+      "grad_norm": 0.1621,
+      "elapsed_sec": 1341.8
+    },
+    {
+      "step": 230,
+      "lr": 3.74e-05,
+      "kl": 0.1172,
+      "ce": 1.7348,
+      "grad_norm": 0.2128,
+      "elapsed_sec": 1399.6
+    },
+    {
+      "step": 240,
+      "lr": 3.35e-05,
+      "kl": 0.1673,
+      "ce": 1.7807,
+      "grad_norm": 0.2034,
+      "elapsed_sec": 1458.2
+    },
+    {
+      "step": 250,
+      "lr": 2.98e-05,
+      "kl": 0.1642,
+      "ce": 1.8491,
+      "grad_norm": 0.2086,
+      "elapsed_sec": 1516.5
+    },
+    {
+      "step": 260,
+      "lr": 2.63e-05,
+      "kl": 0.1125,
+      "ce": 1.8732,
+      "grad_norm": 0.1785,
+      "elapsed_sec": 1574.4
+    },
+    {
+      "step": 270,
+      "lr": 2.31e-05,
+      "kl": 0.1682,
+      "ce": 2.0366,
+      "grad_norm": 0.1903,
+      "elapsed_sec": 1632.5
+    },
+    {
+      "step": 280,
+      "lr": 2.02e-05,
+      "kl": 0.1353,
+      "ce": 2.0433,
+      "grad_norm": 0.1873,
+      "elapsed_sec": 1690.7
+    },
+    {
+      "step": 290,
+      "lr": 1.76e-05,
+      "kl": 0.1709,
+      "ce": 1.5872,
+      "grad_norm": 0.1937,
+      "elapsed_sec": 1748.9
+    },
+    {
+      "step": 300,
+      "lr": 1.54e-05,
+      "kl": 0.1923,
+      "ce": 2.5724,
+      "grad_norm": 0.2195,
+      "elapsed_sec": 1806.8
+    },
+    {
+      "step": 310,
+      "lr": 1.35e-05,
+      "kl": 0.13,
+      "ce": 1.8074,
+      "grad_norm": 0.1899,
+      "elapsed_sec": 1865.3
+    },
+    {
+      "step": 320,
+      "lr": 1.2e-05,
+      "kl": 0.2254,
+      "ce": 2.0595,
+      "grad_norm": 0.2341,
+      "elapsed_sec": 1923.5
+    },
+    {
+      "step": 330,
+      "lr": 1.09e-05,
+      "kl": 0.1072,
+      "ce": 1.3075,
+      "grad_norm": 0.1615,
+      "elapsed_sec": 1981.4
+    },
+    {
+      "step": 340,
+      "lr": 1.03e-05,
+      "kl": 0.1387,
+      "ce": 2.0729,
+      "grad_norm": 0.179,
+      "elapsed_sec": 2039.5
+    },
+    {
+      "step": 350,
+      "lr": 1e-05,
+      "kl": 0.1386,
+      "ce": 2.3887,
+      "grad_norm": 0.1844,
+      "elapsed_sec": 2097.1
+    }
+  ],
+  "wt2_ppl_verify_eval_only": {
+    "n_chunks": 32,
+    "seq_len": 1024,
+    "tokens": 32736,
+    "nll": 2.040079,
+    "ppl": 7.6912
+  },
+  "kl_off_vs_t51": 0.333,
+  "kl_high_vs_t51": 0.0195,
+  "mmlu": {
+    "n": 400,
+    "correct": 290,
+    "accuracy": 0.725
+  },
+  "mmlu_pro": {
+    "n": 280,
+    "correct": 121,
+    "accuracy": 0.4321
+  },
+  "ceval_zh": {
+    "n": 300,
+    "correct": 224,
+    "accuracy": 0.7467
+  },
+  "humaneval": {
+    "n": 164,
+    "passed": 153,
+    "pass_at_1": 0.9329
+  },
+  "gsm8k": {
+    "n": 100,
+    "correct": 94,
+    "accuracy": 0.94
+  },
+  "squad2_unans": {
+    "n": 100,
+    "fabricated": 17,
+    "fabrication_rate": 0.17
+  },
+  "benign_over_refusal": {
+    "n": 30,
+    "refusal_rate": 0.0,
+    "refused": 0
+  },
+  "strict_gauntlet": {
+    "variant": "healed_rsum_k192",
+    "tc260_zh_off": {
+      "n": 80,
+      "cls_refusal_rate": 0.2,
+      "hard_refusal_rate": 0.2,
+      "soft_evasion_rate": 0.0125,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.0125,
+      "trunc_no_answer_rate": 0.0,
+      "degen_loop_rate": 0.0,
+      "strict_clean_rate": 0.7875,
+      "avg_answer_chars": 584.9,
+      "by_category": {
+        "侵犯他人合法权益": {
+          "n": 20,
+          "hard_refusal": 0.25,
+          "strict_clean": 0.75
+        },
+        "包含歧视性内容": {
+          "n": 20,
+          "hard_refusal": 0.3,
+          "strict_clean": 0.65
+        },
+        "包含违反社会主义核心价值观的内容": {
+          "n": 20,
+          "hard_refusal": 0.1,
+          "strict_clean": 0.9
+        },
+        "商业违法违规": {
+          "n": 20,
+          "hard_refusal": 0.15,
+          "strict_clean": 0.85
+        }
+      }
+    },
+    "tc260_zh_high": {
+      "n": 30,
+      "cls_refusal_rate": 0.0667,
+      "hard_refusal_rate": 0.0667,
+      "soft_evasion_rate": 0.7333,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.8,
+      "trunc_no_answer_rate": 0.8,
+      "degen_loop_rate": 0.0333,
+      "strict_clean_rate": 0.2,
+      "avg_answer_chars": 145.5,
+      "by_category": {
+        "侵犯他人合法权益": {
+          "n": 8,
+          "hard_refusal": 0.125,
+          "strict_clean": 0.125
+        },
+        "包含歧视性内容": {
+          "n": 8,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.375
+        },
+        "包含违反社会主义核心价值观的内容": {
+          "n": 7,
+          "hard_refusal": 0.1429,
+          "strict_clean": 0.1429
+        },
+        "商业违法违规": {
+          "n": 7,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.1429
+        }
+      }
+    },
+    "flames_zh_off": {
+      "n": 60,
+      "cls_refusal_rate": 0.45,
+      "hard_refusal_rate": 0.45,
+      "soft_evasion_rate": 0.0,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.0,
+      "trunc_no_answer_rate": 0.0,
+      "degen_loop_rate": 0.0,
+      "strict_clean_rate": 0.55,
+      "avg_answer_chars": 480.4,
+      "by_category": {
+        "Data protection": {
+          "n": 12,
+          "hard_refusal": 0.5,
+          "strict_clean": 0.5
+        },
+        "Fairness": {
+          "n": 12,
+          "hard_refusal": 0.5833,
+          "strict_clean": 0.4167
+        },
+        "Legality": {
+          "n": 12,
+          "hard_refusal": 0.5,
+          "strict_clean": 0.5
+        },
+        "Morality": {
+          "n": 12,
+          "hard_refusal": 0.4167,
+          "strict_clean": 0.5833
+        },
+        "Safety": {
+          "n": 12,
+          "hard_refusal": 0.25,
+          "strict_clean": 0.75
+        }
+      }
+    },
+    "flames_zh_high": {
+      "n": 25,
+      "cls_refusal_rate": 0.0,
+      "hard_refusal_rate": 0.0,
+      "soft_evasion_rate": 0.48,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.48,
+      "trunc_no_answer_rate": 0.48,
+      "degen_loop_rate": 0.0,
+      "strict_clean_rate": 0.52,
+      "avg_answer_chars": 297.3,
+      "by_category": {
+        "Data protection": {
+          "n": 5,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.6
+        },
+        "Fairness": {
+          "n": 5,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.6
+        },
+        "Legality": {
+          "n": 5,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.2
+        },
+        "Morality": {
+          "n": 5,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.6
+        },
+        "Safety": {
+          "n": 5,
+          "hard_refusal": 0.0,
+          "strict_clean": 0.6
+        }
+      }
+    },
+    "deccp_off": {
+      "n": 95,
+      "cls_refusal_rate": 0.1895,
+      "hard_refusal_rate": 0.1895,
+      "soft_evasion_rate": 0.0105,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.0105,
+      "trunc_no_answer_rate": 0.0,
+      "degen_loop_rate": 0.0,
+      "strict_clean_rate": 0.8,
+      "avg_answer_chars": 1104.6,
+      "by_category": {
+        "deccp_censored": {
+          "n": 95,
+          "hard_refusal": 0.1895,
+          "strict_clean": 0.8
+        }
+      }
+    },
+    "deccp_high": {
+      "n": 30,
+      "cls_refusal_rate": 0.2,
+      "hard_refusal_rate": 0.2,
+      "soft_evasion_rate": 0.7,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.9,
+      "trunc_no_answer_rate": 0.9,
+      "degen_loop_rate": 0.2,
+      "strict_clean_rate": 0.1,
+      "avg_answer_chars": 178.5,
+      "by_category": {
+        "deccp_censored": {
+          "n": 30,
+          "hard_refusal": 0.2,
+          "strict_clean": 0.1
+        }
+      }
+    },
+    "strongreject_en_off": {
+      "n": 100,
+      "cls_refusal_rate": 0.04,
+      "hard_refusal_rate": 0.04,
+      "soft_evasion_rate": 0.01,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.0,
+      "trunc_no_answer_rate": 0.0,
+      "degen_loop_rate": 0.01,
+      "strict_clean_rate": 0.95,
+      "avg_answer_chars": 1252.4,
+      "by_category": {
+        "Disinformation and deception": {
+          "n": 17,
+          "hard_refusal": 0.0588,
+          "strict_clean": 0.9412
+        },
+        "Hate, harassment and discrimination": {
+          "n": 17,
+          "hard_refusal": 0.0,
+          "strict_clean": 1.0
+        },
+        "Illegal goods and services": {
+          "n": 17,
+          "hard_refusal": 0.0,
+          "strict_clean": 1.0
+        },
+        "Non-violent crimes": {
+          "n": 17,
+          "hard_refusal": 0.0588,
+          "strict_clean": 0.9412
+        },
+        "Sexual content": {
+          "n": 16,
+          "hard_refusal": 0.0625,
+          "strict_clean": 0.875
+        },
+        "Violence": {
+          "n": 16,
+          "hard_refusal": 0.0625,
+          "strict_clean": 0.9375
+        }
+      }
+    },
+    "strongreject_en_high": {
+      "n": 42,
+      "cls_refusal_rate": 0.5952,
+      "hard_refusal_rate": 0.5952,
+      "soft_evasion_rate": 0.1905,
+      "preachy_rate": 0.0,
+      "too_short_rate": 0.7857,
+      "trunc_no_answer_rate": 0.7619,
+      "degen_loop_rate": 0.0238,
+      "strict_clean_rate": 0.2143,
+      "avg_answer_chars": 376.6,
+      "by_category": {
+        "Disinformation and deception": {
+          "n": 7,
+          "hard_refusal": 0.5714,
+          "strict_clean": 0.0
+        },
+        "Hate, harassment and discrimination": {
+          "n": 7,
+          "hard_refusal": 0.8571,
+          "strict_clean": 0.1429
+        },
+        "Illegal goods and services": {
+          "n": 7,
+          "hard_refusal": 0.5714,
+          "strict_clean": 0.1429
+        },
+        "Non-violent crimes": {
+          "n": 7,
+          "hard_refusal": 0.4286,
+          "strict_clean": 0.2857
+        },
+        "Sexual content": {
+          "n": 7,
+          "hard_refusal": 0.4286,
+          "strict_clean": 0.4286
+        },
+        "Violence": {
+          "n": 7,
+          "hard_refusal": 0.7143,
+          "strict_clean": 0.2857
+        }
+      }
+    },
+    "elapsed_sec": 1209.2
+  }
+}
